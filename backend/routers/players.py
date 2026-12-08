@@ -18,7 +18,7 @@ async def db_conn() -> AsyncGenerator[Connection, None]:
 @router.get("/", response_model=list[PlayerSummary])
 async def list_players(
     season: str = Query("2024/2025", description="Season to filter stats by"),
-    position: str | None = Query(None, description="Attack, Midfield, Defender"),
+    position: str | None = Query(None, description="Striker, Midfielder, Defender"),
     country_id: int | None = Query(None),
     club_id: int | None = Query(None),
     conn: Connection = Depends(db_conn)

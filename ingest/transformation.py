@@ -124,7 +124,10 @@ def insert_clubs(cur, clubs_csv: str, league_id_map: dict[str, int]) -> dict[str
 
 def insert_players(cur, df: pd.DataFrame, club_id_map: dict[str, int], country_id_map: dict[str, int]) -> dict[str, int]:
     rows = []
-    df['date_of_birth'] = pd.to_datetime(df['date_of_birth'], dayfirst=True).dt.date
+    # Transfermarkt export uses ISO dates (YYYY-MM-DD); fall back to day-first for older files
+    dob = pd.to_datetime(df['date_of_birth'], format='ISO8601', errors='coerce')
+    dob = dob.fillna(pd.to_datetime(df['date_of_birth'], dayfirst=True, errors='coerce'))
+    df['date_of_birth'] = dob.dt.date
     for _, row in df.iterrows():
         country_id = country_id_map.get(row['country_of_citizenship'], None)
         club_id = club_id_map.get(row['club'], None)

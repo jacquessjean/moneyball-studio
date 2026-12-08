@@ -119,77 +119,76 @@ def get_all_leagues(leagues=["England Premier League"], years=["24/25"]):
     all_players_df.to_csv("data/raw/player_stats.csv", index=False, encoding='utf-8')
     print("Saved clean raw data to data/raw/player_stats.csv")
 
-def get_transfermarkt_dataset():
-    transfermarkt_url = "https://pub-e682421888d945d684bcae8890b0ec20.r2.dev/data/players.csv.gz"
+TRANSFERMARKT_DIR = "data/raw/transfermarkt"
 
-    headers = {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-    }
 
-    print("Streaming data from Transfermarkt R2 bucket...")
-    sheet = pd.read_csv(
-        transfermarkt_url, 
-        compression='gzip', 
-        storage_options=headers
-    )
+def get_transfermarkt_dataset(transfermarkt_dir=TRANSFERMARKT_DIR):
+    """Load the Transfermarkt player profiles from the local export in data/raw/transfermarkt/."""
+    players_path = os.path.join(transfermarkt_dir, "players.csv")
+    if not os.path.exists(players_path):
+        raise FileNotFoundError(f"Transfermarkt players file not found at {players_path}.")
 
-    sheet.to_csv("data/raw/transfermarkt_players.csv", index=False, encoding='utf-8-sig')
-    print("Saved transfermarkt player data to data/raw/transfermarkt_players.csv")    
+    df = pd.read_csv(players_path)
+    print(f"Loaded {len(df)} Transfermarkt player profiles from {players_path}")
+    return df
 
-def merge_sofascore_with_transfermarkt(player_stats_path="data/raw/player_stats.csv", transfermarkt_path="data/raw/transfermarkt_players.csv"):
+
+def merge_sofascore_with_transfermarkt(player_stats_path="data/raw/player_stats.csv", transfermarkt_dir=TRANSFERMARKT_DIR):
     sofascore_path = player_stats_path
-    transfermarkt_path = transfermarkt_path
     output_path = "data/raw/combined_player_dataset.csv"
 
-    if not os.path.exists(sofascore_path) or not os.path.exists(transfermarkt_path):
-        print("Error: Make sure both raw CSV files exist in data/raw/")
+    if not os.path.exists(sofascore_path):
+        print(f"Error: Sofascore stats not found at {sofascore_path}")
         return
 
     print("Loading datasets...")
     df_sofa = pd.read_csv(sofascore_path)
-    df_tm = pd.read_csv(transfermarkt_path)
+    df_tm = get_transfermarkt_dataset(transfermarkt_dir)
 
     tm_columns = [
-        'name', 'date_of_birth', 'country_of_citizenship', 'position', 
-        'foot', 'height_in_cm', 'image_url', 'market_value_in_eur'
+        'name', 'date_of_birth', 'country_of_citizenship', 'position',
+        'foot', 'height_cm', 'image_url', 'market_value_in_eur', 'current_club_name'
     ]
 
     df_tm_filtered = df_tm[tm_columns].dropna(subset=['name']).copy()
 
     df_tm_filtered['market_value_in_eur'] = df_tm_filtered['market_value_in_eur'].fillna(0).astype(int)
+    # When several Transfermarkt players share a name, keep the most valuable one
+    df_tm_filtered = df_tm_filtered.sort_values('market_value_in_eur', ascending=False)
 
-    tm_names = df_tm_filtered['name'].tolist()
+    tm_names = df_tm_filtered['name'].drop_duplicates().tolist()
 
     print("Aligning player profiles using fuzzy string matching...")
     matched_rows = []
 
     total_players = len(df_sofa)
-    count = 0
 
     for idx, sofa_row in df_sofa.iterrows():
-        count += 1
         print(f"Processing player {idx + 1}/{total_players}: {sofa_row['player_name']}...", end='\r')
         sofa_name = sofa_row['player_name']
-        
+
         best_match_name, score = process.extractOne(sofa_name, tm_names, scorer=fuzz.token_sort_ratio)
-        
+
+        combined_record = sofa_row.to_dict()
         if score >= 85:
-            tm_row = df_tm_filtered[df_tm_filtered['name'] == best_match_name].iloc[0]
-            
-            combined_record = sofa_row.to_dict()
+            candidates = df_tm_filtered[df_tm_filtered['name'] == best_match_name]
+            # Prefer the candidate whose current club matches the Sofascore club
+            club_scores = candidates['current_club_name'].fillna('').apply(
+                lambda c: fuzz.token_set_ratio(c, sofa_row.get('club', ''))
+            )
+            tm_row = candidates.loc[club_scores.idxmax()]
+
             combined_record['player_name'] = tm_row['name']
             combined_record['date_of_birth'] = tm_row['date_of_birth']
             combined_record['country_of_citizenship'] = tm_row['country_of_citizenship']
             combined_record['transfermarkt_position'] = tm_row['position'] # Named distinctly to avoid clash with sofa's position
             combined_record['preferred_foot'] = tm_row['foot']
-            combined_record['height_in_cm'] = tm_row['height_in_cm']
+            combined_record['height_in_cm'] = tm_row['height_cm']
             combined_record['player_photo_url'] = tm_row['image_url']
             combined_record['market_value_in_eur'] = tm_row['market_value_in_eur']
-            
-            matched_rows.append(combined_record)
+
             print(f"Matched '{sofa_name}' with '{best_match_name}' (Score: {score})")
         else:
-            combined_record = sofa_row.to_dict()
             combined_record['player_name'] = None
             combined_record['date_of_birth'] = None
             combined_record['country_of_citizenship'] = None
@@ -198,17 +197,17 @@ def merge_sofascore_with_transfermarkt(player_stats_path="data/raw/player_stats.
             combined_record['height_in_cm'] = None
             combined_record['player_photo_url'] = None
             combined_record['market_value_in_eur'] = 0
-            
-            matched_rows.append(combined_record)
+
             print(f"No good match for '{sofa_name}' (Best: '{best_match_name}' with Score: {score})")
 
+        matched_rows.append(combined_record)
+
     final_df = pd.DataFrame(matched_rows)
-    
+
     final_df.to_csv(output_path, index=False, encoding='utf-8-sig')
     print(f"\nSuccess! Combined dataset saved to: {output_path}")
     print(f"Total processed players: {len(final_df)}")
 
 if __name__ == "__main__":
     # get_all_leagues(["England Premier League", "Spain La Liga", "Italy Serie A", "France Ligue 1", "Germany Bundesliga"], ["24/25"])
-    # get_transfermarkt_dataset()
     merge_sofascore_with_transfermarkt()
