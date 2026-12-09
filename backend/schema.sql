@@ -30,19 +30,10 @@ CREATE TABLE IF NOT EXISTS "players" (
     "club_id"                INT REFERENCES clubs(id)     ON DELETE SET NULL,
     "country_id"             INT REFERENCES countries(id) ON DELETE SET NULL,
     "photo_url"              TEXT,
-    "current_market_value_eur" INT
-);
+    "current_market_value_eur" INT,
+    "alternate_positions"    TEXT[],
 
-CREATE TABLE IF NOT EXISTS "player_alternate_positions" (
-    "player_id" INT,
-    "position"  VARCHAR(50) NOT NULL,
-    PRIMARY KEY (player_id, position),
-    FOREIGN KEY (player_id) REFERENCES players(id) ON DELETE CASCADE
-);
-
-CREATE TABLE IF NOT EXISTS "player_season_stats" (
-    "player_id"                                       INT,
-    "season"                                          VARCHAR(20) NOT NULL,
+    -- Raw per-90 stats
     "minutes_played"                                  INT,
     "npxg_per90"                                      FLOAT,
     "shots_per90"                                     FLOAT,
@@ -77,6 +68,7 @@ CREATE TABLE IF NOT EXISTS "player_season_stats" (
     "dribbled_past_per90"                             FLOAT,
     "clearances_per90"                                FLOAT,
 
+    -- Primary role per-90 percentiles
     "npxg_per_90_percentile"                          FLOAT,
     "shots_per_90_percentile"                         FLOAT,
     "shots_on_target_per_90_percentile"               FLOAT,
@@ -110,6 +102,7 @@ CREATE TABLE IF NOT EXISTS "player_season_stats" (
     "dribbled_past_per_90_percentile"                 FLOAT,
     "clearances_per_90_percentile"                    FLOAT,
 
+    -- Primary role total percentiles
     "npxg_percentile"                                 FLOAT,
     "shots_percentile"                                FLOAT,
     "shots_on_target_percentile"                      FLOAT,
@@ -137,12 +130,75 @@ CREATE TABLE IF NOT EXISTS "player_season_stats" (
     "dribbled_past_percentile"                        FLOAT,
     "clearances_percentile"                           FLOAT,
 
+    -- UMAP & vector
     "umap_x"                                          FLOAT,
     "umap_y"                                          FLOAT,
-    "stats_vector"                                    VECTOR(17),
-    PRIMARY KEY (player_id, season),
-    FOREIGN KEY (player_id) REFERENCES players(id) ON DELETE CASCADE
+    "stats_vector"                                    VECTOR(17)
 );
 
+CREATE INDEX ON players USING hnsw (stats_vector vector_cosine_ops);
 
-CREATE INDEX ON player_season_stats USING hnsw (stats_vector vector_cosine_ops);
+CREATE TABLE IF NOT EXISTS "player_alternate_positions" (
+    "player_id"                                       INT,
+    "role"                                            VARCHAR(50) NOT NULL,
+    "npxg_per_90_percentile"                          FLOAT,
+    "shots_per_90_percentile"                         FLOAT,
+    "shots_on_target_per_90_percentile"               FLOAT,
+    "headed_shots_per_90_percentile"                  FLOAT,
+    "xa_per_90_percentile"                            FLOAT,
+    "successful_passes_per_90_percentile"             FLOAT,
+    "successful_pass_rate_percentile"                 FLOAT,
+    "accurate_long_balls_per_90_percentile"           FLOAT,
+    "accurate_long_balls_rate_percentile"             FLOAT,
+    "chances_created_per_90_percentile"               FLOAT,
+    "big_chances_created_per_90_percentile"           FLOAT,
+    "successful_crosses_per_90_percentile"            FLOAT,
+    "successful_cross_rate_percentile"                FLOAT,
+    "successful_dribbles_per_90_percentile"           FLOAT,
+    "successful_dribble_rate_percentile"              FLOAT,
+    "duels_won_per_90_percentile"                     FLOAT,
+    "duel_success_rate_percentile"                    FLOAT,
+    "aerial_duels_won_per_90_percentile"              FLOAT,
+    "aerial_duel_success_rate_percentile"             FLOAT,
+    "touches_per_90_percentile"                       FLOAT,
+    "opposition_box_touches_per_90_percentile"        FLOAT,
+    "dispossessed_per_90_percentile"                  FLOAT,
+    "fouls_won_per_90_percentile"                     FLOAT,
+    "defcon_per_90_percentile"                        FLOAT,
+    "tackles_per_90_percentile"                       FLOAT,
+    "interceptions_per_90_percentile"                 FLOAT,
+    "blocks_per_90_percentile"                        FLOAT,
+    "fouls_committed_per_90_percentile"               FLOAT,
+    "recoveries_per_90_percentile"                    FLOAT,
+    "possession_won_final_third_per_90_percentile"    FLOAT,
+    "dribbled_past_per_90_percentile"                 FLOAT,
+    "clearances_per_90_percentile"                    FLOAT,
+    "npxg_percentile"                                 FLOAT,
+    "shots_percentile"                                FLOAT,
+    "shots_on_target_percentile"                      FLOAT,
+    "headed_shots_percentile"                         FLOAT,
+    "xa_percentile"                                   FLOAT,
+    "successful_passes_percentile"                    FLOAT,
+    "accurate_long_balls_percentile"                  FLOAT,
+    "chances_created_percentile"                      FLOAT,
+    "big_chances_created_percentile"                  FLOAT,
+    "successful_crosses_percentile"                   FLOAT,
+    "successful_dribbles_percentile"                  FLOAT,
+    "duels_won_percentile"                            FLOAT,
+    "aerial_duels_won_percentile"                     FLOAT,
+    "touches_percentile"                              FLOAT,
+    "opposition_box_touches_percentile"               FLOAT,
+    "dispossessed_percentile"                         FLOAT,
+    "fouls_won_percentile"                            FLOAT,
+    "defcon_percentile"                               FLOAT,
+    "tackles_percentile"                              FLOAT,
+    "interceptions_percentile"                        FLOAT,
+    "blocks_percentile"                               FLOAT,
+    "fouls_committed_percentile"                      FLOAT,
+    "recoveries_percentile"                           FLOAT,
+    "possession_won_final_third_percentile"           FLOAT,
+    "dribbled_past_percentile"                        FLOAT,
+    "clearances_percentile"                           FLOAT,
+    PRIMARY KEY (player_id, role),
+    FOREIGN KEY (player_id) REFERENCES players(id) ON DELETE CASCADE
+);

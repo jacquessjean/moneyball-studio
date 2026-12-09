@@ -3,6 +3,7 @@ import { Link, useNavigate, useParams } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import { usePlayer } from '@/hooks/usePlayers'
 import { radarFor, type RadarPoint } from '@/lib/percentiles'
+import { resolvePlayerPercentiles, availableRoles } from '@/lib/resolve-player'
 import type { MetricKey, PlayerDetail } from '@/api/types'
 import { PageTransition } from '@/components/PageTransition'
 import { SmartImage } from '@/components/SmartImage'
@@ -27,6 +28,14 @@ export function ComparePage() {
   const playerA = qa.data
   const playerB = qb.data
 
+  // Role selection per player
+  const [selectedRoleA, setSelectedRoleA] = useState<string | null>(null)
+  const [selectedRoleB, setSelectedRoleB] = useState<string | null>(null)
+  const rolesA = playerA ? availableRoles(playerA) : []
+  const rolesB = playerB ? availableRoles(playerB) : []
+  const resolvedA = playerA ? resolvePlayerPercentiles(playerA, selectedRoleA) : null
+  const resolvedB = playerB ? resolvePlayerPercentiles(playerB, selectedRoleB) : null
+
   const keyToCategory = useMemo(() => {
     const map = new Map<MetricKey, string>()
     for (const g of METRIC_GROUPS) {
@@ -37,16 +46,16 @@ export function ComparePage() {
 
   // Grouped radars — per-category percentile data for metric breakdown rows
   const radarByGroupA = useMemo(
-    () => METRIC_GROUPS.map((g) => radarFor(playerA?.season_stats ?? null, g.keys)),
-    [playerA],
+    () => METRIC_GROUPS.map((g) => radarFor(resolvedA ?? null, g.keys)),
+    [resolvedA],
   )
   const radarByGroupB = useMemo(
-    () => METRIC_GROUPS.map((g) => radarFor(playerB?.season_stats ?? null, g.keys)),
-    [playerB],
+    () => METRIC_GROUPS.map((g) => radarFor(resolvedB ?? null, g.keys)),
+    [resolvedB],
   )
 
   // Radar view toggle — single chart matching PlayerPage pattern
-  const playerARole = (playerA?.role as Role | null) ?? null
+  const playerARole = (resolvedA?.role as Role | null) ?? null
   const radarViews = useMemo(() => {
     const views: { key: string; label: string; keys: MetricKey[] }[] = []
     if (playerARole && ROLE_METRICS[playerARole]) {
@@ -74,13 +83,13 @@ export function ComparePage() {
     return keys
   }, [radarView, radarViews, playerARole])
   const activeRadarSeries = useMemo(() => {
-    const ptsA = radarFor(playerA?.season_stats ?? null, activeRadarKeys)
-    const ptsB = radarFor(playerB?.season_stats ?? null, activeRadarKeys)
+    const ptsA = radarFor(resolvedA ?? null, activeRadarKeys)
+    const ptsB = radarFor(resolvedB ?? null, activeRadarKeys)
     return [
-      { name: playerA?.name ?? '', color: COLOR_A, points: ptsA },
-      { name: playerB?.name ?? '', color: COLOR_B, points: ptsB },
+      { name: resolvedA?.name ?? '', color: COLOR_A, points: ptsA },
+      { name: resolvedB?.name ?? '', color: COLOR_B, points: ptsB },
     ]
-  }, [playerA, playerB, activeRadarKeys])
+  }, [resolvedA, resolvedB, activeRadarKeys])
 
   const isLoading = qa.isLoading || qb.isLoading
   const isError = qa.isError || qb.isError
@@ -118,9 +127,9 @@ export function ComparePage() {
 
         {/* Player headers */}
         <div className="grid grid-cols-[1fr_auto_1fr] gap-3 sm:gap-6 items-center mb-8">
-          <PlayerHeader player={playerA} color={COLOR_A} align="left" />
+          <PlayerHeader player={playerA} color={COLOR_A} align="left" roles={rolesA} selectedRole={selectedRoleA} onRoleChange={setSelectedRoleA} />
           <div className="font-display font-extrabold text-2xl sm:text-4xl text-chalk-faint select-none">VS</div>
-          <PlayerHeader player={playerB} color={COLOR_B} align="right" />
+          <PlayerHeader player={playerB} color={COLOR_B} align="right" roles={rolesB} selectedRole={selectedRoleB} onRoleChange={setSelectedRoleB} />
         </div>
 
         {/* Single radar chart + metric breakdown */}
@@ -134,7 +143,7 @@ export function ComparePage() {
                     const active = radarView === v.key
                     const isRole = v.key === playerARole
                     const color = isRole
-                      ? categoryColor(playerA?.category ?? null)
+                      ? categoryColor(resolvedA?.category ?? null)
                       : CATEGORY_COLORS[v.key] ?? 'var(--color-chalk)'
                     return (
                       <button
@@ -192,8 +201,8 @@ export function ComparePage() {
                           isPercent={meta.isPercent}
                           pointA={ptA}
                           pointB={ptB}
-                          rawA={playerA.season_stats?.[key] ?? null}
-                          rawB={playerB.season_stats?.[key] ?? null}
+                          rawA={playerA[key] ?? null}
+                          rawB={playerB[key] ?? null}
                         />
                       )
                     })}
@@ -214,13 +223,20 @@ function PlayerHeader({
   player,
   color,
   align,
+  roles,
+  selectedRole,
+  onRoleChange,
 }: {
   player: PlayerDetail
   color: string
   align: 'left' | 'right'
+  roles: string[]
+  selectedRole: string | null
+  onRoleChange: (role: string | null) => void
 }) {
   const right = align === 'right'
   return (
+    <div className={right ? 'flex flex-col items-end' : ''}>
     <Link
       to={`/players/${player.id}`}
       className={`group flex flex-col items-center text-center gap-2 sm:gap-4 sm:flex-row sm:text-left ${right ? 'sm:flex-row-reverse sm:text-right' : ''}`}
@@ -248,6 +264,35 @@ function PlayerHeader({
         
       </div>
     </Link>
+    {roles.length > 1 && (
+      <div className={`flex flex-wrap gap-1 mt-2 ${right ? 'justify-end' : 'justify-start'}`}>
+        {roles.map((r) => {
+          const active = (selectedRole ?? player.role) === r
+          return (
+            <button
+              key={r}
+              onClick={(e) => {
+                e.preventDefault()
+                onRoleChange(r === player.role ? null : r)
+              }}
+              className="relative px-2.5 py-1 text-[10px] font-semibold rounded-md transition-colors whitespace-nowrap"
+              style={{
+                color: active ? '#fff' : 'var(--color-chalk-dim)',
+                background: active
+                  ? `color-mix(in srgb, ${color} 30%, var(--color-ink-600))`
+                  : 'var(--color-ink-800)',
+              }}
+            >
+              {r}
+              {r === player.role && (
+                <span className="ml-0.5 opacity-60">primary</span>
+              )}
+            </button>
+          )
+        })}
+      </div>
+    )}
+    </div>
   )
 }
 

@@ -33,7 +33,7 @@ const HOVER_METRICS: Record<string, { key: (typeof METRICS)[number]['key']; shor
 export function PlayerCard({ player, index }: PlayerCardProps) {
   const cat = player.category ?? 'Midfield'
   const hoverMetrics = HOVER_METRICS[cat] ?? HOVER_METRICS.Midfield
-  const stats = player.season_stats
+  const stats = player
 
   return (
     <motion.div

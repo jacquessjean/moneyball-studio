@@ -102,15 +102,33 @@ def load_and_clean_data():
     df = df[invalid_stats_count < 15].copy()
 
     df['dob'] = df['dob'].str.slice(0, 10)
-    df = df[df['category'].str.lower() != 'keeper']
-    df = df[~df['category'].str.contains('Coach', na=False)]
-    df = df[~df['category'].str.contains('defender', na=False)]
-    df = df[~df['category'].str.contains('midfielder', na=False)]
-    df = df[~df['category'].str.contains('forward', na=False)]
-    df = df[~df['positions'].str.contains('GK', na=False)]
 
+    df['primary_position'] = df['positions'].str.split(',').str[0]
 
-    df['main_role'] = df['category'].map(PLAYER_ROLES)
+    def _roles_for(positions):
+        # One role per position, primary first, without duplicates (LW,RW -> Winger once),
+        # so a player is ranked once in each distinct role they play.
+        if pd.isna(positions):
+            return None
+        roles = []
+        for p in str(positions).split(','):
+            p = p.strip()
+            if not p:
+                continue
+            role = PLAYER_ROLES.get(p, p)
+            if role not in roles:
+                roles.append(role)
+        return ','.join(roles) if roles else None
+
+    df['main_role'] = df['positions'].apply(_roles_for)
+    df = df[df['main_role'].notna()]
+
+    df = df[df['primary_position'].str.lower() != 'keeper']
+    df = df[~df['primary_position'].str.contains('Coach', na=False)]
+    df = df[~df['primary_position'].str.contains('defender', na=False)]
+    df = df[~df['primary_position'].str.contains('midfielder', na=False)]
+    df = df[~df['primary_position'].str.contains('forward', na=False)]
+    df = df[~df['primary_position'].str.contains('GK', na=False)]
     
     rate_cols = [c for c in FEATURE_COLS if 'rate' in c]
     volume_cols = [c for c in FEATURE_COLS if 'rate' not in c]
@@ -118,7 +136,7 @@ def load_and_clean_data():
     df[volume_cols] = df[volume_cols].fillna(0)
 
     for col in rate_cols:
-        df[col] = df.groupby('main_role')[col].transform(lambda x: x.fillna(x.median()))
+        df[col] = df.groupby(df['main_role'].str.split(',').str[0])[col].transform(lambda x: x.fillna(x.median()))
 
     # df.to_csv("data/processed/cleaned_player_dataset.csv", index=False, encoding='utf-8')
     return df
@@ -156,70 +174,49 @@ def get_percentiles():
         'clearances': df['clearances_per_90'] * minutes,
     }
 
-    main_role = df['main_role']
-    pct = {
-        'npxg_per_90_percentile': df['npxg_per_90'].groupby(main_role).rank(pct=True) * 100,
-        'shots_per_90_percentile': df['shots_per_90'].groupby(main_role).rank(pct=True) * 100,
-        'sot_per_90_percentile': df['sot_per_90'].groupby(main_role).rank(pct=True) * 100,
-        'headed_shots_per_90_percentile': df['headed_shots_per_90'].groupby(main_role).rank(pct=True) * 100,
-        'xa_per_90_percentile': df['xa_per_90'].groupby(main_role).rank(pct=True) * 100,
-        'succ_pass_per_90_percentile': df['succ_pass_per_90'].groupby(main_role).rank(pct=True) * 100,
-        'succ_pass_rate_percentile': df['succ_pass_rate'].groupby(main_role).rank(pct=True) * 100,
-        'acc_long_balls_per_90_percentile': df['acc_long_balls_per_90'].groupby(main_role).rank(pct=True) * 100,
-        'succ_long_balls_rate_percentile': df['succ_long_balls_rate'].groupby(main_role).rank(pct=True) * 100,
-        'chances_created_per_90_percentile': df['chances_created_per_90'].groupby(main_role).rank(pct=True) * 100,
-        'big_chances_created_per_90_percentile': df['big_chances_created_per_90'].groupby(main_role).rank(pct=True) * 100,
-        'succ_crosses_per_90_percentile': df['succ_crosses_per_90'].groupby(main_role).rank(pct=True) * 100,
-        'succ_crosses_rate_percentile': df['succ_crosses_rate'].groupby(main_role).rank(pct=True) * 100,
-        'succ_dribbles_per_90_percentile': df['succ_dribbles_per_90'].groupby(main_role).rank(pct=True) * 100,
-        'succ_dribbles_rate_percentile': df['succ_dribbles_rate'].groupby(main_role).rank(pct=True) * 100,
-        'duels_won_per_90_percentile': df['duels_won_per_90'].groupby(main_role).rank(pct=True) * 100,
-        'duels_won_rate_percentile': df['duels_won_rate'].groupby(main_role).rank(pct=True) * 100,
-        'aerials_won_per_90_percentile': df['aerials_won_per_90'].groupby(main_role).rank(pct=True) * 100,
-        'aerials_won_rate_percentile': df['aerials_won_rate'].groupby(main_role).rank(pct=True) * 100,
-        'touches_per_90_percentile': df['touches_per_90'].groupby(main_role).rank(pct=True) * 100,
-        'touches_opp_box_per_90_percentile': df['touches_opp_box_per_90'].groupby(main_role).rank(pct=True) * 100,
-        'dispossessed_per_90_percentile': df['dispossessed_per_90'].groupby(main_role).rank(pct=True, ascending=False) * 100,
-        'fouls_won_per_90_percentile': df['fouls_won_per_90'].groupby(main_role).rank(pct=True) * 100,
-        'defcon_per_90_percentile': df['defcon_per_90'].groupby(main_role).rank(pct=True) * 100,
-        'tackles_per_90_percentile': df['tackles_per_90'].groupby(main_role).rank(pct=True) * 100,
-        'interceptions_per_90_percentile': df['interceptions_per_90'].groupby(main_role).rank(pct=True) * 100,
-        'blocks_per_90_percentile': df['blocks_per_90'].groupby(main_role).rank(pct=True) * 100,
-        'fouls_committed_per_90_percentile': df['fouls_committed_per_90'].groupby(main_role).rank(pct=True, ascending=False) * 100,
-        'recoveries_per_90_percentile': df['recoveries_per_90'].groupby(main_role).rank(pct=True) * 100,
-        'poss_won_final_3rd_per_90_percentile': df['poss_won_final_3rd_per_90'].groupby(main_role).rank(pct=True) * 100,
-        'succ_dribbles_def_per_90_percentile': df['succ_dribbles_def_per_90'].groupby(main_role).rank(pct=True) * 100,
-        'clearances_per_90_percentile': df['clearances_per_90'].groupby(main_role).rank(pct=True) * 100,
+    # Explode main_role so each player gets one row per role
+    roles_series = df['main_role'].str.split(',')
+    exploded_idx = []
+    exploded_role = []
+    for idx, roles in roles_series.items():
+        for r in roles:
+            if r:
+                exploded_idx.append(idx)
+                exploded_role.append(r)
+    exploded_df = df.loc[exploded_idx].copy()
+    exploded_df['_role'] = exploded_role
 
-        'npxg_percentile': total['npxg'].groupby(main_role).rank(pct=True) * 100,
-        'shots_percentile': total['shots'].groupby(main_role).rank(pct=True) * 100,
-        'sot_percentile': total['sot'].groupby(main_role).rank(pct=True) * 100,
-        'headed_shots_percentile': total['headed_shots'].groupby(main_role).rank(pct=True) * 100,
-        'xa_percentile': total['xa'].groupby(main_role).rank(pct=True) * 100,
-        'succ_pass_percentile': total['succ_pass'].groupby(main_role).rank(pct=True) * 100,
-        'acc_long_balls_percentile': total['acc_long_balls'].groupby(main_role).rank(pct=True) * 100,
-        'chances_created_percentile': total['chances_created'].groupby(main_role).rank(pct=True) * 100,
-        'big_chances_created_percentile': total['big_chances_created'].groupby(main_role).rank(pct=True) * 100,
-        'succ_crosses_percentile': total['succ_crosses'].groupby(main_role).rank(pct=True) * 100,
-        'succ_dribbles_percentile': total['succ_dribbles'].groupby(main_role).rank(pct=True) * 100,
-        'duels_won_percentile': total['duels_won'].groupby(main_role).rank(pct=True) * 100,
-        'aerials_won_percentile': total['aerials_won'].groupby(main_role).rank(pct=True) * 100,
-        'touches_percentile': total['touches'].groupby(main_role).rank(pct=True) * 100,
-        'touches_opp_box_percentile': total['touches_opp_box'].groupby(main_role).rank(pct=True) * 100,
-        'dispossessed_percentile': total['dispossessed'].groupby(main_role).rank(pct=True, ascending=False) * 100,
-        'fouls_won_percentile': total['fouls_won'].groupby(main_role).rank(pct=True) * 100,
-        'defcon_percentile': total['defcon'].groupby(main_role).rank(pct=True) * 100,
-        'tackles_percentile': total['tackles'].groupby(main_role).rank(pct=True) * 100,
-        'interceptions_percentile': total['interceptions'].groupby(main_role).rank(pct=True) * 100,
-        'blocks_percentile': total['blocks'].groupby(main_role).rank(pct=True) * 100,
-        'fouls_committed_percentile': total['fouls_committed'].groupby(main_role).rank(pct=True, ascending=False) * 100,
-        'recoveries_percentile': total['recoveries'].groupby(main_role).rank(pct=True) * 100,
-        'poss_won_final_3rd_percentile': total['poss_won_final_3rd'].groupby(main_role).rank(pct=True) * 100,
-        'succ_dribbles_def_percentile': total['succ_dribbles_def'].groupby(main_role).rank(pct=True) * 100,
-        'clearances_percentile': total['clearances'].groupby(main_role).rank(pct=True) * 100,
-    }
+    # Compute per-90 percentile columns
+    per90_stats = PER90_STATS
+    inverted_stats = {'dispossessed_per_90', 'fouls_committed_per_90'}
 
-    df = pd.concat([df, pd.DataFrame({**total, **pct}, index=df.index)], axis=1)
+    total_stats = list(total.keys())
+    assert total_stats == TOTAL_STATS, "total stats must match TOTAL_STATS (used to map percentiles to DB columns)"
+    inverted_total = {'dispossessed', 'fouls_committed'}
+
+    pct_cols = {}
+    for stat in per90_stats:
+        col_name = f'{stat}_percentile'
+        ascending = stat not in inverted_stats
+        pct_cols[col_name] = exploded_df[stat].groupby(exploded_df['_role']).rank(pct=True, ascending=ascending) * 100
+
+    for stat in total_stats:
+        col_name = f'{stat}_percentile'
+        ascending = stat not in inverted_total
+        pct_cols[col_name] = total[stat].loc[exploded_df.index].groupby(exploded_df['_role']).rank(pct=True, ascending=ascending) * 100
+
+    exploded_pct = pd.DataFrame(pct_cols, index=exploded_df.index)
+
+    # Collapse back: join percentile values with commas per original index, in role order.
+    # A missing value stays as an empty slot ("87.3,,64.1") so position n always belongs to role n.
+    def _join_pct(series):
+        if series.isna().all():
+            return None
+        return ','.join('' if pd.isna(x) else f'{x:.1f}' for x in series)
+
+    collapsed_pct = exploded_pct.groupby(exploded_pct.index).agg(_join_pct)
+
+    df = pd.concat([df, pd.DataFrame({**total, **collapsed_pct.to_dict()}, index=df.index)], axis=1)
     return df
 
 def scale_features():
@@ -304,7 +301,13 @@ def _connect_db():
 
 def _float(row, col:str):
     value = row[col]
-    return None if value is None or (isinstance(value, float) and np.isnan(value)) else float(value)
+    if value is None:
+        return None
+    if isinstance(value, float) and np.isnan(value):
+        return None
+    if isinstance(value, str) and ',' in value:
+        value = value.split(',')[0]
+    return float(value)
 
 def insert_countries(cur) -> dict[str, int]:
     if not os.path.exists(COUNTRIES_PATH):
@@ -371,7 +374,114 @@ def insert_clubs(cur, league_id_map: dict[int, int]) -> dict[int, int]:
     return out_map
 
 
+# ---------------------------------------------------------------------------------------------
+# Column names: the dataframe uses short names (sot_per_90, succ_pass_per_90 ...), the database
+# uses long names (shots_on_target_per90, successful_passes_per90 ...). The lists below are kept
+# in the same order so they can be zipped into an explicit dataframe -> database mapping.
+# ---------------------------------------------------------------------------------------------
+PER90_STATS = [
+    'npxg_per_90', 'shots_per_90', 'sot_per_90', 'headed_shots_per_90',
+    'xa_per_90', 'succ_pass_per_90', 'succ_pass_rate',
+    'acc_long_balls_per_90', 'succ_long_balls_rate',
+    'chances_created_per_90', 'big_chances_created_per_90',
+    'succ_crosses_per_90', 'succ_crosses_rate', 'succ_dribbles_per_90',
+    'succ_dribbles_rate', 'duels_won_per_90', 'duels_won_rate',
+    'aerials_won_per_90', 'aerials_won_rate', 'touches_per_90',
+    'touches_opp_box_per_90', 'dispossessed_per_90', 'fouls_won_per_90',
+    'defcon_per_90', 'tackles_per_90', 'interceptions_per_90',
+    'blocks_per_90', 'fouls_committed_per_90', 'recoveries_per_90',
+    'poss_won_final_3rd_per_90', 'succ_dribbles_def_per_90', 'clearances_per_90',
+]
+TOTAL_STATS = [
+    'npxg', 'shots', 'sot', 'headed_shots', 'xa', 'succ_pass', 'acc_long_balls',
+    'chances_created', 'big_chances_created', 'succ_crosses', 'succ_dribbles',
+    'duels_won', 'aerials_won', 'touches', 'touches_opp_box', 'dispossessed',
+    'fouls_won', 'defcon', 'tackles', 'interceptions', 'blocks', 'fouls_committed',
+    'recoveries', 'poss_won_final_3rd', 'succ_dribbles_def', 'clearances',
+]
+PCT_PER90_COLS = [
+    'npxg_per_90_percentile', 'shots_per_90_percentile', 'shots_on_target_per_90_percentile',
+    'headed_shots_per_90_percentile', 'xa_per_90_percentile',
+    'successful_passes_per_90_percentile', 'successful_pass_rate_percentile',
+    'accurate_long_balls_per_90_percentile', 'accurate_long_balls_rate_percentile',
+    'chances_created_per_90_percentile', 'big_chances_created_per_90_percentile',
+    'successful_crosses_per_90_percentile', 'successful_cross_rate_percentile',
+    'successful_dribbles_per_90_percentile', 'successful_dribble_rate_percentile',
+    'duels_won_per_90_percentile', 'duel_success_rate_percentile',
+    'aerial_duels_won_per_90_percentile', 'aerial_duel_success_rate_percentile',
+    'touches_per_90_percentile', 'opposition_box_touches_per_90_percentile',
+    'dispossessed_per_90_percentile', 'fouls_won_per_90_percentile',
+    'defcon_per_90_percentile', 'tackles_per_90_percentile',
+    'interceptions_per_90_percentile', 'blocks_per_90_percentile',
+    'fouls_committed_per_90_percentile', 'recoveries_per_90_percentile',
+    'possession_won_final_third_per_90_percentile', 'dribbled_past_per_90_percentile',
+    'clearances_per_90_percentile',
+]
+PCT_TOTAL_COLS = [
+    'npxg_percentile', 'shots_percentile', 'shots_on_target_percentile',
+    'headed_shots_percentile', 'xa_percentile',
+    'successful_passes_percentile', 'accurate_long_balls_percentile',
+    'chances_created_percentile', 'big_chances_created_percentile',
+    'successful_crosses_percentile', 'successful_dribbles_percentile',
+    'duels_won_percentile', 'aerial_duels_won_percentile',
+    'touches_percentile', 'opposition_box_touches_percentile',
+    'dispossessed_percentile', 'fouls_won_percentile',
+    'defcon_percentile', 'tackles_percentile',
+    'interceptions_percentile', 'blocks_percentile',
+    'fouls_committed_percentile', 'recoveries_percentile',
+    'possession_won_final_third_percentile', 'dribbled_past_percentile',
+    'clearances_percentile',
+]
+ALL_PCT_COLS = PCT_PER90_COLS + PCT_TOTAL_COLS
+assert len(PER90_STATS) == len(PCT_PER90_COLS) and len(TOTAL_STATS) == len(PCT_TOTAL_COLS)
+# database percentile column -> dataframe column produced by get_percentiles()
+PCT_DB_TO_DF = {
+    **{db: f'{s}_percentile' for db, s in zip(PCT_PER90_COLS, PER90_STATS)},
+    **{db: f'{s}_percentile' for db, s in zip(PCT_TOTAL_COLS, TOTAL_STATS)},
+}
+
+
 def insert_players(cur, df: pd.DataFrame, club_id_map: dict[str, int], country_id_map: dict[str, int]) -> dict[int, int]:
+    RAW_STATS = ['minutes_played'] + PER90_STATS
+    RAW_DB_NAMES = [
+        'minutes_played',
+        'npxg_per90', 'shots_per90', 'shots_on_target_per90', 'headed_shots_per90',
+        'xa_per90', 'successful_passes_per90', 'successful_pass_rate',
+        'accurate_long_balls_per90', 'accurate_long_balls_rate',
+        'chances_created_per90', 'big_chances_created_per90',
+        'successful_crosses_per90', 'successful_cross_rate', 'successful_dribbles_per90',
+        'successful_dribble_rate', 'duels_won_per90', 'duel_success_rate',
+        'aerial_duels_won_per90', 'aerial_duel_success_rate', 'touches_per90',
+        'opposition_box_touches_per90', 'dispossessed_per90', 'fouls_won_per90',
+        'defcon_per90', 'tackles_per90', 'interceptions_per90',
+        'blocks_per90', 'fouls_committed_per90', 'recoveries_per90',
+        'possession_won_final_third_per90', 'dribbled_past_per90', 'clearances_per90',
+    ]
+    assert len(RAW_STATS) == len(RAW_DB_NAMES)
+    INSERT_COLS = (
+        ['name', 'date_of_birth', 'main_position', 'preferred_foot', 'height_cm',
+         'club_id', 'country_id', 'photo_url', 'current_market_value_eur', 'alternate_positions']
+        + RAW_DB_NAMES
+        + ALL_PCT_COLS
+        + ['umap_x', 'umap_y', 'stats_vector']
+    )
+
+    def _first_pct(row, col):
+        val = row.get(col)
+        if val is None or (isinstance(val, float) and np.isnan(val)):
+            return None
+        if isinstance(val, str) and ',' in val:
+            val = val.split(',')[0].strip()
+        return float(val) if val else None
+
+    def _vec_string(row):
+        vec = row.get('stats_vector')
+        if vec is None or vec == 'None':
+            return None
+        if isinstance(vec, str):
+            vec = ast.literal_eval(vec)
+        return '[' + ','.join(f"{v:.8f}" for v in vec) + ']'
+
     rows = []
     fotmob_player_ids = []
     df = df.drop_duplicates(subset=['player_id'], keep='first').copy()
@@ -388,29 +498,32 @@ def insert_players(cur, df: pd.DataFrame, club_id_map: dict[str, int], country_i
         dob = row['dob'] if pd.notna(row['dob']) else None
         value = int(row['transfermarkt_value']) if pd.notna(row['transfermarkt_value']) else 0
         height = int(row['height_cm']) if pd.notna(row['height_cm']) else None
-        main_position = row['category']
+        main_position = row['positions'].split(',')[0].strip() if pd.notna(row['positions']) else None
+        all_positions = [p.strip() for p in row['positions'].split(',')] if pd.notna(row['positions']) else []
+        alt_positions = [p for p in all_positions[1:] if p] if len(all_positions) > 1 else []
         foot = row['preferred_foot'] if pd.notna(row['preferred_foot']) else None
         photo_url = PLAYER_IMAGE_URL + f"{fotmob_player_id}.png"
 
-        rows.append((
-            name,
-            dob,
-            main_position,
-            foot,
-            height,
-            club_id,
-            country_id,
-            photo_url,
-            value
-        ))
+        r = row.to_dict()
+        vals = [name, dob, main_position, foot, height, club_id, country_id, photo_url, value, alt_positions or None]
+        for s in RAW_STATS:
+            v = r.get(s)
+            vals.append(None if v is None or (isinstance(v, float) and np.isnan(v)) else float(v))
+        for c in ALL_PCT_COLS:
+            vals.append(_first_pct(r, PCT_DB_TO_DF[c]))
+        vals.append(r.get('umap_x'))
+        vals.append(r.get('umap_y'))
+        vals.append(_vec_string(r))
+
+        rows.append(tuple(vals))
         fotmob_player_ids.append(fotmob_player_id)
 
+    cols_sql = ', '.join(f'"{c}"' for c in INSERT_COLS)
     inserted_rows = execute_values(
         cur,
-        """
-            INSERT INTO players (
-                name, date_of_birth, main_position, preferred_foot, height_cm, club_id, country_id, photo_url, current_market_value_eur
-            ) VALUES %s
+        f"""
+            INSERT INTO players ({cols_sql})
+            VALUES %s
             RETURNING id
         """,
         rows,
@@ -418,7 +531,20 @@ def insert_players(cur, df: pd.DataFrame, club_id_map: dict[str, int], country_i
     )
     return {fotmob_player_id: db_id for fotmob_player_id, (db_id,) in zip(fotmob_player_ids, inserted_rows)}
 
+
 def insert_player_alternate_positions(cur, df: pd.DataFrame, player_id_map: dict[int, int]):
+    def _nth_pct(row, col, n):
+        val = row.get(col)
+        if val is None or (isinstance(val, float) and np.isnan(val)):
+            return None
+        if isinstance(val, str):
+            parts = val.split(',')
+            if n < len(parts):
+                val = parts[n].strip()
+                return float(val) if val else None
+        return None
+
+    seen = set()
     rows = []
     for _, row in df.iterrows():
         fotmob_player_id = int(row['player_id']) if pd.notna(row['player_id']) else None
@@ -426,142 +552,38 @@ def insert_player_alternate_positions(cur, df: pd.DataFrame, player_id_map: dict
         if player_id is None:
             continue
 
-        positions = row['positions'].split(",") if pd.notna(row['positions']) else []
-        if not positions:
+        main_role = row.get('main_role')
+        if pd.isna(main_role) or not main_role:
             continue
-        for position in positions:
-            rows.append((player_id, position.strip()))
+        roles = [r.strip() for r in str(main_role).split(',')]
+        if len(roles) <= 1:
+            continue
+        for i, role in enumerate(roles[1:], start=1):
+            key = (player_id, role)
+            if key in seen:
+                continue
+            seen.add(key)
+            vals = [player_id, role]
+            for c in ALL_PCT_COLS:
+                vals.append(_nth_pct(row, PCT_DB_TO_DF[c], i))
+            rows.append(tuple(vals))
 
+    if not rows:
+        return 0
+
+    cols =['player_id', 'role'] + ALL_PCT_COLS
+    cols_sql = ', '.join(f'"{c}"' for c in cols)
     execute_values(
         cur,
-        """
-            INSERT INTO player_alternate_positions (player_id, position) 
+        f"""
+            INSERT INTO player_alternate_positions ({cols_sql})
             VALUES %s
-            ON CONFLICT DO NOTHING
+            ON CONFLICT (player_id, role) DO UPDATE SET
+                {', '.join(f'"{c}" = EXCLUDED."{c}"' for c in ALL_PCT_COLS)}
         """,
         rows
     )
-
-def insert_player_season_stats(cur, df: pd.DataFrame, player_id_map: dict[int, int], club_id_map: dict[int, int]):
-    rows = []
-    for _, row in df.iterrows():
-        fotmob_player_id = int(row['player_id']) if pd.notna(row['player_id']) else None
-        player_id = player_id_map.get(fotmob_player_id, None)
-        if player_id is None:
-            continue
-
-        vec = row['stats_vector']
-        if vec is None or vec == 'None':
-            continue
-        if isinstance(vec, str):
-            vec = ast.literal_eval(vec)
-        
-        vec_string ='[' + ','.join(f"{v:.8f}" for v in vec) + ']'
-
-        minutes_played = row['minutes_played'] if pd.notna(row['minutes_played']) else 0
-
-        rows.append((
-            player_id, '2024/2025', minutes_played, _float(row, 'npxg_per_90'),  
-            _float(row, 'shots_per_90'), _float(row, 'sot_per_90'), _float(row, 'headed_shots_per_90'),
-            _float(row, 'xa_per_90'), _float(row, 'succ_pass_per_90'), _float(row, 'succ_pass_rate'),
-            _float(row, 'acc_long_balls_per_90'), _float(row, 'succ_long_balls_rate'),
-            _float(row, 'chances_created_per_90'), _float(row, 'big_chances_created_per_90'),
-            _float(row, 'succ_crosses_per_90'), _float(row, 'succ_crosses_rate'), 
-            _float(row, 'succ_dribbles_per_90'), _float(row, 'succ_dribbles_rate'),
-            _float(row, 'duels_won_per_90'), _float(row, 'duels_won_rate'), 
-            _float(row, 'aerials_won_per_90'), _float(row, 'aerials_won_rate'),
-            _float(row, 'touches_per_90'), _float(row, 'touches_opp_box_per_90'),
-            _float(row, 'dispossessed_per_90'), _float(row, 'fouls_won_per_90'), 
-            _float(row, 'defcon_per_90'), _float(row, 'tackles_per_90'), 
-            _float(row, 'interceptions_per_90'), _float(row, 'blocks_per_90'), 
-            _float(row, 'fouls_committed_per_90'), _float(row, 'recoveries_per_90'), _float(row, 'poss_won_final_3rd_per_90'),
-            _float(row, 'succ_dribbles_def_per_90'), _float(row, 'clearances_per_90'),
-
-            _float(row, 'npxg_per_90_percentile'),  
-            _float(row, 'shots_per_90_percentile'), _float(row, 'sot_per_90_percentile'), _float(row, 'headed_shots_per_90_percentile'),
-            _float(row, 'xa_per_90_percentile'), _float(row, 'succ_pass_per_90_percentile'), _float(row, 'succ_pass_rate_percentile'),
-            _float(row, 'acc_long_balls_per_90_percentile'), _float(row, 'succ_long_balls_rate_percentile'),
-            _float(row, 'chances_created_per_90_percentile'), _float(row, 'big_chances_created_per_90_percentile'),
-            _float(row, 'succ_crosses_per_90_percentile'), _float(row, 'succ_crosses_rate_percentile'), 
-            _float(row, 'succ_dribbles_per_90_percentile'), _float(row, 'succ_dribbles_rate_percentile'),
-            _float(row, 'duels_won_per_90_percentile'), _float(row, 'duels_won_rate_percentile'), 
-            _float(row, 'aerials_won_per_90_percentile'), _float(row, 'aerials_won_rate_percentile'),
-            _float(row, 'touches_per_90_percentile'), _float(row, 'touches_opp_box_per_90_percentile'),
-            _float(row, 'dispossessed_per_90_percentile'), _float(row, 'fouls_won_per_90_percentile'), 
-            _float(row, 'defcon_per_90_percentile'), _float(row, 'tackles_per_90_percentile'), 
-            _float(row, 'interceptions_per_90_percentile'), _float(row, 'blocks_per_90_percentile'), 
-            _float(row, 'fouls_committed_per_90_percentile'), _float(row, 'recoveries_per_90_percentile'), _float(row, 'poss_won_final_3rd_per_90_percentile'),
-            _float(row, 'succ_dribbles_def_per_90_percentile'), _float(row, 'clearances_per_90_percentile'),   
-
-            _float(row, 'npxg_percentile'),  
-            _float(row, 'shots_percentile'), _float(row, 'sot_percentile'), _float(row, 'headed_shots_percentile'),
-            _float(row, 'xa_percentile'), _float(row, 'succ_pass_percentile'),
-            _float(row, 'acc_long_balls_percentile'),
-            _float(row, 'chances_created_percentile'), _float(row, 'big_chances_created_percentile'),
-            _float(row, 'succ_crosses_percentile'),
-            _float(row, 'succ_dribbles_percentile'),
-            _float(row, 'duels_won_percentile'), 
-            _float(row, 'aerials_won_percentile'), 
-            _float(row, 'touches_percentile'), _float(row, 'touches_opp_box_percentile'),
-            _float(row, 'dispossessed_percentile'), _float(row, 'fouls_won_percentile'), 
-            _float(row, 'defcon_percentile'), _float(row, 'tackles_percentile'), 
-            _float(row, 'interceptions_percentile'), _float(row, 'blocks_percentile'), 
-            _float(row, 'fouls_committed_percentile'), _float(row, 'recoveries_percentile'), _float(row, 'poss_won_final_3rd_percentile'),
-            _float(row, 'succ_dribbles_def_percentile'), _float(row, 'clearances_percentile'),   
-
-            row['umap_x'], row['umap_y'],
-            vec_string
-        ))
-
-    execute_values(
-        cur,
-        """
-            INSERT INTO player_season_stats (
-                player_id, season, minutes_played, 
-                
-                npxg_per90, shots_per90, shots_on_target_per90, 
-                headed_shots_per90, xa_per90, successful_passes_per90, successful_pass_rate,
-                accurate_long_balls_per90, accurate_long_balls_rate, chances_created_per90,
-                big_chances_created_per90, successful_crosses_per90, successful_cross_rate,
-                successful_dribbles_per90, successful_dribble_rate, duels_won_per90,
-                duel_success_rate, aerial_duels_won_per90, aerial_duel_success_rate,
-                touches_per90, opposition_box_touches_per90, dispossessed_per90,
-                fouls_won_per90, defcon_per90, tackles_per90, interceptions_per90,
-                blocks_per90, fouls_committed_per90, recoveries_per90,
-                possession_won_final_third_per90, dribbled_past_per90,
-                clearances_per90, 
-
-                npxg_per_90_percentile, shots_per_90_percentile, shots_on_target_per_90_percentile, 
-                headed_shots_per_90_percentile, xa_per_90_percentile, successful_passes_per_90_percentile, successful_pass_rate_percentile,
-                accurate_long_balls_per_90_percentile, accurate_long_balls_rate_percentile, chances_created_per_90_percentile,
-                big_chances_created_per_90_percentile, successful_crosses_per_90_percentile, successful_cross_rate_percentile,
-                successful_dribbles_per_90_percentile, successful_dribble_rate_percentile, duels_won_per_90_percentile,
-                duel_success_rate_percentile, aerial_duels_won_per_90_percentile, aerial_duel_success_rate_percentile,
-                touches_per_90_percentile, opposition_box_touches_per_90_percentile, dispossessed_per_90_percentile,
-                fouls_won_per_90_percentile, defcon_per_90_percentile, tackles_per_90_percentile, interceptions_per_90_percentile,
-                blocks_per_90_percentile, fouls_committed_per_90_percentile, recoveries_per_90_percentile,
-                possession_won_final_third_per_90_percentile, dribbled_past_per_90_percentile,
-                clearances_per_90_percentile,
-
-                npxg_percentile, shots_percentile, shots_on_target_percentile, 
-                headed_shots_percentile, xa_percentile, successful_passes_percentile,
-                accurate_long_balls_percentile, chances_created_percentile,
-                big_chances_created_percentile, successful_crosses_percentile,
-                successful_dribbles_percentile, duels_won_percentile,
-                aerial_duels_won_percentile,
-                touches_percentile, opposition_box_touches_percentile, dispossessed_percentile,
-                fouls_won_percentile, defcon_percentile, tackles_percentile, interceptions_percentile,
-                blocks_percentile, fouls_committed_percentile, recoveries_percentile,
-                possession_won_final_third_percentile, dribbled_past_percentile,
-                clearances_percentile,
-
-                umap_x, umap_y,
-                stats_vector
-            ) VALUES %s
-            ON CONFLICT DO NOTHING
-        """,
-        rows
-    )
+    return len(rows)
 
 def run():
     print("=" * 60)
@@ -596,10 +618,8 @@ def run():
         print(f"     {len(player_id_map)} players")
  
         print("  -> player_alternate_positions")
-        insert_player_alternate_positions(cur, df, player_id_map)
- 
-        print("  -> player_season_stats")
-        insert_player_season_stats(cur, df, player_id_map, club_id_map)
+        n_alt = insert_player_alternate_positions(cur, df, player_id_map)
+        print(f"     {n_alt} alternate roles")
  
         conn.commit()
         print("\nOK: All data committed successfully.")

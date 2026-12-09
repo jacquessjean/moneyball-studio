@@ -18,144 +18,181 @@ class Club(BaseModel):
     league: Optional[League] = None
     logo_url: Optional[str] = None
 
-class PlayerStats(BaseModel):
-    # All 32 stat columns from player_season_stats (plus minutes_played).
-    # The 17-dim PCA stats_vector that drives cosine similarity lives
-    # server-side only and is never sent here.
-    id: int
-    minutes_played: Optional[int] = None
-    # Attacking
-    npxg_per90: Optional[float] = None
+class AlternateRole(BaseModel):
+    role: str
     npxg_per_90_percentile: Optional[float] = None
-    npxg_percentile: Optional[float] = None
-    shots_per90: Optional[float] = None
     shots_per_90_percentile: Optional[float] = None
-    shots_percentile: Optional[float] = None
-    shots_on_target_per90: Optional[float] = None
     shots_on_target_per_90_percentile: Optional[float] = None
-    shots_on_target_percentile: Optional[float] = None
-    headed_shots_per90: Optional[float] = None
     headed_shots_per_90_percentile: Optional[float] = None
-    headed_shots_percentile: Optional[float] = None
-    xa_per90: Optional[float] = None
     xa_per_90_percentile: Optional[float] = None
-    xa_percentile: Optional[float] = None
-    chances_created_per90: Optional[float] = None
-    chances_created_per_90_percentile: Optional[float] = None
-    chances_created_percentile: Optional[float] = None
-    big_chances_created_per90: Optional[float] = None
-    big_chances_created_per_90_percentile: Optional[float] = None
-    big_chances_created_percentile: Optional[float] = None
-    successful_crosses_per90: Optional[float] = None
-    successful_crosses_per_90_percentile: Optional[float] = None
-    successful_crosses_percentile: Optional[float] = None
-    successful_cross_rate: Optional[float] = None
-    successful_cross_rate_percentile: Optional[float] = None
-    opposition_box_touches_per90: Optional[float] = None
-    opposition_box_touches_per_90_percentile: Optional[float] = None
-    opposition_box_touches_percentile: Optional[float] = None
-    # Possession & progression
-    successful_passes_per90: Optional[float] = None
     successful_passes_per_90_percentile: Optional[float] = None
-    successful_passes_percentile: Optional[float] = None
-    successful_pass_rate: Optional[float] = None
     successful_pass_rate_percentile: Optional[float] = None
-    accurate_long_balls_per90: Optional[float] = None
     accurate_long_balls_per_90_percentile: Optional[float] = None
-    accurate_long_balls_percentile: Optional[float] = None
-    accurate_long_balls_rate: Optional[float] = None
     accurate_long_balls_rate_percentile: Optional[float] = None
-    successful_dribbles_per90: Optional[float] = None
+    chances_created_per_90_percentile: Optional[float] = None
+    big_chances_created_per_90_percentile: Optional[float] = None
+    successful_crosses_per_90_percentile: Optional[float] = None
+    successful_cross_rate_percentile: Optional[float] = None
     successful_dribbles_per_90_percentile: Optional[float] = None
-    successful_dribbles_percentile: Optional[float] = None
-    successful_dribble_rate: Optional[float] = None
     successful_dribble_rate_percentile: Optional[float] = None
-    touches_per90: Optional[float] = None
-    touches_per_90_percentile: Optional[float] = None
-    touches_percentile: Optional[float] = None
-    dispossessed_per90: Optional[float] = None
-    dispossessed_per_90_percentile: Optional[float] = None
-    dispossessed_percentile: Optional[float] = None
-    fouls_won_per90: Optional[float] = None
-    fouls_won_per_90_percentile: Optional[float] = None
-    fouls_won_percentile: Optional[float] = None
-    duels_won_per90: Optional[float] = None
     duels_won_per_90_percentile: Optional[float] = None
-    duels_won_percentile: Optional[float] = None
-    duel_success_rate: Optional[float] = None
     duel_success_rate_percentile: Optional[float] = None
-    # Defending & physical
-    aerial_duels_won_per90: Optional[float] = None
     aerial_duels_won_per_90_percentile: Optional[float] = None
-    aerial_duels_won_percentile: Optional[float] = None
-    aerial_duel_success_rate: Optional[float] = None
     aerial_duel_success_rate_percentile: Optional[float] = None
-    tackles_per90: Optional[float] = None
-    tackles_per_90_percentile: Optional[float] = None
-    tackles_percentile: Optional[float] = None
-    interceptions_per90: Optional[float] = None
-    interceptions_per_90_percentile: Optional[float] = None
-    interceptions_percentile: Optional[float] = None
-    blocks_per90: Optional[float] = None
-    blocks_per_90_percentile: Optional[float] = None
-    blocks_percentile: Optional[float] = None
-    clearances_per90: Optional[float] = None
-    clearances_per_90_percentile: Optional[float] = None
-    clearances_percentile: Optional[float] = None
-    recoveries_per90: Optional[float] = None
-    recoveries_per_90_percentile: Optional[float] = None
-    recoveries_percentile: Optional[float] = None
-    possession_won_final_third_per90: Optional[float] = None
-    possession_won_final_third_per_90_percentile: Optional[float] = None
-    possession_won_final_third_percentile: Optional[float] = None
-    dribbled_past_per90: Optional[float] = None
-    dribbled_past_per_90_percentile: Optional[float] = None
-    dribbled_past_percentile: Optional[float] = None
-    fouls_committed_per90: Optional[float] = None
-    fouls_committed_per_90_percentile: Optional[float] = None
-    fouls_committed_percentile: Optional[float] = None
-    defcon_per90: Optional[float] = None
+    touches_per_90_percentile: Optional[float] = None
+    opposition_box_touches_per_90_percentile: Optional[float] = None
+    dispossessed_per_90_percentile: Optional[float] = None
+    fouls_won_per_90_percentile: Optional[float] = None
     defcon_per_90_percentile: Optional[float] = None
+    tackles_per_90_percentile: Optional[float] = None
+    interceptions_per_90_percentile: Optional[float] = None
+    blocks_per_90_percentile: Optional[float] = None
+    fouls_committed_per_90_percentile: Optional[float] = None
+    recoveries_per_90_percentile: Optional[float] = None
+    possession_won_final_third_per_90_percentile: Optional[float] = None
+    dribbled_past_per_90_percentile: Optional[float] = None
+    clearances_per_90_percentile: Optional[float] = None
+    npxg_percentile: Optional[float] = None
+    shots_percentile: Optional[float] = None
+    shots_on_target_percentile: Optional[float] = None
+    headed_shots_percentile: Optional[float] = None
+    xa_percentile: Optional[float] = None
+    successful_passes_percentile: Optional[float] = None
+    accurate_long_balls_percentile: Optional[float] = None
+    chances_created_percentile: Optional[float] = None
+    big_chances_created_percentile: Optional[float] = None
+    successful_crosses_percentile: Optional[float] = None
+    successful_dribbles_percentile: Optional[float] = None
+    duels_won_percentile: Optional[float] = None
+    aerial_duels_won_percentile: Optional[float] = None
+    touches_percentile: Optional[float] = None
+    opposition_box_touches_percentile: Optional[float] = None
+    dispossessed_percentile: Optional[float] = None
+    fouls_won_percentile: Optional[float] = None
     defcon_percentile: Optional[float] = None
+    tackles_percentile: Optional[float] = None
+    interceptions_percentile: Optional[float] = None
+    blocks_percentile: Optional[float] = None
+    fouls_committed_percentile: Optional[float] = None
+    recoveries_percentile: Optional[float] = None
+    possession_won_final_third_percentile: Optional[float] = None
+    dribbled_past_percentile: Optional[float] = None
+    clearances_percentile: Optional[float] = None
 
 class PlayerSummary(BaseModel):
     id: int
     name: str
     country: Optional[Country] = None
-    # Broad role used for colour-coding / the All·Attackers·Midfielders·Defenders
-    # segmented control. One of: "Attack", "Midfield", "Defender".
     category: Optional[str] = None
-    # Specific role group used for role-specific radar views.
-    # One of: "Striker", "Creative Attacker", "Midfielder", "Fullback", "Center Back".
     role: Optional[str] = None
-    # Specific role shown on cards/pills, e.g. "CM", "LW", "CB".
     main_position: Optional[str] = None
-    # Other roles the player can fill (specific codes), used by the position filter.
     alternate_positions: list[str] = Field(default_factory=list)
+    alternate_roles: list[AlternateRole] = Field(default_factory=list)
     age: Optional[int] = None
     club: Optional[Club] = None
     photo_url: Optional[str] = None
     current_market_value_eur: Optional[int] = None
-    season_stats: Optional[PlayerStats] = None
+    # Raw per-90 stats
+    minutes_played: Optional[int] = None
+    npxg_per90: Optional[float] = None
+    shots_per90: Optional[float] = None
+    shots_on_target_per90: Optional[float] = None
+    headed_shots_per90: Optional[float] = None
+    xa_per90: Optional[float] = None
+    successful_passes_per90: Optional[float] = None
+    successful_pass_rate: Optional[float] = None
+    accurate_long_balls_per90: Optional[float] = None
+    accurate_long_balls_rate: Optional[float] = None
+    chances_created_per90: Optional[float] = None
+    big_chances_created_per90: Optional[float] = None
+    successful_crosses_per90: Optional[float] = None
+    successful_cross_rate: Optional[float] = None
+    successful_dribbles_per90: Optional[float] = None
+    successful_dribble_rate: Optional[float] = None
+    duels_won_per90: Optional[float] = None
+    duel_success_rate: Optional[float] = None
+    aerial_duels_won_per90: Optional[float] = None
+    aerial_duel_success_rate: Optional[float] = None
+    touches_per90: Optional[float] = None
+    opposition_box_touches_per90: Optional[float] = None
+    dispossessed_per90: Optional[float] = None
+    fouls_won_per90: Optional[float] = None
+    defcon_per90: Optional[float] = None
+    tackles_per90: Optional[float] = None
+    interceptions_per90: Optional[float] = None
+    blocks_per90: Optional[float] = None
+    fouls_committed_per90: Optional[float] = None
+    recoveries_per90: Optional[float] = None
+    possession_won_final_third_per90: Optional[float] = None
+    dribbled_past_per90: Optional[float] = None
+    clearances_per90: Optional[float] = None
+    # Primary role per-90 percentiles
+    npxg_per_90_percentile: Optional[float] = None
+    shots_per_90_percentile: Optional[float] = None
+    shots_on_target_per_90_percentile: Optional[float] = None
+    headed_shots_per_90_percentile: Optional[float] = None
+    xa_per_90_percentile: Optional[float] = None
+    successful_passes_per_90_percentile: Optional[float] = None
+    successful_pass_rate_percentile: Optional[float] = None
+    accurate_long_balls_per_90_percentile: Optional[float] = None
+    accurate_long_balls_rate_percentile: Optional[float] = None
+    chances_created_per_90_percentile: Optional[float] = None
+    big_chances_created_per_90_percentile: Optional[float] = None
+    successful_crosses_per_90_percentile: Optional[float] = None
+    successful_cross_rate_percentile: Optional[float] = None
+    successful_dribbles_per_90_percentile: Optional[float] = None
+    successful_dribble_rate_percentile: Optional[float] = None
+    duels_won_per_90_percentile: Optional[float] = None
+    duel_success_rate_percentile: Optional[float] = None
+    aerial_duels_won_per_90_percentile: Optional[float] = None
+    aerial_duel_success_rate_percentile: Optional[float] = None
+    touches_per_90_percentile: Optional[float] = None
+    opposition_box_touches_per_90_percentile: Optional[float] = None
+    dispossessed_per_90_percentile: Optional[float] = None
+    fouls_won_per_90_percentile: Optional[float] = None
+    defcon_per_90_percentile: Optional[float] = None
+    tackles_per_90_percentile: Optional[float] = None
+    interceptions_per_90_percentile: Optional[float] = None
+    blocks_per_90_percentile: Optional[float] = None
+    fouls_committed_per_90_percentile: Optional[float] = None
+    recoveries_per_90_percentile: Optional[float] = None
+    possession_won_final_third_per_90_percentile: Optional[float] = None
+    dribbled_past_per_90_percentile: Optional[float] = None
+    clearances_per_90_percentile: Optional[float] = None
+    # Primary role total percentiles
+    npxg_percentile: Optional[float] = None
+    shots_percentile: Optional[float] = None
+    shots_on_target_percentile: Optional[float] = None
+    headed_shots_percentile: Optional[float] = None
+    xa_percentile: Optional[float] = None
+    successful_passes_percentile: Optional[float] = None
+    accurate_long_balls_percentile: Optional[float] = None
+    chances_created_percentile: Optional[float] = None
+    big_chances_created_percentile: Optional[float] = None
+    successful_crosses_percentile: Optional[float] = None
+    successful_dribbles_percentile: Optional[float] = None
+    duels_won_percentile: Optional[float] = None
+    aerial_duels_won_percentile: Optional[float] = None
+    touches_percentile: Optional[float] = None
+    opposition_box_touches_percentile: Optional[float] = None
+    dispossessed_percentile: Optional[float] = None
+    fouls_won_percentile: Optional[float] = None
+    defcon_percentile: Optional[float] = None
+    tackles_percentile: Optional[float] = None
+    interceptions_percentile: Optional[float] = None
+    blocks_percentile: Optional[float] = None
+    fouls_committed_percentile: Optional[float] = None
+    recoveries_percentile: Optional[float] = None
+    possession_won_final_third_percentile: Optional[float] = None
+    dribbled_past_percentile: Optional[float] = None
+    clearances_percentile: Optional[float] = None
     umap_x: Optional[float] = None
     umap_y: Optional[float] = None
 
 class PlayerDetail(PlayerSummary):
-    id: int
-    name: str
-    age: Optional[int] = None
     date_of_birth: Optional[str] = None
-    category: Optional[str] = None
-    role: Optional[str] = None
-    main_position: Optional[str] = None
-    alternate_positions: list[str] = Field(default_factory=list)
     preferred_foot: Optional[str] = None
     height_cm: Optional[int] = None
-    country: Optional[Country] = None
-    club: Optional[Club] = None
-    photo_url: Optional[str] = None
-    current_market_value_eur: Optional[int] = None
-    season_stats: Optional[PlayerStats] = None
 
 class SimilarPlayer(BaseModel):
     player: PlayerSummary

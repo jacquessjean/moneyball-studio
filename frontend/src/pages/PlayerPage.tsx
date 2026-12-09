@@ -4,6 +4,7 @@ import { motion } from 'framer-motion'
 import { usePlayer } from '@/hooks/usePlayers'
 import { METRICS, METRIC_GROUPS, ROLE_METRICS, type Role } from '@/lib/metrics'
 import { radarFor } from '@/lib/percentiles'
+import { resolvePlayerPercentiles, availableRoles } from '@/lib/resolve-player'
 import type { MetricKey } from '@/api/types'
 import { PageTransition } from '@/components/PageTransition'
 import { SmartImage } from '@/components/SmartImage'
@@ -21,8 +22,13 @@ export function PlayerPage() {
 
   const { data: player, isLoading, isError, error, refetch } = usePlayer(playerId)
 
+  // Role selection — defaults to primary role
+  const [selectedRole, setSelectedRole] = useState<string | null>(null)
+  const roles = player ? availableRoles(player) : []
+  const resolved = player ? resolvePlayerPercentiles(player, selectedRole) : null
+
   // Radar view toggle
-  const playerRole = (player?.role as Role | null) ?? null
+  const playerRole = (resolved?.role as Role | null) ?? null
   const keyToCategory = useMemo(() => {
     const map = new Map<MetricKey, string>()
     for (const g of METRIC_GROUPS) {
@@ -74,13 +80,13 @@ export function PlayerPage() {
     return map
   }, [radarView, playerRole, activeRadarKeys, keyToCategory])
   const activeRadarSeries = useMemo(() => {
-    const pts = radarFor(player?.season_stats ?? null, activeRadarKeys)
-    const color = categoryColor(player?.category ?? null)
-    return [{ name: player?.name ?? '', color, points: pts }]
-  }, [player, activeRadarKeys])
+    const pts = radarFor(resolved ?? null, activeRadarKeys)
+    const color = categoryColor(resolved?.category ?? null)
+    return [{ name: resolved?.name ?? '', color, points: pts }]
+  }, [resolved, activeRadarKeys])
 
   // All stats percentile points for standout traits
-  const radarPoints = useMemo(() => radarFor(player?.season_stats ?? null), [player])
+  const radarPoints = useMemo(() => radarFor(resolved ?? null), [resolved])
 
   if (isLoading) return <div className="max-w-[1400px] mx-auto px-5 sm:px-8 py-20"><Spinner label="Loading profile…" /></div>
   if (isError || !player)
@@ -191,12 +197,40 @@ export function PlayerPage() {
         <div>
           <SectionTitle>Season breakdown</SectionTitle>
           <div className="text-[11px] text-chalk-faint font-semibold uppercase tracking-wider mb-3">
-            {player.season_stats?.minutes_played
-              ? `${player.season_stats.minutes_played.toLocaleString()} minutes played`
+            {player.minutes_played
+              ? `${player.minutes_played.toLocaleString()} minutes played`
               : 'No minutes recorded'}
           </div>
-          {player.season_stats ? (
-            <StatTable stats={player.season_stats} />
+
+          {/* Role selector */}
+          {roles.length > 1 && (
+            <div className="flex flex-wrap gap-1.5 mb-4">
+              {roles.map((r) => {
+                const active = (selectedRole ?? player.role) === r
+                return (
+                  <button
+                    key={r}
+                    onClick={() => setSelectedRole(r === player.role ? null : r)}
+                    className="relative px-3 py-1.5 text-xs font-semibold rounded-lg transition-colors whitespace-nowrap"
+                    style={{
+                      color: active ? '#fff' : 'var(--color-chalk-dim)',
+                      background: active
+                        ? `color-mix(in srgb, ${accent} 30%, var(--color-ink-600))`
+                        : 'var(--color-ink-800)',
+                    }}
+                  >
+                    {r}
+                    {r === player.role && (
+                      <span className="ml-1 text-[9px] uppercase tracking-wider opacity-60">primary</span>
+                    )}
+                  </button>
+                )
+              })}
+            </div>
+          )}
+
+          {player.minutes_played ? (
+            <StatTable stats={resolved ?? player} />
           ) : (
             <div className="rounded-xl surface p-8 text-center text-chalk-faint">No stats recorded for this season.</div>
           )}

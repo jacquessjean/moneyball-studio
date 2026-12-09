@@ -1,7 +1,7 @@
 import type { MetricMeta } from '@/api/types'
 
 // All positive-directed stat metrics in canonical display order, with rendering
-// metadata. Each maps 1:1 to a real player_season_stats column exposed by the API.
+// metadata. Each maps 1:1 to a real players column exposed by the API.
 // Rate metrics are stored 0–100, so they render with `isPercent`.
 // Negative indicators (dispossessed, dribbled past, fouls committed, defcon) are
 // intentionally excluded because the percentile engine assumes higher = better.

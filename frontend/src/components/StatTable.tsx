@@ -1,13 +1,13 @@
 import { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import type { PlayerStats } from '@/api/types'
+import type { PlayerSummary } from '@/api/types'
 import { percentileKey, totalPercentileKey } from '@/lib/percentiles'
 import { METRIC_GROUPS, METRICS } from '@/lib/metrics'
 import { formatStat, topPercent, categoryColor } from '@/lib/format'
 import { StatBar } from './primitives'
 
 interface StatTableProps {
-  stats: PlayerStats | null
+  stats: PlayerSummary | null
 }
 
 type StatView = 'per90' | 'total'
@@ -72,9 +72,9 @@ export function StatTable({ stats }: StatTableProps) {
             <div className="rounded-xl surface divide-y divide-ink-700/70">
               {group.keys.map((key) => {
                 const meta = METRICS.find((m) => m.key === key)!
-                const raw = stats?.[key] ?? null
+                const raw = (stats?.[key] as number | null) ?? null
                 const pctKey = view === 'per90' ? percentileKey(key) : totalPercentileKey(key)
-                const pct = stats?.[pctKey] ?? 0
+                const pct = (stats?.[pctKey] as number) ?? 0
                 const displayValue = view === 'total' && !meta.isPercent
                   ? formatTotal(toTotal(raw, minutes))
                   : formatStat(raw, meta.isPercent)

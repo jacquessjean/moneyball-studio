@@ -945,7 +945,7 @@ def get_player_info(fotmob_id: int = 292462):
         fotmob_id: Fotmob player ID (int)
         team_id: Fotmob team ID (int)
     Output:
-        tuple: (fotmob_id, club_id, name, date_of_birth, height_in_cm, preferred_foot, country_of_citizenship, primary_position, positions)
+        tuple: (fotmob_id, club_id, name, date_of_birth, height_in_cm, preferred_foot, country_of_citizenship, positions)
     """
     # price = get_player_price(tm_id)
     url = f"https://www.fotmob.com/api/data/playerData?id={fotmob_id}"
@@ -981,12 +981,13 @@ def get_player_info(fotmob_id: int = 292462):
         position_info = json['positionDescription']['nonPrimaryPositions']
     except KeyError:
         position_info = []
-    positions = []
+    alt_positions = []
     for p in position_info:
-        positions.append(POSITION_MAP[p['label']] if p['label'] in POSITION_MAP.keys() else p['label'])
-    positions = ','.join(positions) if positions else None
+        alt_positions.append(POSITION_MAP[p['label']] if p['label'] in POSITION_MAP.keys() else p['label'])
+    all_positions = [primary_position] + alt_positions
+    positions = ','.join(all_positions)
     team_id = json['primaryTeam']['teamId']
-    return (fotmob_id, team_id, name, dob, height_cm, foot, country, primary_position, positions)
+    return (fotmob_id, team_id, name, dob, height_cm, foot, country, positions)
 
 
 def _process_single_player_info(player_data):
@@ -1033,7 +1034,7 @@ def get_all_players_info():
 
             if stats is not None:
                 write_header = not os.path.exists(os.path.join('data', 'raw', 'fotmob_players_info.csv'))
-                pd.DataFrame([stats], columns=['fotmob_id', 'team_id', 'name', 'dob', 'height_cm', 'preferred_foot', 'country', 'category', 'positions']).to_csv(
+                pd.DataFrame([stats], columns=['fotmob_id', 'team_id', 'name', 'dob', 'height_cm', 'preferred_foot', 'country', 'positions']).to_csv(
                     os.path.join('data', 'raw', 'fotmob_players_info.csv'), 
                     mode='a', 
                     header=write_header, 
@@ -1339,13 +1340,13 @@ def run():
     # print("Getting all players information...")
     # get_all_players_info()
     # print("Merging FotMob and Transfermarkt players...")
-    merge_players()
+    # merge_players()
     # print("Getting all players prices...")
     # get_all_players_prices()
     # print("Combining player info and values...")
     # join_value_and_info()
-    # print("Getting all players statistics...")
-    # get_all_players_stats()
+    print("Getting all players statistics...")
+    get_all_players_stats()
 
 if __name__ == "__main__":
     run()

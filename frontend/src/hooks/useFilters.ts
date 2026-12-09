@@ -175,7 +175,7 @@ function sortPlayers(players: PlayerSummary[], sort: SortKey): PlayerSummary[] {
   if (sort.startsWith('stat:')) {
     const key = sort.slice(5) as MetricKey
     // Best first; players missing the stat sink to the bottom.
-    return arr.sort((a, b) => (b.season_stats?.[key] ?? -Infinity) - (a.season_stats?.[key] ?? -Infinity))
+    return arr.sort((a, b) => (b[key] ?? -Infinity) - (a[key] ?? -Infinity))
   }
   switch (sort) {
     case 'name':
