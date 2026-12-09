@@ -1,0 +1,1183 @@
+club_id,name,short_name,abbreviation,country_id,domestic_competition_id,is_national_team,city,squad_size,average_age,total_market_value_eur,market_value_date,url,country_name
+10,Arminia Bielefeld,Arm. Bielefeld,DSC,40,L2,False,Bielefeld,27,25.76,20150000,2026-12-08,https://www.transfermarkt.com/arminia-bielefeld/startseite/verein/10,Germany
+10002,Derby County U18,Derby U18,DER,189,GB18,False,Derby,23,17.79,,,https://www.transfermarkt.com/derby-county-u18/startseite/verein/10002,England
+10004,Paris FC,Paris FC,PFC,50,FR1,False,Orly,25,26.41,232400000,2026-12-08,https://www.transfermarkt.com/paris-fc/startseite/verein/10004,France
+1002,FC Flora Tallinn,FC Flora,Flora,47,EST1,False,Tallinn,25,23.05,3585000,2026-12-08,https://www.transfermarkt.com/fc-flora-tallinn/startseite/verein/1002,Estonia
+1003,Leicester City,Leicester,LEI,189,GB3,False,Leicester,28,25.86,57150000,2026-12-08,https://www.transfermarkt.com/leicester-city/startseite/verein/1003,England
+1005,US Lecce,Lecce,Lecce,75,IT1,False,Lecce,32,24.86,82375000,2026-12-08,https://www.transfermarkt.com/us-lecce/startseite/verein/1005,Italy
+1006,Borussia Mönchengladbach II,M'gladbach II,BMG 2,40,RLW3,False,Mönchengladbach,30,21.21,5770000,2026-12-08,https://www.transfermarkt.com/borussia-moenchengladbach-ii/startseite/verein/1006,Germany
+1008,HJK Helsinki,HJK Helsinki,HJK,49,FI1,False,Helsinki,30,25.4,6350000,2026-12-08,https://www.transfermarkt.com/hjk-helsinki/startseite/verein/1008,Finland
+1010,Watford FC,Watford,WAT,189,GB2,False,Watford,30,25.36,91150000,2026-12-08,https://www.transfermarkt.com/watford-fc/startseite/verein/1010,England
+1011,Halmstads BK,Halmstads BK,HBK,147,SE1,False,Halmstad,26,25.09,10050000,2026-12-08,https://www.transfermarkt.com/halmstads-bk/startseite/verein/1011,Sweden
+10140,SC Covilhã,SC Covilhã,SCC,136,PT3A,False,Covilhã,26,24.11,150000,2026-12-08,https://www.transfermarkt.com/sc-covilha/startseite/verein/10140,Portugal
+10161,Leeds United U18,Leeds U18,LEE,189,GB18,False,Leeds,28,17.67,,,https://www.transfermarkt.com/leeds-united-u18/startseite/verein/10161,England
+102,VfB Stuttgart II,Stuttgart II,VfB 2,40,L3,False,Stuttgart,30,21.88,11425000,2026-12-08,https://www.transfermarkt.com/vfb-stuttgart-ii/startseite/verein/102,Germany
+1020,Portsmouth FC,Portsmouth,POR,189,GB2,False,Portsmouth ,33,25.53,45725000,2026-12-08,https://www.transfermarkt.com/portsmouth-fc/startseite/verein/1020,England
+10200,Valencia CF U19,Valencia U19,,157,,False,Valencia,15,18.54,,,https://www.transfermarkt.com/valencia-cf-u19/startseite/verein/10200,Spain
+10217,Sarpsborg 08 FF,Sarpsborg 08,S08,125,NO1,False,Sarpsborg,23,25.54,17500000,2026-12-08,https://www.transfermarkt.com/sarpsborg-08-ff/startseite/verein/10217,Norway
+1022,Cerezo Osaka,Cerezo Osaka,Cerezo,77,JAP1,False,"Sakai - Osaka, Osaka",31,26.54,15400000,2026-12-08,https://www.transfermarkt.com/cerezo-osaka/startseite/verein/1022,Japan
+1023,Sociedade Esportiva Palmeiras,Palmeiras,PAL,26,BRA1,False,São Paulo,27,27.16,218575000,2026-12-08,https://www.transfermarkt.com/sociedade-esportiva-palmeiras/startseite/verein/1023,Brazil
+1025,Bologna FC 1909,Bologna,Bolo,75,IT1,False,Bologna,28,26.89,229150000,2026-12-08,https://www.transfermarkt.com/bologna-fc-1909/startseite/verein/1025,Italy
+1027,Bradford City,Bradford,BRA,189,GB3,False,Bradford,26,27.38,11175000,2026-12-08,https://www.transfermarkt.com/bradford-city/startseite/verein/1027,England
+1028,Millwall FC,Millwall,MIL,189,GB2,False,London  ,30,25.89,85825000,2026-12-08,https://www.transfermarkt.com/millwall-fc/startseite/verein/1028,England
+1029,CA Vélez Sarsfield,Vélez Sarsfield,Vélez,9,ARGC,False,Buenos Aires,27,25.09,39700000,2026-12-08,https://www.transfermarkt.com/ca-velez-sarsfield/startseite/verein/1029,Argentina
+1030,AA Argentinos Juniors,Argentinos Jrs.,AAAJ,9,ARGC,False,Buenos Aires,30,25.95,36200000,2026-12-08,https://www.transfermarkt.com/aa-argentinos-juniors/startseite/verein/1030,Argentina
+1031,Luton Town,Luton,LUT,189,GB3,False,Luton,26,26.47,21625000,2026-12-08,https://www.transfermarkt.com/luton-town/startseite/verein/1031,England
+1032,Reading FC,Reading,REA,189,GB3,False,Reading,25,26.6,12375000,2026-12-08,https://www.transfermarkt.com/reading-fc/startseite/verein/1032,England
+10330,SL Benfica B,Benfica B,SLB B,136,PO2,False,Lisboa,30,19.72,35700000,2026-12-08,https://www.transfermarkt.com/sl-benfica-b/startseite/verein/10330,Portugal
+10331,FC Porto B,FC Porto B,FCP B,136,PO2,False,Porto,29,20.36,27150000,2026-12-08,https://www.transfermarkt.com/fc-porto-b/startseite/verein/10331,Portugal
+1034,Grimsby Town,Grimsby Town,GRI,189,GB4,False,"Grimsby, South Humberside",30,24.72,4225000,2026-12-08,https://www.transfermarkt.com/grimsby-town/startseite/verein/1034,England
+1035,Sheffield Wednesday,Sheff Wed,SHW,189,GB3,False,Sheffield,28,26.69,20850000,2026-12-08,https://www.transfermarkt.com/sheffield-wednesday/startseite/verein/1035,England
+1037,Club Universidad de Chile,U. de Chile,UCH,33,CLPD,False,Santiago de Chile,23,29.31,14775000,2026-12-08,https://www.transfermarkt.com/club-universidad-de-chile/startseite/verein/1037,Chile
+1038,UC Sampdoria,Sampdoria,Samp,75,IT2,False,Genova,28,27.32,36500000,2026-12-08,https://www.transfermarkt.com/uc-sampdoria/startseite/verein/1038,Italy
+1039,Queens Park Rangers,QPR,QPR,189,GB2,False,London,28,24.91,75150000,2026-12-08,https://www.transfermarkt.com/queens-park-rangers/startseite/verein/1039,England
+10391,Eastleigh FC,Eastleigh,EAS,189,CNAT,False,Eastleigh ,25,26.38,550000,2026-12-08,https://www.transfermarkt.com/eastleigh-fc/startseite/verein/10391,England
+1041,Olympique Lyon,Lyon,OL,50,FR1,False,Décines-Charpieu,29,25.08,277000000,2026-12-08,https://www.transfermarkt.com/olympique-lyon/startseite/verein/1041,France
+1042,Crewe Alexandra,Crewe Alexandra,CRE,189,GB4,False,Crewe  ,23,24.99,4450000,2026-12-08,https://www.transfermarkt.com/crewe-alexandra/startseite/verein/1042,England
+1044,Djurgårdens IF,Djurgården,DIF,147,SE1,False,Stockholm,33,23.66,43800000,2026-12-08,https://www.transfermarkt.com/djurgaardens-if/startseite/verein/1044,Sweden
+1045,Notts County,Notts County,NOT,189,GB3,False,Nottingham  ,30,26.13,8400000,2026-12-08,https://www.transfermarkt.com/notts-county/startseite/verein/1045,England
+1047,Como 1907,Como,Como,75,IT1,False,Como,27,25.76,568150000,2026-12-08,https://www.transfermarkt.com/como-1907/startseite/verein/1047,Italy
+10482,Kairat Almaty,Kairat Almaty,Kairat,81,KAS1,False,Almaty,25,24.68,11275000,2026-12-08,https://www.transfermarkt.com/kairat-almaty/startseite/verein/10482,Kazakhstan
+1049,Valencia CF,Valencia,VAL,157,ES1,False,Valencia,30,26.9,156700000,2026-12-08,https://www.transfermarkt.com/valencia-cf/startseite/verein/1049,Spain
+105,SV Darmstadt 98,Darmstadt 98,D98,40,L2,False,Darmstadt,32,25.91,25150000,2026-12-08,https://www.transfermarkt.com/sv-darmstadt-98/startseite/verein/105,Germany
+1050,Villarreal CF,Villarreal,VIL,157,ES1,False,Villarreal,25,26.23,368050000,2026-12-08,https://www.transfermarkt.com/villarreal-cf/startseite/verein/1050,Spain
+1053,Aalborg BK,Aalborg BK,AaB,39,DK2,False,Aalborg Øst,27,24.74,10975000,2026-12-08,https://www.transfermarkt.com/aalborg-bk/startseite/verein/1053,Denmark
+1057,Bryne FK,Bryne,BFK,125,NO2,False,Bryne,22,23.87,5225000,2026-12-08,https://www.transfermarkt.com/bryne-fk/startseite/verein/1057,Norway
+1058,Odds BK,Odd,Odd,125,NO2,False,Skien,25,24.63,9425000,2026-12-08,https://www.transfermarkt.com/odds-bk/startseite/verein/1058,Norway
+1059,Hammarby IF,Hammarby,HIF,147,SE1,False,Årsta,29,23.49,46400000,2026-12-08,https://www.transfermarkt.com/hammarby-if/startseite/verein/1059,Sweden
+1060,Colchester United,Colchester Utd.,COL,189,GB4,False,Colchester Essex,24,26.13,4225000,2026-12-08,https://www.transfermarkt.com/colchester-united/startseite/verein/1060,England
+1061,Los Angeles Galaxy,LA Galaxy,LA,184,MLS1,False,Carson,30,27.68,47375000,2026-12-08,https://www.transfermarkt.com/los-angeles-galaxy/startseite/verein/1061,United States
+1063,Viborg FF,Viborg FF,VFF,39,DK1,False,Viborg,25,23.75,26225000,2026-12-08,https://www.transfermarkt.com/viborg-ff/startseite/verein/1063,Denmark
+10632,CA Rentistas,Rentistas,CAR,179,UR2T,False,Montevideo,27,26.63,4020000,2026-12-08,https://www.transfermarkt.com/ca-rentistas/startseite/verein/10632,Uruguay
+1064,Maccabi Haifa,Maccabi Haifa,MHaifa,74,ISR1,False,Haifa,32,25.55,25975000,2026-12-08,https://www.transfermarkt.com/maccabi-haifa/startseite/verein/1064,Israel
+1066,Nagoya Grampus,Nagoya Grampus,Grampu,77,JAP1,False,"Toyota - Nagoya, Aichi",32,27.57,13350000,2026-12-08,https://www.transfermarkt.com/nagoya-grampus/startseite/verein/1066,Japan
+1071,Wigan Athletic,Wigan,WIG,189,GB3,False,Wigan,29,24.31,12225000,2026-12-08,https://www.transfermarkt.com/wigan-athletic/startseite/verein/1071,England
+1072,Peterborough United,Peterborough,PET,189,GB3,False,Peterborough ,29,23.32,7700000,2026-12-08,https://www.transfermarkt.com/peterborough-united/startseite/verein/1072,England
+10732,Watford FC U18,Watford U18,,189,,False,Watford,13,17.95,,,https://www.transfermarkt.com/watford-fc-u18/startseite/verein/10732,England
+10734,The New Saints,The New Saints,TNS,191,WAL1,False,"Whittington, Shropshire, England",25,25.51,2175000,2026-12-08,https://www.transfermarkt.com/the-new-saints/startseite/verein/10734,Wales
+1074,Tranmere Rovers,Tranmere,TRA,189,GB4,False,Birkenhead,28,27.07,3875000,2026-12-08,https://www.transfermarkt.com/tranmere-rovers/startseite/verein/1074,England
+1075,SC Braga,Braga,Braga,136,PO1,False,Braga,27,25.61,158600000,2026-12-08,https://www.transfermarkt.com/sc-braga/startseite/verein/1075,Portugal
+10763,Beitar Tel Aviv,Beitar Tel Aviv,BTLV,74,,False,,17,28.53,,,https://www.transfermarkt.com/beitar-tel-aviv/startseite/verein/10763,Israel
+10773,RCD Espanyol B,RCD Espanyol B,Espany,157,E4G2,False,Barcelona,23,20.11,1625000,2026-12-08,https://www.transfermarkt.com/rcd-espanyol-b/startseite/verein/10773,Spain
+1078,Oldham Athletic,Oldham Athletic,OLD,189,GB4,False,Oldham,25,27.13,2800000,2026-12-08,https://www.transfermarkt.com/oldham-athletic/startseite/verein/1078,England
+10787,CS Marítimo B,Marítimo B,CSM B,136,,False,Funchal,0,0.0,,,https://www.transfermarkt.com/cs-maritimo-b/startseite/verein/10787,Portugal
+10789,SC Braga B,Braga B,SCB B,136,CPSA,False,Braga,30,20.38,2000000,2026-12-08,https://www.transfermarkt.com/sc-braga-b/startseite/verein/10789,Portugal
+1080,Stade Lavallois,Stade Lavallois,Laval,50,FR2,False,Laval,27,26.67,11975000,2026-12-08,https://www.transfermarkt.com/stade-lavallois/startseite/verein/1080,France
+1082,LOSC Lille,Lille,LOSC,50,FR1,False,Camphin-en-Pévèle,26,25.64,276700000,2026-12-08,https://www.transfermarkt.com/losc-lille/startseite/verein/1082,France
+10825,FC Sochaux-Montbéliard B,FC Sochaux B,FCSM B,50,FR5E,False,Montbéliard,23,20.13,250000,2026-12-08,https://www.transfermarkt.com/fc-sochaux-montbeliard-b/startseite/verein/10825,France
+1084,Málaga CF,Málaga CF,Málaga,157,ES1,False,Málaga,28,25.65,62450000,2026-12-08,https://www.transfermarkt.com/malaga-cf/startseite/verein/1084,Spain
+10846,ESTAC Troyes B,ESTAC Troyes B,ESTAC,50,FR4C,False,Pont-Sainte-Maries,19,19.59,,,https://www.transfermarkt.com/estac-troyes-b/startseite/verein/10846,France
+10852,Montpellier HSC U19,Montpellier U19,MHSC19,50,F19D,False,Montpellier,28,17.41,,,https://www.transfermarkt.com/montpellier-hsc-u19/startseite/verein/10852,France
+10868,US Orléans,US Orléans,USO,50,FR3,False,Orléans,26,26.05,5000000,2026-12-08,https://www.transfermarkt.com/us-orleans/startseite/verein/10868,France
+10872,FC Girondins Bordeaux B,G. Bordeaux B,FCGB B,50,,False,,6,24.19,,,https://www.transfermarkt.com/fc-girondins-bordeaux-b/startseite/verein/10872,France
+1088,Rochdale AFC,Rochdale,RAFC,189,GB4,False,Rochdale  ,31,27.15,4225000,2026-12-08,https://www.transfermarkt.com/rochdale-afc/startseite/verein/1088,England
+10884,AC Ajaccio U19,Ajaccio U19,,50,,False,Ajaccio,0,0.0,,,https://www.transfermarkt.com/ac-ajaccio-u19/startseite/verein/10884,France
+1089,Darlington FC (- 2012),Darlington,DFC,189,,False,Darlington  ,0,0.0,,,https://www.transfermarkt.com/darlington-fc-2012/startseite/verein/1089,England
+10895,Buxton FC,Buxton,BUX,189,NLN6,False,"Buxton, Derbyshire",27,23.67,,,https://www.transfermarkt.com/buxton-fc/startseite/verein/10895,England
+1090,AZ Alkmaar,AZ Alkmaar,AZ,122,NL1,False,Alkmaar,30,24.69,171800000,2026-12-08,https://www.transfermarkt.com/az-alkmaar/startseite/verein/1090,Netherlands
+1091,PAOK Thessaloniki,PAOK,PAOK,56,GR1,False,Thessaloniki,34,27.55,114350000,2026-12-08,https://www.transfermarkt.com/paok-thessaloniki/startseite/verein/1091,Greece
+1092,IF Brommapojkarna,Brommapojkarna,BP,147,SE1,False,Bromma,32,23.49,10275000,2026-12-08,https://www.transfermarkt.com/if-brommapojkarna/startseite/verein/1092,Sweden
+10920,Umm Salal SC,Umm Salal SC,Salal,137,QU2L,False,Umm Salal,29,27.7,7100000,2026-12-08,https://www.transfermarkt.com/umm-salal-sc/startseite/verein/10920,Qatar
+10948,Guangzhou FC (1954 - 2024),GuaZ FC,,34,,False,"Guangzhou, Guangdong",0,0.0,,,https://www.transfermarkt.com/guangzhou-fc-1954-2024/startseite/verein/10948,China
+10949,Sporting CP B,Sporting B,SCP,136,PO2,False,Lisboa,39,20.35,27820000,2026-12-08,https://www.transfermarkt.com/sporting-cp-b/startseite/verein/10949,Portugal
+1095,ESTAC Troyes,Troyes,ESTAC,50,FR1,False,Pont-Sainte-Maries,28,25.3,51200000,2026-12-08,https://www.transfermarkt.com/estac-troyes/startseite/verein/1095,France
+10958,AC Milan Primavera,Milan U20,Milan,75,IJ1,False,Milano,35,18.62,1800000,2026-12-08,https://www.transfermarkt.com/ac-milan-primavera/startseite/verein/10958,Italy
+1096,Royal Antwerp FC,Royal Antwerp,RAFC,19,BE1,False,Deurne - Antwerpen ,31,22.35,66100000,2026-12-08,https://www.transfermarkt.com/royal-antwerp-fc/startseite/verein/1096,Belgium
+1098,Stockport County,Stockport,STP,189,GB3,False,"Edgeley Park , Stockport, Cheshire  ",26,25.81,9525000,2026-12-08,https://www.transfermarkt.com/stockport-county/startseite/verein/1098,England
+1099,Bath City,Bath City,BAT,189,,False,Bath,22,28.99,,,https://www.transfermarkt.com/bath-city/startseite/verein/1099,England
+11,Arsenal FC,Arsenal,ARS,189,GB1,False,London,24,26.69,1376000000,2026-12-08,https://www.transfermarkt.com/arsenal-fc/startseite/verein/11,England
+1100,SK Brann,Brann,Brann,125,NO1,False,Bergen,29,25.68,26800000,2026-12-08,https://www.transfermarkt.com/sk-brann/startseite/verein/1100,Norway
+11000,CD Lugo,CD Lugo,Lugo,157,E3G1,False,Lugo,25,25.95,4375000,2026-12-08,https://www.transfermarkt.com/cd-lugo/startseite/verein/11000,Spain
+11008,Juventus Primavera,Juventus U20,Juve,75,IJ1,False,Torino,26,18.77,1960000,2026-12-08,https://www.transfermarkt.com/juventus-primavera/startseite/verein/11008,Italy
+1101,IF Elfsborg,Elfsborg,IFE,147,SE1,False,Borås,25,26.43,17250000,2026-12-08,https://www.transfermarkt.com/if-elfsborg/startseite/verein/1101,Sweden
+1102,Vaasan Palloseura,VPS,VPS,49,FI1,False,Vaasa,30,23.92,3575000,2026-12-08,https://www.transfermarkt.com/vaasan-palloseura/startseite/verein/1102,Finland
+11032,HNK Hajduk Split U19,Hajduk U19,,37,,False,Split,15,18.53,,,https://www.transfermarkt.com/hnk-hajduk-split-u19/startseite/verein/11032,Croatia
+1106,Club de Gimnasia y Esgrima La Plata,Gimnasia,GELP,9,ARGC,False,"La Plata, Buenos Aires",31,26.4,28625000,2026-12-08,https://www.transfermarkt.com/club-de-gimnasia-y-esgrima-la-plata/startseite/verein/1106,Argentina
+1108,Deportivo Alavés,Alavés,Alavés,157,ES1,False,Vitoria-Gasteiz,25,27.24,73400000,2026-12-08,https://www.transfermarkt.com/deportivo-alaves/startseite/verein/1108,Spain
+1109,BK Häcken,Häcken,BKH,147,SE1,False,Göteborg,27,25.21,28950000,2026-12-08,https://www.transfermarkt.com/bk-haecken/startseite/verein/1109,Sweden
+1110,Huddersfield Town,Huddersfield,HUD,189,GB3,False,Huddersfield  ,27,27.07,18075000,2026-12-08,https://www.transfermarkt.com/huddersfield-town/startseite/verein/1110,England
+11107,Videoton FC Fehérvár,Fehérvár,Vidi,178,UN2,False,Székesfehérvár,30,24.53,2760000,2026-12-08,https://www.transfermarkt.com/videoton-fc-fehervar/startseite/verein/11107,Hungary
+1112,Wrexham AFC,Wrexham,WXM,191,GB2,False,Wrexham,28,27.89,95975000,2026-12-08,https://www.transfermarkt.com/wrexham-afc/startseite/verein/1112,Wales
+11141,Toronto FC,Toronto,TOR,80,MLS1,False,"Toronto, Ontario",31,26.18,47225000,2026-12-08,https://www.transfermarkt.com/toronto-fc/startseite/verein/11141,Canada
+11143,Bishop's Stortford FC,Bishop's St.,BSD,189,,False,"Bishop's Stortford, Hertfordshire",13,24.9,,,https://www.transfermarkt.com/bishop-s-stortford-fc/startseite/verein/11143,England
+1115,Barry Town United,Barry Town,BTU,191,WAL1,False,"Barry, Vale of Glamorgan",20,25.42,1175000,2026-12-08,https://www.transfermarkt.com/barry-town-united/startseite/verein/1115,Wales
+11177,Fleetwood Town,Fleetwood,FLE,189,GB4,False,Fleetwood,28,24.47,3275000,2026-12-08,https://www.transfermarkt.com/fleetwood-town/startseite/verein/11177,England
+11199,Racing Strasbourg U19,Strasbourg U19,,50,F19B,False,Strasbourg,23,17.96,,,https://www.transfermarkt.com/racing-strasbourg-u19/startseite/verein/11199,France
+11204,Reims Révélations,Reims Révél.,ReimsB,50,,False,Reims,37,19.39,6050000,2026-12-08,https://www.transfermarkt.com/reims-revelations/startseite/verein/11204,France
+1123,Norwich City,Norwich,NOR,189,GB2,False,Norwich,30,24.59,112425000,2026-12-08,https://www.transfermarkt.com/norwich-city/startseite/verein/1123,England
+1127,FC Halifax Town,Halifax Town,HAL,189,CNAT,False,"Halifax, West Yorkshire",23,23.57,200000,2026-12-08,https://www.transfermarkt.com/fc-halifax-town/startseite/verein/1127,England
+11273,Rodez AF,Rodez AF,Rodez,50,FR2,False,Onet-le-Château,25,24.38,15075000,2026-12-08,https://www.transfermarkt.com/rodez-af/startseite/verein/11273,France
+11319,Hawke’s Bay United (2005 - 2021),Hawke’s Bay,HBU,120,,False,"Greenmeadows, Napier",0,0.0,,,https://www.transfermarkt.com/hawke-s-bay-united-2005-2021/startseite/verein/11319,New Zealand
+1132,Burnley FC,Burnley,BUR,189,GB2,False,Burnley,34,27.13,121600000,2026-12-08,https://www.transfermarkt.com/burnley-fc/startseite/verein/1132,England
+11391,Auckland City FC,Auckland City,ACFC,120,NZNL,False,Auckland ,29,27.9,2440000,2026-12-08,https://www.transfermarkt.com/auckland-city-fc/startseite/verein/11391,New Zealand
+114,Beşiktaş JK,Beşiktaş,BJK,174,TR1,False,Beşiktaş / İstanbul,31,24.92,273500000,2026-12-08,https://www.transfermarkt.com/besiktas-jk/startseite/verein/114,Türkiye
+11407,Gloucester City,Gloucester,GLO,189,,False,Gloucester,21,28.21,,,https://www.transfermarkt.com/gloucester-city/startseite/verein/11407,England
+1147,AC Ajaccio,AC Ajaccio,ACA,50,,False,Ajaccio,27,26.58,,,https://www.transfermarkt.com/ac-ajaccio/startseite/verein/1147,France
+1148,Brentford FC,Brentford,BRE,189,GB1,False,London,29,25.29,633800000,2026-12-08,https://www.transfermarkt.com/brentford-fc/startseite/verein/1148,England
+114977,San Diego FC,San Diego,SD,184,MLS1,False,"San Diego, California",32,26.22,49900000,2026-12-08,https://www.transfermarkt.com/san-diego-fc/startseite/verein/114977,United States
+1150,Leyton Orient,Leyton Orient,LEY,189,GB3,False,London  ,33,24.28,16275000,2026-12-08,https://www.transfermarkt.com/leyton-orient/startseite/verein/1150,England
+11516,Atlético Levante UD,Atl. Levante,Levant,157,,False,Valencia,22,20.78,150000,2026-12-08,https://www.transfermarkt.com/atletico-levante-ud/startseite/verein/11516,Spain
+1154,Red Star FC,Red Star FC,R.Star,50,FR2,False,Saint-Ouen,25,25.59,16400000,2026-12-08,https://www.transfermarkt.com/red-star-fc/startseite/verein/1154,France
+1158,FC Lorient,FC Lorient,FCL,50,FR1,False,Lorient,26,25.63,112900000,2026-12-08,https://www.transfermarkt.com/fc-lorient/startseite/verein/1158,France
+1159,AS Nancy-Lorraine,AS Nancy,ASNL,50,FR2,False,Tomblaine,30,24.98,22725000,2026-12-08,https://www.transfermarkt.com/as-nancy-lorraine/startseite/verein/1159,France
+1160,Nîmes Olympique,Nîmes Olympique,Nîmes,50,FR4C,False,Nîmes,25,28.52,75000,2026-12-08,https://www.transfermarkt.com/nimes-olympique/startseite/verein/1160,France
+1161,Chamois Niortais FC (- 2025),Chamois Niort,Niort,50,,False,Niort,0,0.0,,,https://www.transfermarkt.com/chamois-niortais-fc-2025/startseite/verein/1161,France
+1162,SM Caen,SM Caen,SMC,50,FR3,False,Caen,27,25.78,5550000,2026-12-08,https://www.transfermarkt.com/sm-caen/startseite/verein/1162,France
+1164,Le Mans FC,Le Mans FC,LeMans,50,FR1,False,Mulsanne,29,26.94,44000000,2026-12-08,https://www.transfermarkt.com/le-mans-fc/startseite/verein/1164,France
+1175,LB Châteauroux,LB Châteauroux,LBC,50,FR4C,False,Châteauroux,25,26.75,150000,2026-12-08,https://www.transfermarkt.com/lb-chateauroux/startseite/verein/1175,France
+1176,Racing Ferrol,Racing Ferrol,Ferrol,157,E3G1,False,Ferrol,23,26.85,5800000,2026-12-08,https://www.transfermarkt.com/racing-ferrol/startseite/verein/1176,Spain
+1177,Silkeborg IF,Silkeborg IF,SIF,39,DK1,False,Silkeborg,25,24.54,18875000,2026-12-08,https://www.transfermarkt.com/silkeborg-if/startseite/verein/1177,Denmark
+1181,Blackpool FC,Blackpool,BPL,189,GB3,False,Blackpool,25,27.18,11375000,2026-12-08,https://www.transfermarkt.com/blackpool-fc/startseite/verein/1181,England
+1184,KRC Genk,Genk,Genk,19,BE1,False,Genk,31,23.62,122900000,2026-12-08,https://www.transfermarkt.com/krc-genk/startseite/verein/1184,Belgium
+1189,St. Patrick's Athletic,St. Pat's,Saints,72,IR1,False,Dublin,37,23.85,4525000,2026-12-08,https://www.transfermarkt.com/st-patrick-s-athletic/startseite/verein/1189,Ireland
+119,Maccabi Tel Aviv,M. Tel Aviv,MTA,74,ISR1,False,Tel-Aviv,28,26.0,30525000,2026-12-08,https://www.transfermarkt.com/maccabi-tel-aviv/startseite/verein/119,Israel
+1191,Falkirk FC,Falkirk,FAL,190,SC1,False,Falkirk,29,25.46,7500000,2026-12-08,https://www.transfermarkt.com/falkirk-fc/startseite/verein/1191,Scotland
+1192,Ayr United FC,Ayr United,Ayr,190,SC2,False,Ayr,22,25.15,1960000,2026-12-08,https://www.transfermarkt.com/ayr-united-fc/startseite/verein/1192,Scotland
+1194,Rotherham United,Rotherham,ROT,189,GB4,False,Rotherham,27,25.07,5100000,2026-12-08,https://www.transfermarkt.com/rotherham-united/startseite/verein/1194,England
+1195,Kidderminster Harriers,Kidderminster,KID,189,CNAT,False,Kidderminster,27,25.01,75000,2026-12-08,https://www.transfermarkt.com/kidderminster-harriers/startseite/verein/1195,England
+11972,Villarreal CF B,Villarreal CF B,Villar,157,E3G2,False,Villarreal,24,21.5,3750000,2026-12-08,https://www.transfermarkt.com/villarreal-cf-b/startseite/verein/11972,Spain
+1198,Lincoln City,Lincoln City,LIN,189,GB2,False,Lincoln,28,26.18,29625000,2026-12-08,https://www.transfermarkt.com/lincoln-city/startseite/verein/1198,England
+1199,Excelsior Virton,Excel. Virton,VIRTON,19,BE2,False,Virton,27,25.27,4400000,2026-12-08,https://www.transfermarkt.com/excelsior-virton/startseite/verein/1199,Belgium
+11997,Roma U20,Roma U20,RomU20,75,IJ1,False,,32,18.62,7075000,2026-12-08,https://www.transfermarkt.com/roma-u20/startseite/verein/11997,Italy
+11998,Atalanta Primavera,Atalanta U20,ABC,75,IJ1,False,,42,18.63,1325000,2026-12-08,https://www.transfermarkt.com/atalanta-primavera/startseite/verein/11998,Italy
+12,AS Roma,Roma,Roma,75,IT1,False,Roma,25,26.28,498400000,2026-12-08,https://www.transfermarkt.com/as-roma/startseite/verein/12,Italy
+12001,Sampdoria Primavera,Sampdoria U19,Samp,75,IJ2A,False,,24,17.96,900000,2026-12-08,https://www.transfermarkt.com/sampdoria-primavera/startseite/verein/12001,Italy
+12020,Harrogate Town,Harrogate Town,HGT,189,CNAT,False,Harrogate,25,27.01,125000,2026-12-08,https://www.transfermarkt.com/harrogate-town/startseite/verein/12020,England
+1211,Port Vale FC,Port Vale,PVL,189,GB4,False,"Burslem, Stoke-on-Trent  ",27,26.59,6950000,2026-12-08,https://www.transfermarkt.com/port-vale-fc/startseite/verein/1211,England
+12124,Aston Villa U21,Aston Villa U21,AVL,189,GB21,False,Birmingham,21,19.48,1400000,2026-12-08,https://www.transfermarkt.com/aston-villa-u21/startseite/verein/12124,England
+12130,Torino Primavera,Torino U20,Torino,75,IJ1,False,,28,18.86,1625000,2026-12-08,https://www.transfermarkt.com/torino-primavera/startseite/verein/12130,Italy
+1214,Club Cerro Porteño,Cerro Porteño,,132,PR1C,False,Asunción,35,28.02,26700000,2026-12-08,https://www.transfermarkt.com/club-cerro-porteno/startseite/verein/1214,Paraguay
+1218,Torquay United,Torquay,TOR,189,NLS6,False,Torquay,22,25.54,400000,2026-12-08,https://www.transfermarkt.com/torquay-united/startseite/verein/1218,England
+12181,San Fernando CD (-2025),San Fernando CD,San Fe,157,,False,San Fernando,0,0.0,,,https://www.transfermarkt.com/san-fernando-cd-2025/startseite/verein/12181,Spain
+12578,Heart of Midlothian FC U20,Hearts FC U20,,190,,False,,0,0.0,,,https://www.transfermarkt.com/heart-of-midlothian-fc-u20/startseite/verein/12578,Scotland
+12582,Inverness Caledonian Thistle FC U20,Inverness U20,,190,,False,,0,0.0,,,https://www.transfermarkt.com/inverness-caledonian-thistle-fc-u20/startseite/verein/12582,Scotland
+12808,Wigan Athletic U18,Wigan U18,,189,,False,,14,19.04,,,https://www.transfermarkt.com/wigan-athletic-u18/startseite/verein/12808,England
+1219,Chesterfield FC,Chesterfield,CFD,189,GB4,False,Chesterfield,29,25.62,6300000,2026-12-08,https://www.transfermarkt.com/chesterfield-fc/startseite/verein/1219,England
+122,SK Sturm Graz,Sturm Graz,Sturm,127,A1,False,Graz,28,23.74,76500000,2026-12-08,https://www.transfermarkt.com/sk-sturm-graz/startseite/verein/122,Austria
+1220,Carlisle United,Carlisle United,CUFC,189,CNAT,False,Carlisle  ,30,26.22,425000,2026-12-08,https://www.transfermarkt.com/carlisle-united/startseite/verein/1220,England
+12278,AC Le Havre U19,Le Havre U19,HAC,50,F19A,False,,31,18.02,100000,2026-12-08,https://www.transfermarkt.com/ac-le-havre-u19/startseite/verein/12278,France
+1228,TOP Oss,TOP Oss,OSS,122,NL2,False,Oss,27,24.57,4600000,2026-12-08,https://www.transfermarkt.com/top-oss/startseite/verein/1228,Netherlands
+12321,Girona FC,Girona,Girona,157,ES2,False,Girona,26,26.6,65750000,2026-12-08,https://www.transfermarkt.com/girona-fc/startseite/verein/12321,Spain
+12331,Sporting Atlético,Sporting Atlco.,Spo. B,157,,False,Gijón,18,20.44,100000,2026-12-08,https://www.transfermarkt.com/sporting-atletico/startseite/verein/12331,Spain
+12335,Solihull Moors,Solihull Moors,SMFC,189,CNAT,False,Solihull ,25,26.09,25000,2026-12-08,https://www.transfermarkt.com/solihull-moors/startseite/verein/12335,England
+1237,Brighton & Hove Albion,Brighton,BHA,189,GB1,False,Brighton,30,25.4,700000000,2026-12-08,https://www.transfermarkt.com/brighton-hove-albion/startseite/verein/1237,England
+12373,FK Partizan Belgrade U19,Partizan U19,PFC,215,SB19,False,Belgrade,27,17.74,,,https://www.transfermarkt.com/fk-partizan-belgrade-u19/startseite/verein/12373,Serbia
+124,Rangers FC,Rangers,RFC,190,SC1,False,Glasgow,29,25.07,157200000,2026-12-08,https://www.transfermarkt.com/rangers-fc/startseite/verein/124,Scotland
+12405,Real Unión Club,Real Unión,Real U,157,E3G1,False,Irun (Gipuzkoa),22,26.69,3100000,2026-12-08,https://www.transfermarkt.com/real-union-club/startseite/verein/12405,Spain
+1241,Livingston FC,Livingston FC,LFC,190,SC2,False,Livingston,26,29.22,4275000,2026-12-08,https://www.transfermarkt.com/livingston-fc/startseite/verein/1241,Scotland
+1245,KAS Eupen,KAS Eupen,Eupen,19,BE2,False,Eupen,31,24.43,9500000,2026-12-08,https://www.transfermarkt.com/kas-eupen/startseite/verein/1245,Belgium
+1247,Colorado Rapids,Colorado,COL,184,MLS1,False,"Commerce City, Colorado",31,24.31,51650000,2026-12-08,https://www.transfermarkt.com/colorado-rapids/startseite/verein/1247,United States
+1251,Cliftonville FC,Cliftonville,Clifto,192,NIR1,False,Belfast,31,23.3,2260000,2026-12-08,https://www.transfermarkt.com/cliftonville-fc/startseite/verein/1251,Northern Ireland
+1252,York City,York City,YOR,189,GB4,False,York,25,26.74,2825000,2026-12-08,https://www.transfermarkt.com/york-city/startseite/verein/1252,England
+12573,Rangers FC B,Rangers B,,190,,False,Glasgow,0,0.0,,,https://www.transfermarkt.com/rangers-fc-b/startseite/verein/12573,Scotland
+12580,Hibernian FC B,Hibernian B,,190,,False,Edinburgh,0,0.0,,,https://www.transfermarkt.com/hibernian-fc-b/startseite/verein/12580,Scotland
+126,Caykur Rizespor,C. Rizespor,RIZE,174,TR1,False,Merkez/RİZE,29,24.98,49550000,2026-12-08,https://www.transfermarkt.com/caykur-rizespor/startseite/verein/126,Türkiye
+12658,Guiseley AFC,Guiseley,GUI,189,,False,Guiseley,28,26.79,,,https://www.transfermarkt.com/guiseley-afc/startseite/verein/12658,England
+1268,ADO Den Haag,ADO Den Haag,ADO,122,NL1,False,Den Haag,29,24.17,20700000,2026-12-08,https://www.transfermarkt.com/ado-den-haag/startseite/verein/1268,Netherlands
+1269,PEC Zwolle,PEC Zwolle,PEC,122,NL1,False,Zwolle,27,24.99,22975000,2026-12-08,https://www.transfermarkt.com/pec-zwolle/startseite/verein/1269,Netherlands
+127,SC Paderborn 07,SC Paderborn,SCP,40,L1,False,Paderborn,32,24.88,53875000,2026-12-08,https://www.transfermarkt.com/sc-paderborn-07/startseite/verein/127,Germany
+1270,Dunfermline Athletic FC,Dunfermline A.,DAFC,190,SC2,False,"Dunfermline, Fife",27,24.3,4125000,2026-12-08,https://www.transfermarkt.com/dunfermline-athletic-fc/startseite/verein/1270,Scotland
+1274,Stabæk Fotball,Stabæk,SIF,125,NO2,False,Bekkestua,30,24.08,13800000,2026-12-08,https://www.transfermarkt.com/stabaek-fotball/startseite/verein/1274,Norway
+12748,EA Guingamp B,EA Guingamp B,EAG B,50,FR5C,False,Guingamp,25,20.74,250000,2026-12-08,https://www.transfermarkt.com/ea-guingamp-b/startseite/verein/12748,France
+12764,Olympique Lyon B,Olymp. Lyon B,OL B,50,FR5F,False,Décines-Charpieu,20,19.86,1300000,2026-12-08,https://www.transfermarkt.com/olympique-lyon-b/startseite/verein/12764,France
+12765,LOSC Lille B,LOSC Lille B,LOSC,50,FR5D,False,Camphin-en-Pévèle,13,19.51,250000,2026-12-08,https://www.transfermarkt.com/losc-lille-b/startseite/verein/12765,France
+12770,SM Caen B,SM Caen B,Caen B,50,FR5C,False,Caen,14,21.1,50000,2026-12-08,https://www.transfermarkt.com/sm-caen-b/startseite/verein/12770,France
+12797,Sunderland AFC U18,Sunderland U18,SUN,189,GB18,False,,25,17.52,,,https://www.transfermarkt.com/sunderland-afc-u18/startseite/verein/12797,England
+12799,Nottingham Forest U18,Nottingham U18,FOR,189,GB18,False,Nottingham,23,17.45,,,https://www.transfermarkt.com/nottingham-forest-u18/startseite/verein/12799,England
+12801,Wolverhampton Wanderers U18,Wolves U18,Wolves,189,GB18,False,,27,17.56,,,https://www.transfermarkt.com/wolverhampton-wanderers-u18/startseite/verein/12801,England
+12804,Crewe Alexandra U18,Crewe U18,,189,,False,,20,18.01,,,https://www.transfermarkt.com/crewe-alexandra-u18/startseite/verein/12804,England
+12806,Sheffield United U18,Sheff Utd U18,,189,,False,,22,17.74,,,https://www.transfermarkt.com/sheffield-united-u18/startseite/verein/12806,England
+1283,FC Emmen,FC Emmen,EMM,122,NL2,False,Emmen,29,23.74,5725000,2026-12-08,https://www.transfermarkt.com/fc-emmen/startseite/verein/1283,Netherlands
+1293,Tromsø IL,Tromsø IL,TIL,125,NO1,False,Tromsø,28,24.71,21650000,2026-12-08,https://www.transfermarkt.com/tromsoe-il/startseite/verein/1293,Norway
+13,Atlético de Madrid,Atlético,Atleti,157,ES1,False,Madrid,25,26.81,703500000,2026-12-08,https://www.transfermarkt.com/atletico-de-madrid/startseite/verein/13,Spain
+130,Parma Calcio 1913,Parma,Parma,75,IT1,False,Parma,28,24.36,156125000,2026-12-08,https://www.transfermarkt.com/parma-calcio-1913/startseite/verein/130,Italy
+1301,CS Marítimo,Marítimo,CSM,136,PO1,False,Funchal,30,25.44,17125000,2026-12-08,https://www.transfermarkt.com/cs-maritimo/startseite/verein/1301,Portugal
+1302,Northampton Town,Northampton,NTH,189,GB4,False,"Sixfields Stadium, Northampton  ",28,26.34,4400000,2026-12-08,https://www.transfermarkt.com/northampton-town/startseite/verein/1302,England
+13025,Sandnes Ulf,Sandnes Ulf,,125,NO2,False,Sandnes,24,24.65,3325000,2026-12-08,https://www.transfermarkt.com/sandnes-ulf/startseite/verein/13025,Norway
+1304,Heracles Almelo,Heracles Almelo,HER,122,NL2,False,Almelo,30,25.42,8000000,2026-12-08,https://www.transfermarkt.com/heracles-almelo/startseite/verein/1304,Netherlands
+130649,Preston North End U21,Preston U21,PNE 21,189,,False,Preston,16,18.98,550000,2026-12-08,https://www.transfermarkt.com/preston-north-end-u21/startseite/verein/130649,England
+130650,Huddersfield Town U21,Huddersf. U21,HT U21,189,,False,,17,20.95,,,https://www.transfermarkt.com/huddersfield-town-u21/startseite/verein/130650,England
+1307,FC Pistoiese,Pistoiese,FCPT,75,IT4D,False,Pistoia,25,27.08,2035000,2026-12-08,https://www.transfermarkt.com/fc-pistoiese/startseite/verein/1307,Italy
+131,FC Barcelona,Barcelona,Barça,157,ES1,False,Barcelona,27,25.43,1295800000,2026-12-08,https://www.transfermarkt.com/fc-barcelona/startseite/verein/131,Spain
+13248,Hibernian FC U20,,,190,,False,,0,0.0,,,https://www.transfermarkt.com/hibernian-fc-u20/startseite/verein/13248,Scotland
+14624,Port Vale FC U18,Port Vale U18,,189,,False,"Burslem, Stoke-on-Trent",18,18.0,,,https://www.transfermarkt.com/port-vale-fc-u18/startseite/verein/14624,England
+131732,Kelantan Red Warrior FC,Kelantan RW,KRW FC,103,MYS1,False,,21,26.39,,,https://www.transfermarkt.com/kelantan-red-warrior-fc/startseite/verein/131732,Malaysia
+132,NAC Breda,NAC Breda,NAC,122,NL2,False,Breda,27,25.45,9400000,2026-12-08,https://www.transfermarkt.com/nac-breda/startseite/verein/132,Netherlands
+1321,SK Dynamo Ceske Budejovice,C. Budejovice,CB,172,CZ3C,False,České Budějovice,23,21.11,75000,2026-12-08,https://www.transfermarkt.com/sk-dynamo-ceske-budejovice/startseite/verein/1321,Czech Republic
+13222,CD Mirandés,CD Mirandés,CDM,157,E3G1,False,Miranda de Ebro,23,26.55,6200000,2026-12-08,https://www.transfermarkt.com/cd-mirandes/startseite/verein/13222,Spain
+13241,UD Ibiza,UD Ibiza,Ibiza,157,E3G2,False,Ibiza,24,27.28,6650000,2026-12-08,https://www.transfermarkt.com/ud-ibiza/startseite/verein/13241,Spain
+13286,Chorley FC,Chorley,CHO,189,NLN6,False,Chorley,26,26.73,,,https://www.transfermarkt.com/chorley-fc/startseite/verein/13286,England
+13299,FC Sellier & Bellot Vlasim,Vlasim,Vlasim,172,TS2,False,,23,24.22,4075000,2026-12-08,https://www.transfermarkt.com/fc-sellier-bellot-vlasim/startseite/verein/13299,Czech Republic
+133,SC Cambuur Leeuwarden,SC Cambuur,CAM,122,NL1,False,Leeuwarden,29,22.79,24650000,2026-12-08,https://www.transfermarkt.com/sc-cambuur-leeuwarden/startseite/verein/133,Netherlands
+13484,ASDC Gozzano,Gozzano,Gozzan,75,IT4A,False,Gozzano,29,22.66,1270000,2026-12-08,https://www.transfermarkt.com/asdc-gozzano/startseite/verein/13484,Italy
+13519,Ranheim IL,Ranheim,RIL,125,NO2,False,Ranheim,25,25.25,4950000,2026-12-08,https://www.transfermarkt.com/ranheim-il/startseite/verein/13519,Norway
+13753,MFK Vyskov,MFK Vyskov,Vyskov,172,,False,,0,0.0,,,https://www.transfermarkt.com/mfk-vyskov/startseite/verein/13753,Czech Republic
+1385,Modena FC,Modena,Modena,75,IT2,False,Modena,31,24.94,34600000,2026-12-08,https://www.transfermarkt.com/modena-fc/startseite/verein/1385,Italy
+1386,Reggina 1914,Reggina,REG,75,IT4I,False,Reggio Calabria,29,25.59,2360000,2026-12-08,https://www.transfermarkt.com/reggina-1914/startseite/verein/1386,Italy
+1390,Cagliari Calcio,Cagliari,Caglia,75,IT1,False,Assemini,30,25.21,141850000,2026-12-08,https://www.transfermarkt.com/cagliari-calcio/startseite/verein/1390,Italy
+139508,Pro Samba Stars FC,Pro Samba Stars,PSSFC,54,,False,,0,0.0,,,https://www.transfermarkt.com/pro-samba-stars-fc/startseite/verein/139508,Ghana
+14,Austria Vienna,Austria Vienna,FAK,127,A1,False,Wien,33,25.15,28125000,2026-12-08,https://www.transfermarkt.com/austria-vienna/startseite/verein/14,Austria
+141,Galatasaray,Galatasaray,GS,174,TR1,False,Sarıyer / İstanbul,32,25.93,381500000,2026-12-08,https://www.transfermarkt.com/galatasaray/startseite/verein/141,Türkiye
+1416,Amiens SC,Amiens SC,Amiens,50,FR3,False,Amiens,30,24.25,5350000,2026-12-08,https://www.transfermarkt.com/amiens-sc/startseite/verein/1416,France
+142,Real Zaragoza,Real Zaragoza,Zarag,157,E3G2,False,Zaragoza,24,25.96,9450000,2026-12-08,https://www.transfermarkt.com/real-zaragoza/startseite/verein/142,Spain
+1420,Angers SCO,Angers SCO,Angers,50,FR1,False,Angers,23,25.12,64400000,2026-12-08,https://www.transfermarkt.com/angers-sco/startseite/verein/1420,France
+1421,Stade Reims,Stade Reims,Reims,50,FR2,False,Reims,28,23.38,89700000,2026-12-08,https://www.transfermarkt.com/stade-reims/startseite/verein/1421,France
+1423,Valenciennes FC,Valenciennes FC,VAFC,50,FR3,False,Valenciennes,27,25.11,4725000,2026-12-08,https://www.transfermarkt.com/valenciennes-fc/startseite/verein/1423,France
+1426,VVV-Venlo,VVV-Venlo,VVV,122,NL2,False,Venlo,24,23.52,6175000,2026-12-08,https://www.transfermarkt.com/vvv-venlo/startseite/verein/1426,Netherlands
+1429,Cesena FC,Cesena,Cesena,75,IT2,False,Cesena,30,23.68,29050000,2026-12-08,https://www.transfermarkt.com/cesena-fc/startseite/verein/1429,Italy
+143,VfL Wolfsburg II (- 2021),Wolfsburg II,VfL 2,40,,False,Wolfsburg,0,0.0,,,https://www.transfermarkt.com/vfl-wolfsburg-ii-2021/startseite/verein/143,Germany
+1434,SC Telstar,Telstar,TEL,122,NL1,False,Velsen-Zuid,27,24.24,10775000,2026-12-08,https://www.transfermarkt.com/sc-telstar/startseite/verein/1434,Netherlands
+14349,Esbjerg fB U19,Esbjerg fB U19,,39,DKDL,False,,23,18.46,50000,2026-12-08,https://www.transfermarkt.com/esbjerg-fb-u19/startseite/verein/14349,Denmark
+1435,Go Ahead Eagles,Go Ahead Eagles,GAE,122,NL1,False,Deventer,30,25.39,25875000,2026-12-08,https://www.transfermarkt.com/go-ahead-eagles/startseite/verein/1435,Netherlands
+14355,FC Nordsjaelland U19,Nordsjaell. U19,,39,DKDL,False,,21,17.91,200000,2026-12-08,https://www.transfermarkt.com/fc-nordsjaelland-u19/startseite/verein/14355,Denmark
+14364,Odense Boldklub U19,Odense BK U19,OB U19,39,DKDL,False,,22,18.23,,,https://www.transfermarkt.com/odense-boldklub-u19/startseite/verein/14364,Denmark
+144,HNK Rijeka,HNK Rijeka,Rijeka,37,KR1,False,Rijeka,30,24.79,37800000,2026-12-08,https://www.transfermarkt.com/hnk-rijeka/startseite/verein/144,Croatia
+1443,MSK Zilina,Zilina,Zilina,154,SLO1,False,Žilina,26,24.37,10750000,2026-12-08,https://www.transfermarkt.com/msk-zilina/startseite/verein/1443,Slovakia
+1444,Racing Club,Racing Club,Racing,9,ARGC,False,"Avellaneda, Buenos Aires",29,26.02,62125000,2026-12-08,https://www.transfermarkt.com/racing-club/startseite/verein/1444,Argentina
+14488,Sheffield Wednesday U18,Sheff Wed U18,,189,,False,,22,17.76,,,https://www.transfermarkt.com/sheffield-wednesday-u18/startseite/verein/14488,England
+1455,FC Dordrecht,FC Dordrecht,DOR,122,NL2,False,Dordrecht,33,22.73,7100000,2026-12-08,https://www.transfermarkt.com/fc-dordrecht/startseite/verein/1455,Netherlands
+14569,Ubuntu Cape Town FC,Ubuntu,,159,,False,Kapstadt,8,30.94,,,https://www.transfermarkt.com/ubuntu-cape-town-fc/startseite/verein/14569,South Africa
+145734,LDU Quito U19,LDU 19,LDU 19,44,ECY1,False,,27,19.1,,,https://www.transfermarkt.com/ldu-quito-u19/startseite/verein/145734,Ecuador
+1462,FC Bayern Munich U19 ,FC Bayern U19,FCB,40,19D4,False,München,28,17.78,2300000,2026-12-08,https://www.transfermarkt.com/fc-bayern-munich-u19/startseite/verein/1462,Germany
+14629,Huddersfield Town U18,Huddersf. U18,,189,,False,Huddersfield ,13,16.96,,,https://www.transfermarkt.com/huddersfield-town-u18/startseite/verein/14629,England
+1464,Borussia Dortmund U19,B. Dortmund U19,BVB,40,19D8,False,Dortmund,27,17.77,1800000,2026-12-08,https://www.transfermarkt.com/borussia-dortmund-u19/startseite/verein/1464,Germany
+1465,GD Estoril Praia,Estoril,GDEP,136,PO1,False,Estoril,29,25.3,43850000,2026-12-08,https://www.transfermarkt.com/gd-estoril-praia/startseite/verein/1465,Portugal
+14650,Bristol City U18,Bristol U18,BCFC,189,,False,,9,17.71,,,https://www.transfermarkt.com/bristol-city-u18/startseite/verein/14650,England
+1467,Göztepe,Göztepe,GÖZ,174,TR1,False,"Güzelyalı, Konak/İZMİR",26,25.44,63000000,2026-12-08,https://www.transfermarkt.com/goeztepe/startseite/verein/1467,Türkiye
+14701,Santos FC B,Santos B,,26,,False,Santos,0,0.0,,,https://www.transfermarkt.com/santos-fc-b/startseite/verein/14701,Brazil
+14702,Fluminense FC U20,Fluminense U20,FFC,26,,False,Rio de Janeiro,46,19.08,7700000,2026-12-08,https://www.transfermarkt.com/fluminense-fc-u20/startseite/verein/14702,Brazil
+14707,Real Oviedo Vetusta,Oviedo Vetusta,Vetust,157,E4G1,False,Oviedo,23,20.91,1275000,2026-12-08,https://www.transfermarkt.com/real-oviedo-vetusta/startseite/verein/14707,Spain
+14708,São Paulo FC U20,São Paulo U20,SPFC,26,,False,,47,19.4,1200000,2026-12-08,https://www.transfermarkt.com/sao-paulo-fc-u20/startseite/verein/14708,Brazil
+14725,FC Groningen U21,Groningen U21,GRO-21,122,211F,False,Groningen,21,19.9,200000,2026-12-08,https://www.transfermarkt.com/fc-groningen-u21/startseite/verein/14725,Netherlands
+16075,Cádiz CF U19,Cádiz U19,,157,,False,Cádiz,5,17.9,,,https://www.transfermarkt.com/cadiz-cf-u19/startseite/verein/16075,Spain
+14796,CF La Nucía,CF La Nucía,CFLN,157,E4G3,False,La Nucía,23,25.57,1525000,2026-12-08,https://www.transfermarkt.com/cf-la-nucia/startseite/verein/14796,Spain
+148,Tottenham Hotspur,Tottenham,TOT,189,GB1,False,London,29,26.52,840000000,2026-12-08,https://www.transfermarkt.com/tottenham-hotspur/startseite/verein/148,England
+14807,SE Palmeiras São Paulo U20,Palmeiras U20,SEP,26,,False,,51,19.35,1500000,2026-12-08,https://www.transfermarkt.com/se-palmeiras-sao-paulo-u20/startseite/verein/14807,Brazil
+14830,CA Banfield II,Banfield II,CAB 2,9,CLPF,False,Lomas de Zamora,31,19.52,50000,2026-12-08,https://www.transfermarkt.com/ca-banfield-ii/startseite/verein/14830,Argentina
+14831,CA Boca Juniors II,Boca Juniors II,CABJ 2,9,CLPF,False,Buenos Aires,32,20.46,1125000,2026-12-08,https://www.transfermarkt.com/ca-boca-juniors-ii/startseite/verein/14831,Argentina
+14835,CA Lanús II,Lanús II,CAL 2,9,CLPF,False,,25,19.83,250000,2026-12-08,https://www.transfermarkt.com/ca-lanus-ii/startseite/verein/14835,Argentina
+14837,CA River Plate II,River Plate II,CARP 2,9,CLPF,False,Buenos Aires,28,19.88,325000,2026-12-08,https://www.transfermarkt.com/ca-river-plate-ii/startseite/verein/14837,Argentina
+14848,Bologna Primavera,Bologna U20,BolU20,75,IJ1,False,,32,18.8,1960000,2026-12-08,https://www.transfermarkt.com/bologna-primavera/startseite/verein/14848,Italy
+14906,Triestina Primavera,Triestina U19,Triest,75,,False,,2,17.21,,,https://www.transfermarkt.com/triestina-primavera/startseite/verein/14906,Italy
+1496,FK Pardubice,Pardubice,FKP,172,TS1,False,Pardubice,30,24.92,16610000,2026-12-08,https://www.transfermarkt.com/fk-pardubice/startseite/verein/1496,Czech Republic
+14984,Plymouth Argyle U18,Plymouth U18,,189,,False,,19,17.72,,,https://www.transfermarkt.com/plymouth-argyle-u18/startseite/verein/14984,England
+14987,Southend United U18,Southend U18,SUFC,189,,False,,20,19.18,,,https://www.transfermarkt.com/southend-united-u18/startseite/verein/14987,England
+15,Bayer 04 Leverkusen,Leverkusen,B04,40,L1,False,Leverkusen,28,26.56,520450000,2026-12-08,https://www.transfermarkt.com/bayer-04-leverkusen/startseite/verein/15,Germany
+150,Real Betis Balompié,Real Betis,Betis,157,ES1,False,Sevilla,26,28.11,259100000,2026-12-08,https://www.transfermarkt.com/real-betis-balompie/startseite/verein/150,Spain
+15002,CR Flamengo U20,Flamengo U20,CRF,26,,False,Rio de Janeiro,34,19.08,800000,2026-12-08,https://www.transfermarkt.com/cr-flamengo-u20/startseite/verein/15002,Brazil
+15038,Athletico Paranaense U20,Athletico U20,CAP,26,,False,,46,18.85,500000,2026-12-08,https://www.transfermarkt.com/athletico-paranaense-u20/startseite/verein/15038,Brazil
+15136,Vitória Guimarães SC B,Guimarães B,VSC B,136,PT3A,False,Guimarães,35,20.75,4575000,2026-12-08,https://www.transfermarkt.com/vitoria-guimaraes-sc-b/startseite/verein/15136,Portugal
+1519,Dundee United FC,Dundee United,DUFC,190,SC1,False,Dundee,23,24.81,16050000,2026-12-08,https://www.transfermarkt.com/dundee-united-fc/startseite/verein/1519,Scotland
+152,Samsunspor,Samsunspor,SAM,174,TR1,False,SAMSUN,28,24.61,52850000,2026-12-08,https://www.transfermarkt.com/samsunspor/startseite/verein/152,Türkiye
+1521,SK Vorwärts Steyr,Vorwärts Steyr,Steyr,127,RLNA,False,Steyr,28,24.89,,,https://www.transfermarkt.com/sk-vorwaerts-steyr/startseite/verein/1521,Austria
+15244,Ballymena United FC,Ballymena Utd,BUFC,192,NIR1,False,Ballymena,29,24.26,2370000,2026-12-08,https://www.transfermarkt.com/ballymena-united-fc/startseite/verein/15244,Northern Ireland
+15276,FK Spartak Subotica,Spartak,FKS,215,SER2,False,Subotica,30,23.99,4250000,2026-12-08,https://www.transfermarkt.com/fk-spartak-subotica/startseite/verein/15276,Serbia
+1530,Spalding United,Spalding United,SPA,189,NLN6,False,"Spalding, Lincolnshire",23,25.44,,,https://www.transfermarkt.com/spalding-united/startseite/verein/1530,England
+1531,Elche CF,Elche CF,Elche,157,ES1,False,Elche (Alicante),28,26.42,74300000,2026-12-08,https://www.transfermarkt.com/elche-cf/startseite/verein/1531,Spain
+1536,Burgos CF,Burgos CF,Burgos,157,ES2,False,Burgos,25,26.04,19500000,2026-12-08,https://www.transfermarkt.com/burgos-cf/startseite/verein/1536,Spain
+15466,SC Internacional B,Inter B,SCI,26,,False,,0,0.0,,,https://www.transfermarkt.com/sc-internacional-b/startseite/verein/15466,Brazil
+15587,PEC Zwolle U19,PEC Zwolle U19,PEC-19,122,NLJV,False,,21,18.13,,,https://www.transfermarkt.com/pec-zwolle-u19/startseite/verein/15587,Netherlands
+156,Levski Sofia,Levski Sofia,Levski,28,BU1,False,Sofia,28,26.35,46800000,2026-12-08,https://www.transfermarkt.com/levski-sofia/startseite/verein/156,Bulgaria
+15627,Akademisk Boldklub U19,AB U19,AB U19,39,DKDD,False,,30,18.34,,,https://www.transfermarkt.com/akademisk-boldklub-u19/startseite/verein/15627,Denmark
+157,KAA Gent,Gent,Gent,19,BE1,False,Gent,34,24.11,77025000,2026-12-08,https://www.transfermarkt.com/kaa-gent/startseite/verein/157,Belgium
+15723,Nasarawa United,Nasarawa United,,124,NPFL,False,,35,23.15,870000,2026-12-08,https://www.transfermarkt.com/nasarawa-united/startseite/verein/15723,Nigeria
+159,Red Star Belgrade,Red Star,RSB,215,SER1,False,Belgrade,31,25.79,99800000,2026-12-08,https://www.transfermarkt.com/red-star-belgrade/startseite/verein/159,Serbia
+16,Borussia Dortmund,Dortmund,BVB,40,L1,False,Dortmund,30,24.69,587900000,2026-12-08,https://www.transfermarkt.com/borussia-dortmund/startseite/verein/16,Germany
+16104,FC Copenhagen U19,Copenhagen U19,FCKU19,39,DKDL,False,København Ø.,22,18.16,700000,2026-12-08,https://www.transfermarkt.com/fc-copenhagen-u19/startseite/verein/16104,Denmark
+16190,Montedio Yamagata,Monte. Yamagata,Monted,77,JAP2,False,"Tendo, Yamagata",32,27.35,7175000,2026-12-08,https://www.transfermarkt.com/montedio-yamagata/startseite/verein/16190,Japan
+162,AS Monaco,Monaco,ASM,113,FR1,False,Monaco,26,24.79,375650000,2026-12-08,https://www.transfermarkt.com/as-monaco/startseite/verein/162,Monaco
+16239,Desna Chernigiv,Desna,Desna,177,,False,Chernigiv,0,0.0,,,https://www.transfermarkt.com/desna-chernigiv/startseite/verein/16239,Ukraine
+16282,Shrewsbury Town U18,Shrewsbury U18,,189,,False,Shrewsbury  ,9,17.74,,,https://www.transfermarkt.com/shrewsbury-town-u18/startseite/verein/16282,England
+163,FC Vaduz,FC Vaduz,FCV,97,C1,False,Vaduz,28,26.22,9250000,2026-12-08,https://www.transfermarkt.com/fc-vaduz/startseite/verein/163,Liechtenstein
+164,Blackburn Rovers,Blackburn,BLA,189,GB2,False,"Blackburn, Lancashire",28,26.39,50450000,2026-12-08,https://www.transfermarkt.com/blackburn-rovers/startseite/verein/164,England
+16486,CF Fuenlabrada,CF Fuenlabrada,Fuenla,157,,False,Fuenlabrada (Madrid),20,26.81,,,https://www.transfermarkt.com/cf-fuenlabrada/startseite/verein/16486,Spain
+16574,AIK U19,AIK U19,AIK,147,,False,,12,18.87,,,https://www.transfermarkt.com/aik-u19/startseite/verein/16574,Sweden
+16575,SD Amorebieta,SD Amorebieta,SDA,157,E4G1,False,Amorebieta-Echano,22,25.44,925000,2026-12-08,https://www.transfermarkt.com/sd-amorebieta/startseite/verein/16575,Spain
+16658,Cruzeiro EC U20,Cruzeiro U20,CEC,26,,False,Belo Horizonte ,33,18.8,300000,2026-12-08,https://www.transfermarkt.com/cruzeiro-ec-u20/startseite/verein/16658,Brazil
+16662,FC Lorient B,Lorient B,FCL B,50,FR4B,False,Lorient,22,20.73,250000,2026-12-08,https://www.transfermarkt.com/fc-lorient-b/startseite/verein/16662,France
+16672,Angers SCO B,Angers SCO B,,50,,False,Angers,0,0.0,,,https://www.transfermarkt.com/angers-sco-b/startseite/verein/16672,France
+167,FC Augsburg,Augsburg,FCA,40,L1,False,Augsburg,28,24.8,192200000,2026-12-08,https://www.transfermarkt.com/fc-augsburg/startseite/verein/167,Germany
+17,Borussia Dortmund II,B. Dortmund II,BVB II,40,RLW3,False,Dortmund,24,22.11,3950000,2026-12-08,https://www.transfermarkt.com/borussia-dortmund-ii/startseite/verein/17,Germany
+170,Rapid Vienna,Rapid Vienna,Rapid,127,A1,False,Wien,30,24.86,43750000,2026-12-08,https://www.transfermarkt.com/rapid-vienna/startseite/verein/170,Austria
+171,Real Murcia CF,Real Murcia,Murcia,157,E3G2,False,Murcia,23,27.53,4550000,2026-12-08,https://www.transfermarkt.com/real-murcia-cf/startseite/verein/171,Spain
+172,Royal Charleroi SC,Charleroi,RCSC,19,BE1,False,Charleroi,25,23.63,33650000,2026-12-08,https://www.transfermarkt.com/royal-charleroi-sc/startseite/verein/172,Belgium
+173,Odense Boldklub,Odense BK,OB,39,DK1,False,Odense SØ.,28,25.26,24725000,2026-12-08,https://www.transfermarkt.com/odense-boldklub/startseite/verein/173,Denmark
+1750,GKS Tychy,GKS Tychy,,135,PL2L,False,Tychy,27,24.55,50000,2026-12-08,https://www.transfermarkt.com/gks-tychy/startseite/verein/1750,Poland
+17596,FC Utrecht U21,Utrecht U21,UTR II,122,NL2,False,Utrecht,32,20.06,6785000,2026-12-08,https://www.transfermarkt.com/fc-utrecht-u21/startseite/verein/17596,Netherlands
+17664,Frosinone Primavera,Frosinone U19,Frosin,75,IJ2B,False,Frosinone,33,17.94,,,https://www.transfermarkt.com/frosinone-primavera/startseite/verein/17664,Italy
+17668,De Graafschap Doetinchem U21,Graafschap U21,GRA-21,122,211F,False,,20,20.49,250000,2026-12-08,https://www.transfermarkt.com/de-graafschap-doetinchem-u21/startseite/verein/17668,Netherlands
+177,Eintracht Frankfurt II,E. Frankfurt II,SGE 2,40,RLSW,False,Frankfurt am Main,34,20.73,8350000,2026-12-08,https://www.transfermarkt.com/eintracht-frankfurt-ii/startseite/verein/177,Germany
+1775,CA San Lorenzo de Almagro,San Lorenzo,CASLA,9,ARGC,False,Buenos Aires,33,26.32,38250000,2026-12-08,https://www.transfermarkt.com/ca-san-lorenzo-de-almagro/startseite/verein/1775,Argentina
+1777,Stade Briochin,Stade Briochin,SB,50,FR4B,False,Saint-Brieuc,22,27.83,,,https://www.transfermarkt.com/stade-briochin/startseite/verein/1777,France
+17938,Hammarby TFF,Hammarby TFF,HTFF,147,SE3N,False,Stockholm,20,21.03,,,https://www.transfermarkt.com/hammarby-tff/startseite/verein/17938,Sweden
+1799,FC Rustavi,Rustavi,,53,GE1N,False,Rustavi,23,25.28,3800000,2026-12-08,https://www.transfermarkt.com/fc-rustavi/startseite/verein/1799,Georgia
+18,Borussia Mönchengladbach,Mönchengladbach,BMG,40,L1,False,Mönchengladbach,30,26.39,134950000,2026-12-08,https://www.transfermarkt.com/borussia-moenchengladbach/startseite/verein/18,Germany
+180,Southampton FC,Southampton,SOU,189,GB2,False,Southampton,28,26.32,148800000,2026-12-08,https://www.transfermarkt.com/southampton-fc/startseite/verein/180,England
+18015,Nîmes Olympique B,Nîmes B,,50,,False,Nîmes,14,21.08,,,https://www.transfermarkt.com/nimes-olympique-b/startseite/verein/18015,France
+18026,FC Twente Enschede U21,FC Twente U21,TWE-21,122,211F,False,Enschede,30,20.11,600000,2026-12-08,https://www.transfermarkt.com/fc-twente-enschede-u21/startseite/verein/18026,Netherlands
+18074,CA Boston River,Boston River,,179,URUC,False,Montevideo,29,25.89,9275000,2026-12-08,https://www.transfermarkt.com/ca-boston-river/startseite/verein/18074,Uruguay
+18075,Club Deportivo Maldonado,CD Maldonado,CDM,179,URUC,False,Maldonado,30,27.42,6820000,2026-12-08,https://www.transfermarkt.com/club-deportivo-maldonado/startseite/verein/18075,Uruguay
+18234,Wadi Degla FC,Wadi Degla ,Degla,2,EGY1,False,Kairo,35,27.21,6225000,2026-12-08,https://www.transfermarkt.com/wadi-degla-fc/startseite/verein/18234,Egypt
+1826,Quilmes AC,Quilmes,QUI,9,ARG2,False,Quilmes,24,26.81,3085000,2026-12-08,https://www.transfermarkt.com/quilmes-ac/startseite/verein/1826,Argentina
+18263,Taunton Town,Taunton Town,,189,,False,"Taunton, Somerset",16,25.95,,,https://www.transfermarkt.com/taunton-town/startseite/verein/18263,England
+18385,Team Wellington (2004-2021),Team Wellington,TW,120,,False,"Miramar, Wellington",0,0.0,,,https://www.transfermarkt.com/team-wellington-2004-2021/startseite/verein/18385,New Zealand
+18446,CF Peralada,CF Peralada,,157,,False,,14,25.38,,,https://www.transfermarkt.com/cf-peralada/startseite/verein/18446,Spain
+18544,Al-Nassr FC,Al-Nassr,Nassr,146,SA1,False,Riyadh,27,28.2,136775000,2026-12-08,https://www.transfermarkt.com/al-nassr-fc/startseite/verein/18544,Saudi Arabia
+18642,Campobasso FC,Campobasso,CdCB,75,IT3B,False,Campobasso,27,25.12,5450000,2026-12-08,https://www.transfermarkt.com/campobasso-fc/startseite/verein/18642,Italy
+18687,CD Atlético Baleares,Atl. Baleares,Balear,157,E4G3,False,Palma de Mallorca,22,26.09,2475000,2026-12-08,https://www.transfermarkt.com/cd-atletico-baleares/startseite/verein/18687,Spain
+18693,SD Ejea,SD Ejea,Ejea,157,,False,Ejea de los Caballeros ,18,24.02,,,https://www.transfermarkt.com/sd-ejea/startseite/verein/18693,Spain
+187,1.FC Magdeburg,1.FC Magdeburg,FCM,40,L2,False,Magdeburg,30,25.47,27550000,2026-12-08,https://www.transfermarkt.com/1-fc-magdeburg/startseite/verein/187,Germany
+189,CA Boca Juniors,Boca Juniors,CABJ,9,ARGC,False,Buenos Aires,32,28.11,111525000,2026-12-08,https://www.transfermarkt.com/ca-boca-juniors/startseite/verein/189,Argentina
+19,Brescia Calcio (- 2025),Brescia,Bresci,75,,False,Brescia,0,0.0,,,https://www.transfermarkt.com/brescia-calcio-2025/startseite/verein/19,Italy
+190,FC Copenhagen,Copenhagen,FCK,39,DK1,False,København Ø.,25,25.29,67200000,2026-12-08,https://www.transfermarkt.com/fc-copenhagen/startseite/verein/190,Denmark
+19309,Independiente del Valle,Independiente,IDV,44,EC1N,False,Sangolquí,31,26.33,36525000,2026-12-08,https://www.transfermarkt.com/independiente-del-valle/startseite/verein/19309,Ecuador
+195,Rosenborg BK,Rosenborg BK,RBK,125,NO1,False,Trondheim,28,24.6,30750000,2026-12-08,https://www.transfermarkt.com/rosenborg-bk/startseite/verein/195,Norway
+19657,Vendsyssel FF,Vendsyssel FF,VFF,39,DK2,False,Vrå,25,23.31,3725000,2026-12-08,https://www.transfermarkt.com/vendsyssel-ff/startseite/verein/19657,Denmark
+197,AC Sparta Praha,Sparta Praha,Sparta,172,TS1,False,Praha,30,25.04,91250000,2026-12-08,https://www.transfermarkt.com/ac-sparta-praha/startseite/verein/197,Czech Republic
+19715,Hull City U21,Hull U21,HUL,189,,False,Hull,15,19.24,200000,2026-12-08,https://www.transfermarkt.com/hull-city-u21/startseite/verein/19715,England
+199,Sport Club Corinthians Paulista,Corinthians,SCCP,26,BRA1,False,São Paulo,35,27.31,156950000,2026-12-08,https://www.transfermarkt.com/sport-club-corinthians-paulista/startseite/verein/199,Brazil
+2,1.FC Kaiserslautern,1.FC K'lautern,FCK,40,L2,False,Kaiserslautern,29,23.95,35150000,2026-12-08,https://www.transfermarkt.com/1-fc-kaiserslautern/startseite/verein/2,Germany
+200,FC Utrecht,Utrecht,UTR,122,NL1,False,Utrecht,30,25.63,58425000,2026-12-08,https://www.transfermarkt.com/fc-utrecht/startseite/verein/200,Netherlands
+20116,Leeds United U21,Leeds U21,LEE,189,GB21,False,Leeds,20,20.35,175000,2026-12-08,https://www.transfermarkt.com/leeds-united-u21/startseite/verein/20116,England
+202,FC Groningen,FC Groningen,GRO,122,NL1,False,Groningen,29,23.74,50975000,2026-12-08,https://www.transfermarkt.com/fc-groningen/startseite/verein/202,Netherlands
+20290,Paris FC U19,Paris FC U19,PFC,50,F19B,False,Orly,32,18.07,,,https://www.transfermarkt.com/paris-fc-u19/startseite/verein/20290,France
+20298,Almere City FC U23,Almere City U23,ALM II,122,NTD,False,Almere,28,21.23,325000,2026-12-08,https://www.transfermarkt.com/almere-city-fc-u23/startseite/verein/20298,Netherlands
+20299,FC Volendam U21,Volendam U21,VOL II,122,212F,False,Volendam,25,20.26,225000,2026-12-08,https://www.transfermarkt.com/fc-volendam-u21/startseite/verein/20299,Netherlands
+20303,SC Cambuur-Leeuwarden U21,SC Cambuur U21,CAM-21,122,211F,False,Leeuwarden,22,19.56,75000,2026-12-08,https://www.transfermarkt.com/sc-cambuur-leeuwarden-u21/startseite/verein/20303,Netherlands
+2035,Avaí FC,Avaí FC,Avaí,26,BRA2,False,Florianópolis,29,27.39,7900000,2026-12-08,https://www.transfermarkt.com/avai-fc/startseite/verein/2035,Brazil
+2036,1.FC Heidenheim 1846,Heidenheim,FCH,40,L2,False,Heidenheim,28,25.82,33750000,2026-12-08,https://www.transfermarkt.com/1-fc-heidenheim-1846/startseite/verein/2036,Germany
+204,Lierse SK (-2018),Lierse SK,Lierse,19,,False,Lier,0,0.0,,,https://www.transfermarkt.com/lierse-sk-2018/startseite/verein/204,Belgium
+20428,FC United of Manchester,FC United,,189,,False,"Moston, Manchester",23,26.98,,,https://www.transfermarkt.com/fc-united-of-manchester/startseite/verein/20428,England
+206,Bröndby IF,Bröndby IF,BIF,39,DK1,False,Brøndby,27,25.01,46275000,2026-12-08,https://www.transfermarkt.com/broendby-if/startseite/verein/206,Denmark
+2063,CA Huracán,Huracán,HUR,9,ARGC,False,Buenos Aires,27,27.38,24000000,2026-12-08,https://www.transfermarkt.com/ca-huracan/startseite/verein/2063,Argentina
+20634,MSK Zilina B,Zilina B,Zilina,154,SK2,False,Žilina,24,19.77,835000,2026-12-08,https://www.transfermarkt.com/msk-zilina-b/startseite/verein/20634,Slovakia
+20760,Bandirma Spor,Bandirma Spor,BAN,174,TR2,False,Bandırma/BALIKESİR,29,25.54,8150000,2026-12-08,https://www.transfermarkt.com/bandirma-spor/startseite/verein/20760,Türkiye
+208,CSKA Sofia,CSKA Sofia,CSKA,28,BU1,False,Sofia,24,26.95,27600000,2026-12-08,https://www.transfermarkt.com/cska-sofia/startseite/verein/208,Bulgaria
+20877,Brackley Town,Brackley,BRK,189,NLN6,False,Brackley,24,26.03,,,https://www.transfermarkt.com/brackley-town/startseite/verein/20877,England
+20887,FK Jedinstvo Ub,Jedinstvo Ub,Ub,215,SER2,False,Ub,30,21.47,2935000,2026-12-08,https://www.transfermarkt.com/fk-jedinstvo-ub/startseite/verein/20887,Serbia
+209,CA River Plate,River Plate,CARP,9,ARGC,False,Ciudad Autónoma de Buenos Aires,27,26.33,124500000,2026-12-08,https://www.transfermarkt.com/ca-river-plate/startseite/verein/209,Argentina
+20924,Helsinki IFK,Helsinki IFK,HIFK,49,FI3A,False,Helsinki,28,27.55,50000,2026-12-08,https://www.transfermarkt.com/helsinki-ifk/startseite/verein/20924,Finland
+210,Grêmio Foot-Ball Porto Alegrense,Grêmio,Grêmio,26,BRA1,False,Porto Alegre,34,27.14,77550000,2026-12-08,https://www.transfermarkt.com/gremio-foot-ball-porto-alegrense/startseite/verein/210,Brazil
+2113,Career break,Career break,,,,False,,7948,30.34,1360000,2026-12-08,,
+21234,FK Bylis,FK Bylis ,Bylis,3,ALB2,False,Ballsh,26,23.06,3435000,2026-12-08,https://www.transfermarkt.com/fk-bylis/startseite/verein/21234,Albania
+2125,Esporte Clube Vitória,EC Vitória,ECV,26,BRA1,False,Salvador,39,28.07,51125000,2026-12-08,https://www.transfermarkt.com/esporte-clube-vitoria/startseite/verein/2125,Brazil
+21331,Nuovo Pordenone 2024 FC,Pordenone,PORD,75,,False,Pordenone,20,26.73,,,https://www.transfermarkt.com/nuovo-pordenone-2024-fc/startseite/verein/21331,Italy
+21402,Zamudio SD,Zamudio SD,,157,,False,Zamudio,9,29.9,,,https://www.transfermarkt.com/zamudio-sd/startseite/verein/21402,Spain
+21515,Dungannon Swifts FC,Dungannon,Swifts,192,NIR1,False,Dungannon,24,26.85,2510000,2026-12-08,https://www.transfermarkt.com/dungannon-swifts-fc/startseite/verein/21515,Northern Ireland
+21532,Crusaders FC,Crusaders,Crusad,192,NIR1,False,Belfast,24,23.66,1260000,2026-12-08,https://www.transfermarkt.com/crusaders-fc/startseite/verein/21532,Northern Ireland
+21541,Aberystwyth Town,Aberystwyth,Aber,191,WA2S,False,"Aberystwyth, Dyfed",23,24.66,,,https://www.transfermarkt.com/aberystwyth-town/startseite/verein/21541,Wales
+21545,Lancaster City FC,Lancaster City,,189,,False,,23,26.06,25000,2026-12-08,https://www.transfermarkt.com/lancaster-city-fc/startseite/verein/21545,England
+2157,FC Blau-Weiss Linz,Blau Weiss Linz,BWL,127,A2,False,Linz,25,25.19,4825000,2026-12-08,https://www.transfermarkt.com/fc-blau-weiss-linz/startseite/verein/2157,Austria
+21652,Chippenham Town ,Chippenham,CHI,189,,False,Chippenham,26,25.34,,,https://www.transfermarkt.com/chippenham-town/startseite/verein/21652,England
+21975,Mito HollyHock,Mito HollyHock,Mito,77,JAP1,False,"Mito, Ibaraki",35,26.09,10625000,2026-12-08,https://www.transfermarkt.com/mito-hollyhock/startseite/verein/21975,Japan
+22,Derby County,Derby,DER,189,GB2,False,Derby,31,28.66,64300000,2026-12-08,https://www.transfermarkt.com/derby-county/startseite/verein/22,England
+221,Santos FC,Santos,SFC,26,BRA1,False,Santos,38,27.08,114600000,2026-12-08,https://www.transfermarkt.com/santos-fc/startseite/verein/221,Brazil
+22110,FC Helsingør,FC Helsingør,FCH,39,DK4L,False,Helsingør,26,23.05,,,https://www.transfermarkt.com/fc-helsingoer/startseite/verein/22110,Denmark
+22177,Sagan Tosu,Sagan Tosu,Sagan,77,JAP2,False,Tosu Dreams,34,25.39,8825000,2026-12-08,https://www.transfermarkt.com/sagan-tosu/startseite/verein/22177,Japan
+22276,SPAL Primavera,SPAL U19,SPAL,75,,False,,0,0.0,,,https://www.transfermarkt.com/spal-primavera/startseite/verein/22276,Italy
+2239,US Cremonese,Cremonese,USC,75,IT2,False,Cremona,30,26.66,50550000,2026-12-08,https://www.transfermarkt.com/us-cremonese/startseite/verein/2239,Italy
+22408,Altamura S.S.,Altamura,Altamu,75,IT3C,False,Altamura,30,25.36,4550000,2026-12-08,https://www.transfermarkt.com/altamura-s-s/startseite/verein/22408,Italy
+22461,Caernarfon Town,Caernarfon,Caerna,191,WAL1,False,Caernarfon,20,28.87,1350000,2026-12-08,https://www.transfermarkt.com/caernarfon-town/startseite/verein/22461,Wales
+22499,Connah's Quay Nomads,Connah's Quay,CQN,191,WAL1,False,Connah's Quay,21,23.34,1250000,2026-12-08,https://www.transfermarkt.com/connah-s-quay-nomads/startseite/verein/22499,Wales
+22546,Colwyn Bay,Colwyn Bay,ColBay,191,WAL1,False,Conwy,20,29.51,985000,2026-12-08,https://www.transfermarkt.com/colwyn-bay/startseite/verein/22546,Wales
+22555,Dandenong Thunder SC,Dand. Thunder,,12,A2VI,False,Dandenong,43,24.18,50000,2026-12-08,https://www.transfermarkt.com/dandenong-thunder-sc/startseite/verein/22555,Australia
+22563,Oxford City,Oxford City,OXC,189,NLN6,False,Oxford,23,26.85,25000,2026-12-08,https://www.transfermarkt.com/oxford-city/startseite/verein/22563,England
+2262,Plymouth Argyle,Plymouth,PLY,189,GB3,False,Plymouth,23,26.06,12225000,2026-12-08,https://www.transfermarkt.com/plymouth-argyle/startseite/verein/2262,England
+22672,AFC Fylde,Fylde,FYL,189,CNAT,False,Wesham,25,26.12,100000,2026-12-08,https://www.transfermarkt.com/afc-fylde/startseite/verein/22672,England
+22687,Stourbridge FC,Stourbridge,,189,,False,Stourbridge,17,26.16,,,https://www.transfermarkt.com/stourbridge-fc/startseite/verein/22687,England
+22783,Kalju FC,Kalju FC,Kalju,47,EST1,False,Tallinn,23,24.2,4635000,2026-12-08,https://www.transfermarkt.com/kalju-fc/startseite/verein/22783,Estonia
+2282,Club Brugge KV,Club Brugge,CBKV,19,BE1,False,Brugge,28,23.33,238200000,2026-12-08,https://www.transfermarkt.com/club-brugge-kv/startseite/verein/2282,Belgium
+2288,Swansea City,Swansea,SWA,191,GB2,False,Swansea,27,26.11,113300000,2026-12-08,https://www.transfermarkt.com/swansea-city/startseite/verein/2288,Wales
+2294,Landskrona BoIS,Landskrona,BoIS,147,SE2,False,Landskrona,25,24.12,7710000,2026-12-08,https://www.transfermarkt.com/landskrona-bois/startseite/verein/2294,Sweden
+23,Eintracht Braunschweig,E. Braunschweig,BTSV,40,L2,False,Braunschweig,28,24.23,20975000,2026-12-08,https://www.transfermarkt.com/eintracht-braunschweig/startseite/verein/23,Germany
+23010,Marine FC,Marine,MAR,189,NLN6,False,Crosby,23,24.54,,,https://www.transfermarkt.com/marine-fc/startseite/verein/23010,England
+23085,Cheshunt FC,Cheshunt,,189,,False,"Cheshunt, Hertfordshire",20,25.21,,,https://www.transfermarkt.com/cheshunt-fc/startseite/verein/23085,England
+23184,KFUM-Kameratene Oslo,KFUM Oslo,KFUM,125,NO1,False,Oslo,30,25.86,10250000,2026-12-08,https://www.transfermarkt.com/kfum-kameratene-oslo/startseite/verein/23184,Norway
+2321,KMSK Deinze (-2024),KMSK Deinze,Deinze,19,,False,Deinze,0,0.0,,,https://www.transfermarkt.com/kmsk-deinze-2024/startseite/verein/2321,Belgium
+23297,HB Köge,HB Köge,HBK,39,DK2,False,Køge,26,23.89,5775000,2026-12-08,https://www.transfermarkt.com/hb-koege/startseite/verein/23297,Denmark
+234,Feyenoord Rotterdam,Feyenoord,FEY,122,NL1,False,Rotterdam,32,24.56,250575000,2026-12-08,https://www.transfermarkt.com/feyenoord-rotterdam/startseite/verein/234,Netherlands
+235,RKC Waalwijk,RKC Waalwijk,RKC,122,NL2,False,Waalwijk,27,24.42,8100000,2026-12-08,https://www.transfermarkt.com/rkc-waalwijk/startseite/verein/235,Netherlands
+23565,Tampa Bay Rowdies,TB Rowdies,TBR,184,USL,False,"Tampa, Florida",18,28.86,3700000,2026-12-08,https://www.transfermarkt.com/tampa-bay-rowdies/startseite/verein/23565,United States
+23568,Machida Zelvia,Machida Zelvia,Zelvia,77,JAP1,False,"Machida, Tokyo",29,28.37,17300000,2026-12-08,https://www.transfermarkt.com/machida-zelvia/startseite/verein/23568,Japan
+2362,Slaven Belupo Koprivnica,Slaven Belupo,SBK,37,KR1,False,Koprivnica,39,25.43,7875000,2026-12-08,https://www.transfermarkt.com/slaven-belupo-koprivnica/startseite/verein/2362,Croatia
+237,RCD Mallorca,RCD Mallorca,RCDM,157,ES2,False,Palma de Mallorca,28,26.98,48900000,2026-12-08,https://www.transfermarkt.com/rcd-mallorca/startseite/verein/237,Spain
+238,Lech Poznań,Lech Poznań,Lech,135,PL1,False,Poznań,31,25.34,58000000,2026-12-08,https://www.transfermarkt.com/lech-poznan/startseite/verein/238,Poland
+2381,Sivasspor,Sivasspor,SVS,174,TR2,False,SİVAS,32,25.91,8000000,2026-12-08,https://www.transfermarkt.com/sivasspor/startseite/verein/2381,Türkiye
+23826,RB Leipzig,Leipzig,RBL,40,L1,False,Leipzig,29,24.9,514950000,2026-12-08,https://www.transfermarkt.com/rb-leipzig/startseite/verein/23826,Germany
+239,Viking FK,Viking FK,Viking,125,NO1,False,Stavanger,30,26.57,56000000,2026-12-08,https://www.transfermarkt.com/viking-fk/startseite/verein/239,Norway
+24,Eintracht Frankfurt,Frankfurt,SGE,40,L1,False,Frankfurt am Main,27,24.52,293150000,2026-12-08,https://www.transfermarkt.com/eintracht-frankfurt/startseite/verein/24,Germany
+2402,Defensa y Justicia,Defensa,DyJ,9,ARGC,False,"Florencio Varela, Buenos Aires",29,24.74,29150000,2026-12-08,https://www.transfermarkt.com/defensa-y-justicia/startseite/verein/2402,Argentina
+24023,Kozármisleny FC,Kozármisleny ,,178,UN2,False,Kozármisleny,28,23.68,1945000,2026-12-08,https://www.transfermarkt.com/kozarmisleny-fc/startseite/verein/24023,Hungary
+2410,CSKA Moscow,CSKA Moscow,CSKA,141,RU1,False,Moscow,29,24.71,121250000,2026-12-08,https://www.transfermarkt.com/cska-moscow/startseite/verein/2410,Russia
+2413,Bury FC,Bury,BUR,189,,False,"Radcliffe, Manchester",22,24.88,100000,2026-12-08,https://www.transfermarkt.com/bury-fc/startseite/verein/2413,England
+2414,AC Horsens,AC Horsens,ACH,39,DK1,False,Horsens,29,24.21,12300000,2026-12-08,https://www.transfermarkt.com/ac-horsens/startseite/verein/2414,Denmark
+2420,Vitória Guimarães SC,Vit. Guimarães,VSC,136,PO1,False,Guimarães,30,24.07,59400000,2026-12-08,https://www.transfermarkt.com/vitoria-guimaraes-sc/startseite/verein/2420,Portugal
+24212,Birmingham City U21,Birmingham U21,BIR,189,GB21,False,Birmingham,15,19.43,,,https://www.transfermarkt.com/birmingham-city-u21/startseite/verein/24212,England
+24214,Burnley FC U21,Burnley U21,BUR,189,GB21,False,Burnley,23,20.47,700000,2026-12-08,https://www.transfermarkt.com/burnley-fc-u21/startseite/verein/24214,England
+24219,Stoke City U21,Stoke U21,STK,189,GB21,False,Stoke-on-Trent,27,20.18,300000,2026-12-08,https://www.transfermarkt.com/stoke-city-u21/startseite/verein/24219,England
+24226,Wolverhampton Wanderers U21,Wolves U21,WOL,189,GB21,False,Wolverhampton,20,19.79,700000,2026-12-08,https://www.transfermarkt.com/wolverhampton-wanderers-u21/startseite/verein/24226,England
+2423,CD Santa Clara,Santa Clara,CDSC,136,PO1,False,Ponta Delgada,26,24.64,22000000,2026-12-08,https://www.transfermarkt.com/cd-santa-clara/startseite/verein/2423,Portugal
+2424,Gil Vicente FC,Gil Vicente,GVFC,136,PO1,False,Barcelos,28,25.0,26950000,2026-12-08,https://www.transfermarkt.com/gil-vicente-fc/startseite/verein/2424,Portugal
+2425,Rio Ave FC,Rio Ave,RAFC,136,PO1,False,Vila do Conde,34,24.76,43550000,2026-12-08,https://www.transfermarkt.com/rio-ave-fc/startseite/verein/2425,Portugal
+24260,FC Tulsa,Tulsa,TUL,184,USL,False,"Tulsa, Oklahoma",15,27.28,2175000,2026-12-08,https://www.transfermarkt.com/fc-tulsa/startseite/verein/24260,United States
+2431,CF Estrela Amadora,Estrela Amadora,CFE,136,PO1,False,Amadora,29,23.92,45400000,2026-12-08,https://www.transfermarkt.com/cf-estrela-amadora/startseite/verein/2431,Portugal
+2436,Macclesfield Town (- 2020),Macclesfield,MTFC,189,,False,"Macclesfield, Cheshire",0,0.0,,,https://www.transfermarkt.com/macclesfield-town-2020/startseite/verein/2436,England
+24366,Feyenoord U21,Feyenoord U21,FEY 21,122,211F,False,,31,19.6,3500000,2026-12-08,https://www.transfermarkt.com/feyenoord-u21/startseite/verein/24366,Netherlands
+244,Olympique Marseille,Marseille,OM,50,FR1,False,Marseille,26,26.44,206250000,2026-12-08,https://www.transfermarkt.com/olympique-marseille/startseite/verein/244,France
+2446,WSG Tirol,WSG Tirol,WSG,127,A1,False,Wattens,26,24.7,9025000,2026-12-08,https://www.transfermarkt.com/wsg-tirol/startseite/verein/2446,Austria
+2448,Sporting Gijón,Sporting Gijón,Gijón,157,ES2,False,Leorio - Gijón (Asturias),24,26.33,26300000,2026-12-08,https://www.transfermarkt.com/sporting-gijon/startseite/verein/2448,Spain
+245,SC Freiburg II,SC Freiburg II,SCF 2,40,RLSW,False,Freiburg im Breisgau,29,21.69,3525000,2026-12-08,https://www.transfermarkt.com/sc-freiburg-ii/startseite/verein/245,Germany
+2451,Inverness Caledonian Thistle FC,Inverness CT,ICTFC,190,SC2,False,Inverness ,23,25.67,900000,2026-12-08,https://www.transfermarkt.com/inverness-caledonian-thistle-fc/startseite/verein/2451,Scotland
+2454,Doncaster Rovers,Doncaster,DON,189,GB3,False,Doncaster,27,27.11,6975000,2026-12-08,https://www.transfermarkt.com/doncaster-rovers/startseite/verein/2454,England
+2455,Bristol Rovers,Bristol Rovers,BRR,189,GB4,False,Bristol,26,26.12,4975000,2026-12-08,https://www.transfermarkt.com/bristol-rovers/startseite/verein/2455,England
+24563,Wingate & Finchley FC,Wingate FC,,189,,False,"Finchley, London Borough of Barnet",23,26.76,,,https://www.transfermarkt.com/wingate-finchley-fc/startseite/verein/24563,England
+2457,B SAD (2018-2024),B SAD,B SAD,136,,False,Lisboa,0,0.0,,,https://www.transfermarkt.com/b-sad-2018-2024/startseite/verein/2457,Portugal
+2462,Fluminense Football Club,Fluminense,FFC,26,BRA1,False,Rio de Janeiro,36,29.15,121125000,2026-12-08,https://www.transfermarkt.com/fluminense-football-club/startseite/verein/2462,Brazil
+2464,FC Barcelona Atlètic,Barça Atlètic,BarçaB,157,E4G2,False,Barcelona,33,19.44,23775000,2026-12-08,https://www.transfermarkt.com/fc-barcelona-atletic/startseite/verein/2464,Spain
+24832,Víkingur Gøta,Víkingur,Gøta,208,FARO,False,Leirvík,24,25.62,1585000,2026-12-08,https://www.transfermarkt.com/vikingur-goeta/startseite/verein/24832,Faroe Islands
+24898,AC Renate,Renate,ACR,75,IT3A,False,Renate,29,25.02,4675000,2026-12-08,https://www.transfermarkt.com/ac-renate/startseite/verein/24898,Italy
+25014,CF América U19,CF América U19,AME,110,M191,False,Ciudad de México,21,19.34,,,https://www.transfermarkt.com/cf-america-u19/startseite/verein/25014,Mexico
+2503,Boavista FC,Boavista,BFC,136,,False,Porto,0,0.0,,,https://www.transfermarkt.com/boavista-fc/startseite/verein/2503,Portugal
+2517,VfB Stuttgart U19,Stuttgart U19,VfB,40,19D4,False,Stuttgart,28,17.83,1950000,2026-12-08,https://www.transfermarkt.com/vfb-stuttgart-u19/startseite/verein/2517,Germany
+252,Genoa CFC,Genoa,Genoa,75,IT1,False,Genova,33,24.94,165800000,2026-12-08,https://www.transfermarkt.com/genoa-cfc/startseite/verein/252,Italy
+2521,FC Alverca,Alverca,FCA,136,PO1,False,Alverca do Ribatejo,33,23.98,49150000,2026-12-08,https://www.transfermarkt.com/fc-alverca/startseite/verein/2521,Portugal
+25232,Haverfordwest County,Haverfordwest,Haverf,191,WAL1,False,"Haverfordwest, Pembrokeshire",30,24.86,1275000,2026-12-08,https://www.transfermarkt.com/haverfordwest-county/startseite/verein/25232,Wales
+254,SV Sandhausen,SV Sandhausen,SVS,40,RLSW,False,Sandhausen,31,25.53,4300000,2026-12-08,https://www.transfermarkt.com/sv-sandhausen/startseite/verein/254,Germany
+25467,Philadelphia Union,Philadelphia,PHI,184,MLS1,False,Chester,31,24.27,52650000,2026-12-08,https://www.transfermarkt.com/philadelphia-union/startseite/verein/25467,United States
+255,Legia Warszawa,Legia Warszawa,Legia,135,PL1,False,Warszawa,31,25.18,22750000,2026-12-08,https://www.transfermarkt.com/legia-warszawa/startseite/verein/255,Poland
+2553,Kilmarnock FC,Kilmarnock FC,Killie,190,SC1,False,Kilmarnock,25,25.85,6450000,2026-12-08,https://www.transfermarkt.com/kilmarnock-fc/startseite/verein/2553,Scotland
+2557,Orlando Pirates,Orlando Pirates,,159,SFA1,False,Parktown,39,25.87,22885000,2026-12-08,https://www.transfermarkt.com/orlando-pirates/startseite/verein/2557,South Africa
+25580,Melbourne City FC,Melbourne City,City,12,AUS1,False,Melbourne,29,24.43,9300000,2026-12-08,https://www.transfermarkt.com/melbourne-city-fc/startseite/verein/25580,Australia
+257,FC St. Gallen 1879,FC St. Gallen,FCSG,148,C1,False,St. Gallen,29,24.84,29450000,2026-12-08,https://www.transfermarkt.com/fc-st-gallen-1879/startseite/verein/257,Switzerland
+2575,Clyde FC,Clyde FC,Clyde,190,SC4,False,Cumbernauld,25,24.42,,,https://www.transfermarkt.com/clyde-fc/startseite/verein/2575,Scotland
+25765,Matsumoto Yamaga,Matsumoto Yama.,Yamaga,77,JAP3,False,"Matsumoto, Nagano",31,26.48,325000,2026-12-08,https://www.transfermarkt.com/matsumoto-yamaga/startseite/verein/25765,Japan
+2577,Hartlepool United,Hartlepool,HUFC,189,CNAT,False,Hartlepool,28,25.15,175000,2026-12-08,https://www.transfermarkt.com/hartlepool-united/startseite/verein/2577,England
+2578,St. Johnstone FC,St. Johnstone,StJ,190,SC1,False,Perth,25,25.91,7225000,2026-12-08,https://www.transfermarkt.com/st-johnstone-fc/startseite/verein/2578,Scotland
+25873,ÍF Grótta,Grótta,ÍFG,73,IS2,False,Seltjarnarnes,25,23.77,690000,2026-12-08,https://www.transfermarkt.com/if-grotta/startseite/verein/25873,Iceland
+26,FC Basel 1893,Basel,FCB,148,C1,False,Basel,27,24.2,54200000,2026-12-08,https://www.transfermarkt.com/fc-basel-1893/startseite/verein/26,Switzerland
+260,FC Zürich,FC Zürich,FCZ,148,C1,False,Zürich,30,24.19,16400000,2026-12-08,https://www.transfermarkt.com/fc-zuerich/startseite/verein/260,Switzerland
+26069,Al-Qadsiah FC,Al-Qadsiah,Qadsia,146,SA1,False,"Madinat Al-Umal, Khobar",28,27.43,152125000,2026-12-08,https://www.transfermarkt.com/al-qadsiah-fc/startseite/verein/26069,Saudi Arabia
+26117,Ipswich Town U21,Ipswich U21,,189,GB21,False,Ipswich,24,19.68,50000,2026-12-08,https://www.transfermarkt.com/ipswich-town-u21/startseite/verein/26117,England
+26122,Banbury United,Banbury,BAN,189,,False,"Banbury, Oxfordshire",18,26.2,,,https://www.transfermarkt.com/banbury-united/startseite/verein/26122,England
+262,Hapoel Petah Tikva,H. Petah Tikva,HPT,74,ISR1,False,Pétah-Tiqva (Petach-Tikva),27,25.08,6445000,2026-12-08,https://www.transfermarkt.com/hapoel-petah-tikva/startseite/verein/262,Israel
+26206,Central Coast Mariners II,CCM Academy,,12,,False,,15,18.95,75000,2026-12-08,https://www.transfermarkt.com/central-coast-mariners-ii/startseite/verein/26206,Australia
+26274,Miramar Rangers AFC,Miramar Rangers,,120,NZNL,False,,25,27.4,1360000,2026-12-08,https://www.transfermarkt.com/miramar-rangers-afc/startseite/verein/26274,New Zealand
+26423,Bamber Bridge FC,Bamber Bridge,,189,,False,Bamber Bridge,20,26.68,,,https://www.transfermarkt.com/bamber-bridge-fc/startseite/verein/26423,England
+26468,Deportivo La Guaira,Dep. La Guaira,,182,VZ1C,False,Caracas,28,26.23,7450000,2026-12-08,https://www.transfermarkt.com/deportivo-la-guaira/startseite/verein/26468,Venezuela
+2662,SKN St. Pölten,SKN St. Pölten,SKN,127,A2,False,St. Pölten,25,24.08,4425000,2026-12-08,https://www.transfermarkt.com/skn-st-poelten/startseite/verein/2662,Austria
+26658,Aveley FC,Aveley,,189,,False,"Aveley, Essex",19,28.29,,,https://www.transfermarkt.com/aveley-fc/startseite/verein/26658,England
+267,IK Start,IK Start,Start,125,NO1,False,Kristiansand,25,26.2,9825000,2026-12-08,https://www.transfermarkt.com/ik-start/startseite/verein/267,Norway
+2671,PAS Giannina,PAS Giannina,PAS,56,,False,Giannina,28,22.65,,,https://www.transfermarkt.com/pas-giannina/startseite/verein/2671,Greece
+26765,Wexford FC,Wexford FC,Wexfor,72,IR2,False,Wexford,29,22.69,,,https://www.transfermarkt.com/wexford-fc/startseite/verein/26765,Ireland
+2687,Cádiz CF,Cádiz CF,Cádiz,157,ES2,False,Cádiz,28,24.3,27250000,2026-12-08,https://www.transfermarkt.com/cadiz-cf/startseite/verein/2687,Spain
+269,Holstein Kiel,Holstein Kiel,Kiel,40,L2,False,Kiel,33,24.32,34425000,2026-12-08,https://www.transfermarkt.com/holstein-kiel/startseite/verein/269,Germany
+2692,Egersunds IK,Egersund,EIK,125,NO2,False,Egersund,27,24.53,5050000,2026-12-08,https://www.transfermarkt.com/egersunds-ik/startseite/verein/2692,Norway
+26957,SV Rödinghausen,SV Rödinghausen,SVR,40,RLW3,False,Rödinghausen,27,24.5,1590000,2026-12-08,https://www.transfermarkt.com/sv-roedinghausen/startseite/verein/26957,Germany
+2697,Sanfrecce Hiroshima,Sanf. Hiroshima,Sanf,77,JAP1,False,"Hiroshima, Hiroshima",31,26.32,20100000,2026-12-08,https://www.transfermarkt.com/sanfrecce-hiroshima/startseite/verein/2697,Japan
+26985,NK Bravo,NK Bravo,Bravo,155,SL1,False,Ljubljana,26,23.76,5800000,2026-12-08,https://www.transfermarkt.com/nk-bravo/startseite/verein/26985,Slovenia
+27,FC Bayern Munich,FC Bayern,FCB,40,L1,False,München,26,26.67,1043200000,2026-12-08,https://www.transfermarkt.com/fc-bayern-munich/startseite/verein/27,Germany
+27045,Maldon & Tiptree FC,Maldon/Tiptree,,189,,False,"Maldon, Essex",17,28.68,,,https://www.transfermarkt.com/maldon-tiptree-fc/startseite/verein/27045,England
+27119,Adelaide United U21,Adelaide U21,,12,,False,,13,18.38,1450000,2026-12-08,https://www.transfermarkt.com/adelaide-united-u21/startseite/verein/27119,Australia
+2719,Mjällby AIF,Mjällby,MAIF,147,SE1,False,Sölvesborg,34,24.18,17200000,2026-12-08,https://www.transfermarkt.com/mjaellby-aif/startseite/verein/2719,Sweden
+272,AIK,AIK,AIK,147,SE1,False,Solna,34,24.41,32850000,2026-12-08,https://www.transfermarkt.com/aik/startseite/verein/272,Sweden
+27204,SKA-1938 Minsk,SKA-1938 Minsk,SKA,18,WER2,False,Minsk,33,20.43,2200000,2026-12-08,https://www.transfermarkt.com/ska-1938-minsk/startseite/verein/27204,Belarus
+2722,SPAL,SPAL,SPAL,75,,False,Ferrara,1,24.57,,,https://www.transfermarkt.com/spal/startseite/verein/2722,Italy
+2727,Oud-Heverlee Leuven,OH Leuven,OHL,19,BE1,False,Heverlee (Leuven),34,24.52,33000000,2026-12-08,https://www.transfermarkt.com/oud-heverlee-leuven/startseite/verein/2727,Belgium
+273,Stade Rennais FC,Rennes,SRFC,50,FR1,False,Rennes,26,25.92,251500000,2026-12-08,https://www.transfermarkt.com/stade-rennais-fc/startseite/verein/273,France
+27446,Nordstrand IF,Nordstrand IF,,125,NO41,False,Oslo,38,23.12,,,https://www.transfermarkt.com/nordstrand-if/startseite/verein/27446,Norway
+2759,Ross County FC,Ross County,Ross,190,SC3,False,Dingwall,24,25.82,475000,2026-12-08,https://www.transfermarkt.com/ross-county-fc/startseite/verein/2759,Scotland
+276,Hellas Verona,Hellas Verona,Hellas,75,IT2,False,Verona,32,25.54,49175000,2026-12-08,https://www.transfermarkt.com/hellas-verona/startseite/verein/276,Italy
+2760,Partick Thistle FC,Partick Thistle,PTFC,190,SC2,False,Glasgow,20,27.15,2925000,2026-12-08,https://www.transfermarkt.com/partick-thistle-fc/startseite/verein/2760,Scotland
+2761,FK Haugesund,Haugesund,FKH,125,NO2,False,Haugesund,28,24.62,13000000,2026-12-08,https://www.transfermarkt.com/fk-haugesund/startseite/verein/2761,Norway
+27774,Cork City FC,Cork City,Cork,72,IR2,False,Cork,29,23.55,75000,2026-12-08,https://www.transfermarkt.com/cork-city-fc/startseite/verein/27774,Ireland
+2778,FC Nordsjælland,Nordsjælland,FCN,39,DK1,False,Farum,29,23.55,56950000,2026-12-08,https://www.transfermarkt.com/fc-nordsjaelland/startseite/verein/2778,Denmark
+27843,Bala Town,Bala,Bala,191,WAL2,False,"Bala, Gwynedd",22,29.35,50000,2026-12-08,https://www.transfermarkt.com/bala-town/startseite/verein/27843,Wales
+279,Ferencvárosi TC,Ferencváros,FTC,178,UNG1,False,Budapest,36,27.03,38250000,2026-12-08,https://www.transfermarkt.com/ferencvarosi-tc/startseite/verein/279,Hungary
+2793,Southend United,Southend United,SUFC,189,CNAT,False,Southend-on-Sea,24,25.18,425000,2026-12-08,https://www.transfermarkt.com/southend-united/startseite/verein/2793,England
+2794,Havant & Waterlooville FC,Havant & Water.,H&W,189,,False,Havant,17,26.74,,,https://www.transfermarkt.com/havant-waterlooville-fc/startseite/verein/2794,England
+2795,Raith Rovers FC,Raith Rovers,RRFC,190,SC2,False,"Kirkcaldy, Fife",22,28.87,1775000,2026-12-08,https://www.transfermarkt.com/raith-rovers-fc/startseite/verein/2795,Scotland
+2796,Woking FC,Woking,WOK,189,CNAT,False,Woking,28,26.3,575000,2026-12-08,https://www.transfermarkt.com/woking-fc/startseite/verein/2796,England
+2797,Ebbsfleet United,Ebbsfleet,EBB,189,NLS6,False,"Northfleet, Kent",22,26.59,,,https://www.transfermarkt.com/ebbsfleet-united/startseite/verein/2797,England
+28,FC Bayern Munich II,FC Bayern II,FCB 2,40,RLB3,False,München,37,20.05,22725000,2026-12-08,https://www.transfermarkt.com/fc-bayern-munich-ii/startseite/verein/28,Germany
+2802,Airdrieonians FC,Airdrieonians,Airdr.,190,SC3,False,"Airdrie, North Lanarkshire",27,23.81,50000,2026-12-08,https://www.transfermarkt.com/airdrieonians-fc/startseite/verein/2802,Scotland
+2804,Barnet FC,Barnet,BNT,189,GB4,False,London,23,26.18,4275000,2026-12-08,https://www.transfermarkt.com/barnet-fc/startseite/verein/2804,England
+2805,Wycombe Wanderers,Wycombe,WYC,189,GB3,False,"Sands, High Wycombe  ",27,27.85,10450000,2026-12-08,https://www.transfermarkt.com/wycombe-wanderers/startseite/verein/2805,England
+281,Manchester City,Man City,MCI,189,GB1,False,Manchester,24,25.69,1498300000,2026-12-08,https://www.transfermarkt.com/manchester-city/startseite/verein/281,England
+28107,K Lierse SK,Lierse SK,LIERSE,19,BE2,False,Lier,31,22.98,6375000,2026-12-08,https://www.transfermarkt.com/k-lierse-sk/startseite/verein/28107,Belgium
+2814,Gillingham FC,Gillingham,GIL,189,GB4,False,Gillingham,31,25.77,3975000,2026-12-08,https://www.transfermarkt.com/gillingham-fc/startseite/verein/2814,England
+2817,Strømsgodset IF,Strømsgodset,SIF,125,NO2,False,Drammen,22,26.23,7950000,2026-12-08,https://www.transfermarkt.com/stroemsgodset-if/startseite/verein/2817,Norway
+282,FK Sarajevo,FK Sarajevo,FKS,24,BOS1,False,Sarajevo,34,23.79,8500000,2026-12-08,https://www.transfermarkt.com/fk-sarajevo/startseite/verein/282,Bosnia-Herzegovina
+2824,Ajax Amsterdam U19,Ajax U19,AJA-19,122,NLJV,False,Amsterdam,27,17.87,150000,2026-12-08,https://www.transfermarkt.com/ajax-amsterdam-u19/startseite/verein/2824,Netherlands
+2844,IFK Norrköping,Norrköping,IFKN,147,SE2,False,Norrköping,23,24.05,11325000,2026-12-08,https://www.transfermarkt.com/ifk-norrkoeping/startseite/verein/2844,Sweden
+2861,KV Oostende (-2024),KV Oostende,KVO,19,,False,Oostende,0,0.0,,,https://www.transfermarkt.com/kv-oostende-2024/startseite/verein/2861,Belgium
+2863,América Futebol Clube (MG),América-MG,AFC,26,BRA2,False,Belo Horizonte,32,28.8,4925000,2026-12-08,https://www.transfermarkt.com/america-futebol-clube-mg/startseite/verein/2863,Brazil
+28643,SK Beveren,Beveren,BEV,19,BE1,False,Beveren,29,26.22,19150000,2026-12-08,https://www.transfermarkt.com/sk-beveren/startseite/verein/28643,Belgium
+2865,Betis Deportivo Balompié,Betis Deportivo,Betis,157,E4G4,False,Sevilla,27,20.44,5625000,2026-12-08,https://www.transfermarkt.com/betis-deportivo-balompie/startseite/verein/2865,Spain
+28760,SK Austria Klagenfurt,A. Klagenfurt,SKAK,127,ARLS,False,Klagenfurt am Wörthersee,24,22.23,,,https://www.transfermarkt.com/sk-austria-klagenfurt/startseite/verein/28760,Austria
+288,Club Estudiantes de La Plata,Estudiantes LP,EdeLP,9,ARGC,False,"La Plata, Buenos Aires",31,28.66,54775000,2026-12-08,https://www.transfermarkt.com/club-estudiantes-de-la-plata/startseite/verein/288,Argentina
+28870,Real Madrid U19,Real Madrid U19,RMU19,157,,False,,19,18.22,75000,2026-12-08,https://www.transfermarkt.com/real-madrid-u19/startseite/verein/28870,Spain
+289,Sunderland AFC,Sunderland,SUN,189,GB1,False,Sunderland,29,26.08,458575000,2026-12-08,https://www.transfermarkt.com/sunderland-afc/startseite/verein/289,England
+29,Everton FC,Everton,EFC,189,GB1,False,Liverpool,22,26.75,436800000,2026-12-08,https://www.transfermarkt.com/everton-fc/startseite/verein/29,England
+290,AJ Auxerre,AJ Auxerre,AJA,50,FR1,False,Auxerre,33,23.32,105850000,2026-12-08,https://www.transfermarkt.com/aj-auxerre/startseite/verein/290,France
+2919,AC Monza,Monza,Monza,75,IT1,False,Monza,31,24.77,112500000,2026-12-08,https://www.transfermarkt.com/ac-monza/startseite/verein/2919,Italy
+2921,Delfino Pescara 1936,Pescara,Pescar,75,IT3B,False,Pescara,32,25.42,8675000,2026-12-08,https://www.transfermarkt.com/delfino-pescara-1936/startseite/verein/2921,Italy
+29228,Royal Excel Mouscron (-2022),Mouscron,REM,19,,False,Mouscron,0,0.0,,,https://www.transfermarkt.com/royal-excel-mouscron-2022/startseite/verein/29228,Belgium
+293,FSV Frankfurt,FSV Frankfurt,FSV,40,RLSW,False,Frankfurt (Main),24,24.51,2125000,2026-12-08,https://www.transfermarkt.com/fsv-frankfurt/startseite/verein/293,Germany
+294,SL Benfica,Benfica,SLB,136,PO1,False,Lisboa,26,25.01,422000000,2026-12-08,https://www.transfermarkt.com/sl-benfica/startseite/verein/294,Portugal
+2962,Altrincham FC,Altrincham,ALT,189,CNAT,False,Altrincham,34,26.22,175000,2026-12-08,https://www.transfermarkt.com/altrincham-fc/startseite/verein/2962,England
+2963,Burton Albion,Burton Albion,BTN,189,GB3,False,Burton on Trent,24,24.57,7475000,2026-12-08,https://www.transfermarkt.com/burton-albion/startseite/verein/2963,England
+2964,Scunthorpe United,Scunthorpe Utd.,SCN,189,CNAT,False,Scunthorpe,26,26.77,,,https://www.transfermarkt.com/scunthorpe-united/startseite/verein/2964,England
+2969,Dijon FCO,Dijon,DFCO,50,FR2,False,Dijon,27,26.44,9325000,2026-12-08,https://www.transfermarkt.com/dijon-fco/startseite/verein/2969,France
+2972,Football Bourg-en-Bresse Péronnas 01,Bourg-en-Bresse,FBBP01,50,FR3,False,Péronnas,25,24.03,2175000,2026-12-08,https://www.transfermarkt.com/football-bourg-en-bresse-peronnas-01/startseite/verein/2972,France
+29793,Cardiff City U21,Cardiff U21,,191,,False,,20,19.81,250000,2026-12-08,https://www.transfermarkt.com/cardiff-city-u21/startseite/verein/29793,Wales
+2995,FC Paços de Ferreira,Paços Ferreira,FCPF,136,PT3A,False,Paços de Ferreira,26,26.6,,,https://www.transfermarkt.com/fc-pacos-de-ferreira/startseite/verein/2995,Portugal
+29982,Blackpool FC U21,Blackpool U21,BFCR,189,,False,,5,18.8,,,https://www.transfermarkt.com/blackpool-fc-u21/startseite/verein/29982,England
+2999,Hamilton Academical FC,Hamilton Acad.,HAFC,190,SC3,False,Hamilton,27,26.11,,,https://www.transfermarkt.com/hamilton-academical-fc/startseite/verein/2999,Scotland
+29990,West Bromwich Albion U21,West Brom U21,WBA,189,GB21,False,"West Bromwich, West Mids.",18,19.34,400000,2026-12-08,https://www.transfermarkt.com/west-bromwich-albion-u21/startseite/verein/29990,England
+3,1.FC Köln,1.FC Köln,Köln,40,L1,False,Köln,29,26.31,157700000,2026-12-08,https://www.transfermarkt.com/1-fc-koeln/startseite/verein/3,Germany
+30,FC Hansa Rostock,Hansa Rostock,FCH,40,L3,False,Rostock,28,26.23,8650000,2026-12-08,https://www.transfermarkt.com/fc-hansa-rostock/startseite/verein/30,Germany
+3001,Queen of the South FC,Queen o. t. S.,QotS,190,SC3,False,Dumfries,24,23.36,,,https://www.transfermarkt.com/queen-of-the-south-fc/startseite/verein/3001,Scotland
+30066,FC Legnago Salus,Legnago,Salus,75,IT4C,False,Legnago,26,21.42,1395000,2026-12-08,https://www.transfermarkt.com/fc-legnago-salus/startseite/verein/30066,Italy
+3008,Hull City,Hull City,HUL,189,GB1,False,Hull,33,26.32,295300000,2026-12-08,https://www.transfermarkt.com/hull-city/startseite/verein/3008,England
+3015,Annan Athletic FC ,Annan Athletic,Annan,190,SC4,False,Annan,26,26.41,,,https://www.transfermarkt.com/annan-athletic-fc/startseite/verein/3015,Scotland
+30204,FC Annecy,FC Annecy,Annecy,50,FR2,False,Annecy,27,24.51,10650000,2026-12-08,https://www.transfermarkt.com/fc-annecy/startseite/verein/30204,France
+3021,Arbroath FC,Arbroath,Arbro.,190,SC2,False,"Arbroath, Angus",25,27.92,1660000,2026-12-08,https://www.transfermarkt.com/arbroath-fc/startseite/verein/3021,Scotland
+3023,Dumbarton FC,Dumbarton,DFC,190,SC4,False,Dumbarton,24,25.21,150000,2026-12-08,https://www.transfermarkt.com/dumbarton-fc/startseite/verein/3023,Scotland
+3026,Greenock Morton FC,Morton,GMFC,190,SC2,False,Greenock,22,24.95,1450000,2026-12-08,https://www.transfermarkt.com/greenock-morton-fc/startseite/verein/3026,Scotland
+3027,Cowdenbeath FC,Cowdenbeath,,190,SC5L,False,"Cowdenbeath, Fife",25,24.22,,,https://www.transfermarkt.com/cowdenbeath-fc/startseite/verein/3027,Scotland
+3031,Queen's Park FC,Queen's Park,QPFC,190,SC2,False,Glasgow,23,25.82,1845000,2026-12-08,https://www.transfermarkt.com/queen-s-park-fc/startseite/verein/3031,Scotland
+3037,Calcio Padova,Padova,Padova,75,IT2,False,Padova,29,27.24,27150000,2026-12-08,https://www.transfermarkt.com/calcio-padova/startseite/verein/3037,Italy
+3046,Aberdeen FC U20 ,,,190,,False,Aberdeen,0,0.0,,,https://www.transfermarkt.com/aberdeen-fc-u20/startseite/verein/3046,Scotland
+30512,FK Sloboda Mrkonjic Grad,Mrkonjic,FKSMG,24,,False,,12,24.78,,,https://www.transfermarkt.com/fk-sloboda-mrkonjic-grad/startseite/verein/30512,Bosnia-Herzegovina
+30513,Ghali Club Mascara,GC Mascara,,4,,False,,12,30.95,,,https://www.transfermarkt.com/ghali-club-mascara/startseite/verein/30513,Algeria
+3052,Sutton United,Sutton Utd,SUT,189,CNAT,False,Sutton,22,25.16,,,https://www.transfermarkt.com/sutton-united/startseite/verein/3052,England
+3054,Shrewsbury Town,Shrewsbury,SHR,189,GB4,False,Shrewsbury  ,23,25.01,4175000,2026-12-08,https://www.transfermarkt.com/shrewsbury-town/startseite/verein/3054,England
+3057,Standard Liège,Standard Liège,SL,19,BE1,False,Lüttich (Liège),26,26.31,66950000,2026-12-08,https://www.transfermarkt.com/standard-liege/startseite/verein/3057,Belgium
+306,SC Heerenveen,Heerenveen,HEE,122,NL1,False,Heerenveen ,25,24.05,71250000,2026-12-08,https://www.transfermarkt.com/sc-heerenveen/startseite/verein/306,Netherlands
+30657,Baroka FC,Baroka FC,,159,,False,Ga-Mphahlele (Seleteng) ,15,28.28,,,https://www.transfermarkt.com/baroka-fc/startseite/verein/30657,South Africa
+30713,Hythe Town FC,Hythe Town,Hythe,189,,False,,4,21.82,,,https://www.transfermarkt.com/hythe-town-fc/startseite/verein/30713,England
+30746,Wellington Phoenix FC Reserves,Phoenix Res.,WPR,120,NZNL,False,Lower Hutt,31,18.75,770000,2026-12-08,https://www.transfermarkt.com/wellington-phoenix-fc-reserves/startseite/verein/30746,New Zealand
+30857,RSCA Futures,RSCA Futures,RSCA F,19,BE2,False,Anderlecht,26,20.12,8000000,2026-12-08,https://www.transfermarkt.com/rsca-futures/startseite/verein/30857,Belgium
+30925,Gwangju FC,Gwangju FC,Gwngju,87,RSK1,False,"Seo-gu, Gwangju",38,27.11,7300000,2026-12-08,https://www.transfermarkt.com/gwangju-fc/startseite/verein/30925,"Korea, South"
+31,Liverpool FC,Liverpool,LIV,189,GB1,False,Liverpool,31,25.58,1089300000,2026-12-08,https://www.transfermarkt.com/liverpool-fc/startseite/verein/31,England
+31188,Flint Town United,Flint Town,FTU,191,WAL1,False,"Flint, Flintshire",18,24.09,695000,2026-12-08,https://www.transfermarkt.com/flint-town-united/startseite/verein/31188,Wales
+31306,Eastern Suburbs AFC,Eastern Suburbs,ESAFC,120,NZNL,False,Auckland,30,25.81,1460000,2026-12-08,https://www.transfermarkt.com/eastern-suburbs-afc/startseite/verein/31306,New Zealand
+31367,Chester FC,Chester,CHE,189,NLN6,False,Chester,24,24.76,,,https://www.transfermarkt.com/chester-fc/startseite/verein/31367,England
+316,Grazer AK 1902,Grazer AK 1902,GAK,127,A1,False,Graz,25,26.8,9925000,2026-12-08,https://www.transfermarkt.com/grazer-ak-1902/startseite/verein/316,Austria
+3161,Tours FC (- 2025),Tours FC,TFC,50,,False,Tours,0,0.0,,,https://www.transfermarkt.com/tours-fc-2025/startseite/verein/3161,France
+31614,Ludogorets Razgrad,Ludogorets,Lud,28,BU1,False,Razgrad,24,27.6,42760000,2026-12-08,https://www.transfermarkt.com/ludogorets-razgrad/startseite/verein/31614,Bulgaria
+3166,Pau FC,Pau FC,Pau FC,50,FR2,False,Pau,26,26.27,12125000,2026-12-08,https://www.transfermarkt.com/pau-fc/startseite/verein/3166,France
+317,FC Twente Enschede,Twente,TWE,122,NL1,False,Enschede,28,25.25,112050000,2026-12-08,https://www.transfermarkt.com/fc-twente-enschede/startseite/verein/317,Netherlands
+318,Ruch Chorzow,Ruch Chorzow,Ruch,135,PL2,False,Chorzów,30,25.94,3385000,2026-12-08,https://www.transfermarkt.com/ruch-chorzow/startseite/verein/318,Poland
+32017,FC Dila Gori,FC Dila,Dila,53,GE1N,False,Gori,25,24.71,4775000,2026-12-08,https://www.transfermarkt.com/fc-dila-gori/startseite/verein/32017,Georgia
+321,FC Sion,FC Sion,Sion,148,C1,False,Martigny 1,31,25.26,40925000,2026-12-08,https://www.transfermarkt.com/fc-sion/startseite/verein/321,Switzerland
+32113,FK IMT Belgrad,IMT Belgrad,IMT,215,SER1,False,Belgrade,29,24.27,12450000,2026-12-08,https://www.transfermarkt.com/fk-imt-belgrad/startseite/verein/32113,Serbia
+322,Yverdon Sport FC,Yverdon Sport,YS FC,148,C2,False,Yverdon-les-Bains,25,27.53,5375000,2026-12-08,https://www.transfermarkt.com/yverdon-sport-fc/startseite/verein/322,Switzerland
+3237,KR Reykjavík,KR Reykjavík,KR,73,IS1,False,Reykjavík,20,26.23,2535000,2026-12-08,https://www.transfermarkt.com/kr-reykjavik/startseite/verein/3237,Iceland
+324,Pogon Szczecin,Pogon Szczecin,Pogon,135,PL1,False,Szczecin,33,25.02,19075000,2026-12-08,https://www.transfermarkt.com/pogon-szczecin/startseite/verein/324,Poland
+3258,Shamrock Rovers,Shamrock Rovers,Shamro,72,IR1,False,"Tallaght, Dublin",37,25.73,6550000,2026-12-08,https://www.transfermarkt.com/shamrock-rovers/startseite/verein/3258,Ireland
+32636,Coventry City U21,Coventry U21,COV,189,,False,,22,19.91,,,https://www.transfermarkt.com/coventry-city-u21/startseite/verein/32636,England
+3268,Casa Pia AC,Casa Pia,CPAC,136,PO1,False,Lisboa,29,26.07,28200000,2026-12-08,https://www.transfermarkt.com/casa-pia-ac/startseite/verein/3268,Portugal
+3277,CD Universidad Católica,U. Católica,CDUC,33,CLPD,False,Las Condes (Santiago de Chile),28,28.9,17150000,2026-12-08,https://www.transfermarkt.com/cd-universidad-catolica/startseite/verein/3277,Chile
+33,FC Schalke 04,FC Schalke 04,S04,40,L1,False,Gelsenkirchen,27,27.85,74525000,2026-12-08,https://www.transfermarkt.com/fc-schalke-04/startseite/verein/33,Germany
+330,Clube Atlético Mineiro,Atlético-MG,CAM,26,BRA1,False,Belo Horizonte,32,26.49,112400000,2026-12-08,https://www.transfermarkt.com/clube-atletico-mineiro/startseite/verein/330,Brazil
+3301,Suwon Samsung Bluewings,Suwon Bluewings,SuwonB,87,RSK2,False,"Paldal-gu, Suwon, Gyeonggi",40,25.43,9925000,2026-12-08,https://www.transfermarkt.com/suwon-samsung-bluewings/startseite/verein/3301,"Korea, South"
+3302,UD Almería,UD Almería,UDA,157,ES2,False,Almería,26,28.44,68100000,2026-12-08,https://www.transfermarkt.com/ud-almeria/startseite/verein/3302,Spain
+331,CA Osasuna,CA Osasuna,CAO,157,ES1,False,Pamplona,25,28.03,82000000,2026-12-08,https://www.transfermarkt.com/ca-osasuna/startseite/verein/331,Spain
+3325,GD Chaves,Chaves,GDC,136,PO2,False,Chaves,31,26.54,9950000,2026-12-08,https://www.transfermarkt.com/gd-chaves/startseite/verein/3325,Portugal
+3329,FC Famalicão,Famalicão,FCF,136,PO1,False,Vila Nova de Famalicão,26,23.92,69600000,2026-12-08,https://www.transfermarkt.com/fc-famalicao/startseite/verein/3329,Portugal
+333,CA Lanús,Lanús,Lanús,9,ARGC,False,"Lanús, Buenos Aires",27,27.08,36900000,2026-12-08,https://www.transfermarkt.com/ca-lanus/startseite/verein/333,Argentina
+3345,Leixões SC,Leixões,LSC,136,PO2,False,Matosinhos,29,26.7,6400000,2026-12-08,https://www.transfermarkt.com/leixoes-sc/startseite/verein/3345,Portugal
+33524,Aqvital FC Csákvár,Csákvár,,178,UN2,False,Csákvár,28,22.91,1550000,2026-12-08,https://www.transfermarkt.com/aqvital-fc-csakvar/startseite/verein/33524,Hungary
+33593,Lleida CF,Lleida CF,Lleida,157,,False,Lleida,11,29.65,,,https://www.transfermarkt.com/lleida-cf/startseite/verein/33593,Spain
+336,Sporting CP,Sporting,SpLiss,136,PO1,False,Lisboa,29,23.8,413700000,2026-12-08,https://www.transfermarkt.com/sporting-cp/startseite/verein/336,Portugal
+33614,Norwich City U21,Norwich U21,NOR,189,GB21,False,Norwich,22,19.49,225000,2026-12-08,https://www.transfermarkt.com/norwich-city-u21/startseite/verein/33614,England
+33616,Swansea City U21,Swansea U21,SWA 21,191,,False,Swansea,22,19.89,400000,2026-12-08,https://www.transfermarkt.com/swansea-city-u21/startseite/verein/33616,Wales
+3368,Levante UD,Levante,LEV,157,ES1,False,Valencia,24,24.82,91500000,2026-12-08,https://www.transfermarkt.com/levante-ud/startseite/verein/3368,Spain
+337,Birmingham City,Birmingham,BIR,189,GB2,False,Birmingham,26,27.05,114250000,2026-12-08,https://www.transfermarkt.com/birmingham-city/startseite/verein/337,England
+3371,Cheltenham Town,Cheltenham,CLT,189,GB4,False,Cheltenham Spa,23,26.51,3300000,2026-12-08,https://www.transfermarkt.com/cheltenham-town/startseite/verein/3371,England
+33727,Queens Park Rangers U21,QPR U21,QPR,189,,False,,17,19.56,3475000,2026-12-08,https://www.transfermarkt.com/queens-park-rangers-u21/startseite/verein/33727,England
+338,Dynamo Kyiv,Dynamo Kyiv,Dynamo,177,UKR1,False,Kyiv,38,25.26,95400000,2026-12-08,https://www.transfermarkt.com/dynamo-kyiv/startseite/verein/338,Ukraine
+34,FC Schalke 04 II,Schalke 04 II,S04 2,40,RLW3,False,Gelsenkirchen,30,22.46,4475000,2026-12-08,https://www.transfermarkt.com/fc-schalke-04-ii/startseite/verein/34,Germany
+3426,Esbjerg fB,Esbjerg fB,EfB,39,DK2,False,Esbjerg,24,23.76,7775000,2026-12-08,https://www.transfermarkt.com/esbjerg-fb/startseite/verein/3426,Denmark
+34395,Lierse SK U21,Lierse SK U21,,19,,False,,0,0.0,,,https://www.transfermarkt.com/lierse-sk-u21/startseite/verein/34395,Belgium
+3455,Forest Green Rovers ,Forest Green,FGR,189,CNAT,False,Nailsworth,31,25.44,600000,2026-12-08,https://www.transfermarkt.com/forest-green-rovers/startseite/verein/3455,England
+3456,Gateshead FC,Gateshead,GAT,189,CNAT,False,Gateshead,27,23.79,600000,2026-12-08,https://www.transfermarkt.com/gateshead-fc/startseite/verein/3456,England
+3461,Larne FC,Larne FC,Larne,192,NIR1,False,Larne,26,26.72,3550000,2026-12-08,https://www.transfermarkt.com/larne-fc/startseite/verein/3461,Northern Ireland
+3463,Glenavon FC,Glenavon,Glenav,192,NIR2,False,"Lurgan, County Armagh",23,24.94,50000,2026-12-08,https://www.transfermarkt.com/glenavon-fc/startseite/verein/3463,Northern Ireland
+347,FC Metz,FC Metz,Metz,50,FR2,False,Metz,27,24.7,49400000,2026-12-08,https://www.transfermarkt.com/fc-metz/startseite/verein/347,France
+3471,Linfield FC,Linfield,LFC,192,NIR1,False,Belfast,22,26.47,2550000,2026-12-08,https://www.transfermarkt.com/linfield-fc/startseite/verein/3471,Northern Ireland
+34798,South Shields FC,South Shields,SSH,189,NLN6,False,South Shields,21,26.38,,,https://www.transfermarkt.com/south-shields-fc/startseite/verein/34798,England
+3484,Lierse SK U19,Lierse SK U19,,19,,False,Lier,0,0.0,,,https://www.transfermarkt.com/lierse-sk-u19/startseite/verein/3484,Belgium
+34888,Salford City,Salford,SAL,189,GB4,False,Salford,29,27.6,7775000,2026-12-08,https://www.transfermarkt.com/salford-city/startseite/verein/34888,England
+3489,Boston United,Boston Utd,BOS,189,CNAT,False,"Boston, Lincolnshire",23,25.16,300000,2026-12-08,https://www.transfermarkt.com/boston-united/startseite/verein/3489,England
+349,Barnsley FC,Barnsley,BAR,189,GB3,False,Barnsley,28,23.3,7950000,2026-12-08,https://www.transfermarkt.com/barnsley-fc/startseite/verein/349,England
+35,FC St. Pauli,St. Pauli,FCSP,40,L2,False,Hamburg,28,26.04,41075000,2026-12-08,https://www.transfermarkt.com/fc-st-pauli/startseite/verein/35,Germany
+350,Sheffield United,Sheff Utd,SHU,189,GB2,False,Sheffield,26,27.4,114000000,2026-12-08,https://www.transfermarkt.com/sheffield-united/startseite/verein/350,England
+35018,SK Brann II,Brann II,,125,NO43,False,Bergen,24,18.5,,,https://www.transfermarkt.com/sk-brann-ii/startseite/verein/35018,Norway
+3508,Zulte Waregem,Zulte Waregem,Zulte,19,BE1,False,Waregem,26,23.97,29650000,2026-12-08,https://www.transfermarkt.com/zulte-waregem/startseite/verein/3508,Belgium
+352,Swindon Town,Swindon Town,SWI,189,GB4,False,Swindon ,31,26.33,4400000,2026-12-08,https://www.transfermarkt.com/swindon-town/startseite/verein/352,England
+3522,Spezia Calcio,Spezia Calcio,Spezia,75,IT3B,False,La Spezia,31,24.05,8975000,2026-12-08,https://www.transfermarkt.com/spezia-calcio/startseite/verein/3522,Italy
+3524,Clermont Foot 63,Clermont Foot,CF63,50,FR2,False,Clermont-Ferrand,28,24.48,15625000,2026-12-08,https://www.transfermarkt.com/clermont-foot-63/startseite/verein/3524,France
+3537,Crawley Town,Crawley Town,CRA,189,GB4,False,Crawley,29,25.32,3610000,2026-12-08,https://www.transfermarkt.com/crawley-town/startseite/verein/3537,England
+3539,Tamworth FC,Tamworth,TAM,189,CNAT,False,Tamworth,28,26.36,50000,2026-12-08,https://www.transfermarkt.com/tamworth-fc/startseite/verein/3539,England
+354,KV Mechelen,Mechelen,KVM,19,BE1,False,Mechelen,34,23.33,41975000,2026-12-08,https://www.transfermarkt.com/kv-mechelen/startseite/verein/354,Belgium
+3540,Grantham Town,Grantham,GTFC,189,,False,Grantham,7,31.13,,,https://www.transfermarkt.com/grantham-town/startseite/verein/3540,England
+355,Bolton Wanderers,Bolton,BOL,189,GB2,False,Bolton,26,26.42,37600000,2026-12-08,https://www.transfermarkt.com/bolton-wanderers/startseite/verein/355,England
+3551,SCR Altach,SCR Altach,SCRA,127,A1,False,Altach,27,25.46,9625000,2026-12-08,https://www.transfermarkt.com/scr-altach/startseite/verein/3551,Austria
+358,Charlton Athletic,Charlton,CHA,189,GB2,False,"Charlton, London",31,25.95,44125000,2026-12-08,https://www.transfermarkt.com/charlton-athletic/startseite/verein/358,England
+36,Fenerbahce,Fenerbahçe,FB,174,TR1,False,Kadıköy / İstanbul,30,27.41,261200000,2026-12-08,https://www.transfermarkt.com/fenerbahce/startseite/verein/36,Türkiye
+3610,Seongnam FC,Seongnam FC,Sngnam,87,RSK2,False,"Bundang-gu, Seongnam, Gyeonggi",33,25.28,4285000,2026-12-08,https://www.transfermarkt.com/seongnam-fc/startseite/verein/3610,"Korea, South"
+36123,Reading FC U21,Reading U21,RDG,189,GB21,False,Reading,20,19.7,,,https://www.transfermarkt.com/reading-fc-u21/startseite/verein/36123,England
+36224,FK Jerv,Jerv,FKJ,125,NO31,False,Grimstad,27,23.5,250000,2026-12-08,https://www.transfermarkt.com/fk-jerv/startseite/verein/36224,Norway
+3631,CF América,América,CA,110,MEXA,False,Ciudad de México,31,26.86,131180000,2026-12-08,https://www.transfermarkt.com/cf-america/startseite/verein/3631,Mexico
+36336,FC Tucson,FC Tucson,Tucson,184,,False,"Tucson, Arizona",6,23.67,,,https://www.transfermarkt.com/fc-tucson/startseite/verein/36336,United States
+3647,Stalybridge Celtic,Stalybridge,,189,,False,,11,29.49,,,https://www.transfermarkt.com/stalybridge-celtic/startseite/verein/3647,England
+36481,Ilkeston FC (- 2017),Ilkeston,,189,,False,,0,0.0,,,https://www.transfermarkt.com/ilkeston-fc-2017/startseite/verein/36481,England
+365,Spartak Trnava,Spartak Trnava,Trnava,154,SLO1,False,Trnava,28,26.42,6675000,2026-12-08,https://www.transfermarkt.com/spartak-trnava/startseite/verein/365,Slovakia
+3654,Kalmar FF,Kalmar FF,KFF,147,SE1,False,Kalmar,32,24.67,12150000,2026-12-08,https://www.transfermarkt.com/kalmar-ff/startseite/verein/3654,Sweden
+36546,Southampton FC U21,Southampton U21,SOU,189,GB21,False,,21,20.18,675000,2026-12-08,https://www.transfermarkt.com/southampton-fc-u21/startseite/verein/36546,England
+366,Real Valladolid CF,Real Valladolid,Vall.,157,ES2,False,Valladolid,29,24.92,27500000,2026-12-08,https://www.transfermarkt.com/real-valladolid-cf/startseite/verein/366,Spain
+367,Rayo Vallecano,Rayo Vallecano,Rayo,157,ES1,False,Madrid,27,28.82,100800000,2026-12-08,https://www.transfermarkt.com/rayo-vallecano/startseite/verein/367,Spain
+368,Sevilla FC,Sevilla FC,Sevill,157,ES1,False,Sevilla,26,26.03,176800000,2026-12-08,https://www.transfermarkt.com/sevilla-fc/startseite/verein/368,Spain
+3682,Bedford Town,Bedford Town,BED,189,NLN6,False,"Cardington, Bedfordshire",28,26.9,,,https://www.transfermarkt.com/bedford-town/startseite/verein/3682,England
+3684,Stevenage FC,Stevenage,STV,189,GB3,False,Stevenage,26,25.95,8425000,2026-12-08,https://www.transfermarkt.com/stevenage-fc/startseite/verein/3684,England
+3688,Accrington Stanley,Accrington,ACC,189,GB4,False,"Accrington, Lancashire  ",27,26.75,3575000,2026-12-08,https://www.transfermarkt.com/accrington-stanley/startseite/verein/3688,England
+369,Lyngby Boldklub,Lyngby BK,LBK,39,DK1,False,Kgs. Lyngby,25,24.64,18225000,2026-12-08,https://www.transfermarkt.com/lyngby-boldklub/startseite/verein/369,Denmark
+3694,AFC Telford United,Telford Utd,TEL,189,NLN6,False,Telford,22,27.21,75000,2026-12-08,https://www.transfermarkt.com/afc-telford-united/startseite/verein/3694,England
+3696,Dagenham & Redbridge FC,Dag & Red FC,DRFC,189,NLS6,False,Dagenham (London),26,26.48,100000,2026-12-08,https://www.transfermarkt.com/dagenham-redbridge-fc/startseite/verein/3696,England
+3697,Morecambe FC,Morecambe FC,MFC,189,NLN6,False,Morecambe,29,25.48,100000,2026-12-08,https://www.transfermarkt.com/morecambe-fc/startseite/verein/3697,England
+3698,Chelmsford City,Chelmsford,CHC,189,NLS6,False,Chelmsford,24,27.13,100000,2026-12-08,https://www.transfermarkt.com/chelmsford-city/startseite/verein/3698,England
+370,Aberdeen FC,Aberdeen FC,AFC,190,SC1,False,Aberdeen,27,26.95,14050000,2026-12-08,https://www.transfermarkt.com/aberdeen-fc/startseite/verein/370,Scotland
+37024,FC Liefering,FC Liefering,FCL,127,A2,False,Salzburg,27,19.23,9275000,2026-12-08,https://www.transfermarkt.com/fc-liefering/startseite/verein/37024,Austria
+3709,Getafe CF,Getafe,Getafe,157,ES1,False,Getafe (Madrid),25,27.75,98900000,2026-12-08,https://www.transfermarkt.com/getafe-cf/startseite/verein/3709,Spain
+371,Celtic FC,Celtic,Celtic,190,SC1,False,Glasgow,29,26.43,133950000,2026-12-08,https://www.transfermarkt.com/celtic-fc/startseite/verein/371,Scotland
+3711,CD Cruz Azul,CD Cruz Azul,CRU,110,MEXA,False,Ciudad de México,32,26.34,100375000,2026-12-08,https://www.transfermarkt.com/cd-cruz-azul/startseite/verein/3711,Mexico
+3712,Weston-super-Mare AFC,Weston-super-M.,WSM,189,NLS6,False,Weston-super-Mare,27,27.94,,,https://www.transfermarkt.com/weston-super-mare-afc/startseite/verein/3712,England
+3713,Eastbourne Borough,Eastbourne,EAB,189,,False,Eastbourne,21,27.64,,,https://www.transfermarkt.com/eastbourne-borough/startseite/verein/3713,England
+3716,Newport County,Newport County,NCAFC,191,GB4,False,Newport,29,25.65,4175000,2026-12-08,https://www.transfermarkt.com/newport-county/startseite/verein/3716,Wales
+37169,Puskás Akadémia FC,Puskás AFC,PFLA,178,UNG1,False,Felcsút,29,25.28,11200000,2026-12-08,https://www.transfermarkt.com/puskas-akademia-fc/startseite/verein/37169,Hungary
+3717,Aldershot Town,Aldershot,ALD,189,CNAT,False,Hampshire  ,24,24.87,350000,2026-12-08,https://www.transfermarkt.com/aldershot-town/startseite/verein/3717,England
+37464,FK Dukla Prague B,Dukla Prague B,DUK B,172,CZ3C,False,,28,19.73,425000,2026-12-08,https://www.transfermarkt.com/fk-dukla-prague-b/startseite/verein/37464,Czech Republic
+37486,Darlington FC,Darlington,DAR,189,NLN6,False,Darlington,25,27.15,,,https://www.transfermarkt.com/darlington-fc/startseite/verein/37486,England
+37487,Dreams FC,Dreams FC,Dreams,54,GHPL,False,Dawu,30,23.33,1050000,2026-12-08,https://www.transfermarkt.com/dreams-fc/startseite/verein/37487,Ghana
+37535,Montevideo City Torque,Mvd City Torque,Torque,179,URUC,False,Montevideo,26,25.02,11100000,2026-12-08,https://www.transfermarkt.com/montevideo-city-torque/startseite/verein/37535,Uruguay
+377,FC Banik Ostrava,Banik Ostrava,Banik,172,TS1,False,Slezská Ostrava,27,25.64,16950000,2026-12-08,https://www.transfermarkt.com/fc-banik-ostrava/startseite/verein/377,Czech Republic
+3772,Royal Union Tubize-Braine,Tubize-Braine,TubBra,19,BE3A,False,Tubize,24,25.58,50000,2026-12-08,https://www.transfermarkt.com/royal-union-tubize-braine/startseite/verein/3772,Belgium
+37758,Sheffield Wednesday U21,Sheff Wed U21,,189,,False,,15,19.87,500000,2026-12-08,https://www.transfermarkt.com/sheffield-wednesday-u21/startseite/verein/37758,England
+3785,Maccabi Petah Tikva,M. Petah Tikva,MPTikv,74,ISR1,False,Petah Tikva,25,25.78,7850000,2026-12-08,https://www.transfermarkt.com/maccabi-petah-tikva/startseite/verein/3785,Israel
+3786,Walton & Hersham FC,Walton & Hersh.,,189,NLS6,False,"Walton-on-Thames, Surrey",20,25.72,50000,2026-12-08,https://www.transfermarkt.com/walton-hersham-fc/startseite/verein/3786,England
+379,West Ham United,West Ham,WHU,189,GB2,False,London,28,25.5,240850000,2026-12-08,https://www.transfermarkt.com/west-ham-united/startseite/verein/379,England
+37993,Watford FC U21,Watford U21,,189,,False,,11,19.71,75000,2026-12-08,https://www.transfermarkt.com/watford-fc-u21/startseite/verein/37993,England
+38,Fortuna Düsseldorf,F. Düsseldorf,F95,40,L3,False,Düsseldorf,30,25.54,10525000,2026-12-08,https://www.transfermarkt.com/fortuna-duesseldorf/startseite/verein/38,Germany
+380,US Salernitana 1919,Salernitana,Salern,75,IT3C,False,Salerno,28,26.5,8100000,2026-12-08,https://www.transfermarkt.com/us-salernitana-1919/startseite/verein/380,Italy
+3820,Mansfield Town,Mansfield Town,MAN,189,GB3,False,Mansfield,25,30.04,6900000,2026-12-08,https://www.transfermarkt.com/mansfield-town/startseite/verein/3820,England
+38204,Lincoln Red Imps FC,L. Red Imps,Lincol,266,GI1,False,Gibraltar,26,30.18,2340000,2026-12-08,https://www.transfermarkt.com/lincoln-red-imps-fc/startseite/verein/38204,Gibraltar
+38208,St Joseph's FC,St Joseph's FC,St Jos,266,GI1,False,Gibraltar,25,28.36,1960000,2026-12-08,https://www.transfermarkt.com/st-joseph-s-fc/startseite/verein/38208,Gibraltar
+3825,Kettering Town,Kettering,KET,189,,False,Kettering,19,26.49,,,https://www.transfermarkt.com/kettering-town/startseite/verein/3825,England
+3826,St Albans City,St Albans City,STA,189,,False,St Albans,31,25.98,,,https://www.transfermarkt.com/st-albans-city/startseite/verein/3826,England
+3828,Yokohama F. Marinos,Yokohama F. M.,Y F. M,77,JAP1,False,"Yokohama, Kanagawa",35,27.15,13775000,2026-12-08,https://www.transfermarkt.com/yokohama-f-marinos/startseite/verein/3828,Japan
+3829,CA Fénix,CA Fénix,Fénix,179,UR2T,False,Montevideo,32,28.26,3365000,2026-12-08,https://www.transfermarkt.com/ca-fenix/startseite/verein/3829,Uruguay
+383,PSV Eindhoven,PSV,PSV,122,NL1,False,Eindhoven,31,25.15,308250000,2026-12-08,https://www.transfermarkt.com/psv-eindhoven/startseite/verein/383,Netherlands
+3831,Coleraine FC,Coleraine,Cole,192,NIR1,False,"Coleraine, County Londonderry",26,27.0,3045000,2026-12-08,https://www.transfermarkt.com/coleraine-fc/startseite/verein/3831,Northern Ireland
+38322,AC Bra,Bra,Bra,75,IT4A,False,Bra,32,22.2,830000,2026-12-08,https://www.transfermarkt.com/ac-bra/startseite/verein/38322,Italy
+3837,Fredrikstad FK,Fredrikstad FK,FFK,125,NO1,False,Kråkerøy,26,24.44,14300000,2026-12-08,https://www.transfermarkt.com/fredrikstad-fk/startseite/verein/3837,Norway
+38386,St. Ives Town,St. Ives Town,,189,,False,"St Ives, Cambridgeshire",11,28.02,,,https://www.transfermarkt.com/st-ives-town/startseite/verein/38386,England
+384,MVV Maastricht,MVV Maastricht,MVV,122,NL2,False,Maastricht,28,23.18,5100000,2026-12-08,https://www.transfermarkt.com/mvv-maastricht/startseite/verein/384,Netherlands
+38456,UE Olot,UE Olot,Olot,157,E4G2,False,Olot,22,26.12,1675000,2026-12-08,https://www.transfermarkt.com/ue-olot/startseite/verein/38456,Spain
+385,Fortuna Sittard,Fortuna Sittard,FOR,122,NL1,False,Sittard,25,25.64,24575000,2026-12-08,https://www.transfermarkt.com/fortuna-sittard/startseite/verein/385,Netherlands
+38588,Nottingham Forest U21,Nottingham U21,FOR,189,GB21,False,West Bridgford,17,20.12,350000,2026-12-08,https://www.transfermarkt.com/nottingham-forest-u21/startseite/verein/38588,England
+3867,Boreham Wood FC,Boreham Wood,BHW,189,CNAT,False,"Boreham Wood, London Borough of Hertsmer",22,26.74,250000,2026-12-08,https://www.transfermarkt.com/boreham-wood-fc/startseite/verein/3867,England
+38673,Paris FC B,Paris FC B,PFC B,50,FR5H,False,Orly,22,20.39,,,https://www.transfermarkt.com/paris-fc-b/startseite/verein/38673,France
+3868,Hornchurch FC,Hornchurch,HOR,189,CNAT,False,"Upminster, Essex",29,27.35,300000,2026-12-08,https://www.transfermarkt.com/hornchurch-fc/startseite/verein/3868,England
+3884,AFC Wimbledon,AFC Wimbledon,WIM,189,GB3,False,London,27,26.22,6350000,2026-12-08,https://www.transfermarkt.com/afc-wimbledon/startseite/verein/3884,England
+38899,King's Lynn Town,King's Lynn,KLT,189,NLN6,False,King's Lynn,24,26.01,,,https://www.transfermarkt.com/king-s-lynn-town/startseite/verein/38899,England
+389,Hamburger SV II,Hamburger SV II,HSV 2,40,RLN3,False,Hamburg,23,20.0,3075000,2026-12-08,https://www.transfermarkt.com/hamburger-sv-ii/startseite/verein/389,Germany
+3892,FC Eindhoven,FC Eindhoven,EIN,122,NL2,False,Eindhoven,32,22.22,4450000,2026-12-08,https://www.transfermarkt.com/fc-eindhoven/startseite/verein/3892,Netherlands
+38967,AFC Bournemouth U21,Bournemouth U21,,189,GB21,False,,16,19.76,850000,2026-12-08,https://www.transfermarkt.com/afc-bournemouth-u21/startseite/verein/38967,England
+3899,Anorthosis Famagusta,Anorthosis,ANO,188,ZYP1,False,Larnaca,32,26.41,6650000,2026-12-08,https://www.transfermarkt.com/anorthosis-famagusta/startseite/verein/3899,Cyprus
+39,1.FSV Mainz 05,Mainz,M05,40,L1,False,Mainz,27,27.83,159700000,2026-12-08,https://www.transfermarkt.com/1-fsv-mainz-05/startseite/verein/39,Germany
+39003,Dacia Buiucani,Dacia Buiucani,DBC,112,MO1N,False,Chișinău,30,22.06,2590000,2026-12-08,https://www.transfermarkt.com/dacia-buiucani/startseite/verein/39003,Moldova
+3901,RAAL La Louvière,La Louvière,RAAL,19,BE1,False,La Louvière,29,24.01,23700000,2026-12-08,https://www.transfermarkt.com/raal-la-louviere/startseite/verein/3901,Belgium
+39338,Barnsley FC U21,Barnsley U21,,189,,False,,8,19.77,,,https://www.transfermarkt.com/barnsley-fc-u21/startseite/verein/39338,England
+41038,Ashford United,Ashford Utd,,189,,False,"Ashford, Kent",18,29.66,,,https://www.transfermarkt.com/ashford-united/startseite/verein/41038,England
+3909,Shelbourne FC,Shelbourne,Shelb,72,IR1,False,Dublin,36,23.85,4050000,2026-12-08,https://www.transfermarkt.com/shelbourne-fc/startseite/verein/3909,Ireland
+3911,Stade Brestois 29,Stade Brestois,SB29,50,FR1,False,Brest,25,25.17,104300000,2026-12-08,https://www.transfermarkt.com/stade-brestois-29/startseite/verein/3911,France
+3930,Bray Wanderers,Bray Wanderers,Bray,72,IR2,False,"Bray, Co. Wicklow",31,21.37,,,https://www.transfermarkt.com/bray-wanderers/startseite/verein/3930,Ireland
+39304,Bristol City U21,Bristol U21,BCFC,189,,False,,24,19.92,,,https://www.transfermarkt.com/bristol-city-u21/startseite/verein/39304,England
+39336,Brighton & Hove Albion U21,Brighton U21,BHA,189,GB21,False,Brighton,26,19.77,600000,2026-12-08,https://www.transfermarkt.com/brighton-hove-albion-u21/startseite/verein/39336,England
+39337,Derby County U21,Derby U21,DER21,189,GB21,False,,27,19.63,,,https://www.transfermarkt.com/derby-county-u21/startseite/verein/39337,England
+39339,Millwall FC U21,Millwall U21,,189,,False,,16,19.56,100000,2026-12-08,https://www.transfermarkt.com/millwall-fc-u21/startseite/verein/39339,England
+39341,Leicester City U21,Leicester U21,LEI,189,GB21,False,,16,19.62,,,https://www.transfermarkt.com/leicester-city-u21/startseite/verein/39341,England
+39342,Peterborough United U21,Peterboro U21,,189,,False,Peterborough,4,19.14,,,https://www.transfermarkt.com/peterborough-united-u21/startseite/verein/39342,England
+3935,Oita Trinita,Oita Trinita,Oita,77,JAP2,False,"Oita, Oita",33,26.78,5250000,2026-12-08,https://www.transfermarkt.com/oita-trinita/startseite/verein/3935,Japan
+3936,Dover Athletic,Dover Athletic,DOV,189,NLS6,False,Dover,23,25.02,50000,2026-12-08,https://www.transfermarkt.com/dover-athletic/startseite/verein/3936,England
+3937,Merthyr Town FC,Merthyr Town,MER,191,NLN6,False,Merthyr Tydfil,22,26.3,75000,2026-12-08,https://www.transfermarkt.com/merthyr-town-fc/startseite/verein/3937,Wales
+3938,CA Talleres,CA Talleres,CAT,9,ARGC,False,Córdoba,27,24.69,36925000,2026-12-08,https://www.transfermarkt.com/ca-talleres/startseite/verein/3938,Argentina
+3948,Union Saint-Gilloise,Union SG,RUSG,19,BE1,False,Bruxelles,26,25.03,119350000,2026-12-08,https://www.transfermarkt.com/union-saint-gilloise/startseite/verein/3948,Belgium
+39653,IK Start II,IK Start II,IKS,125,,False,Kristiansand,18,18.46,,,https://www.transfermarkt.com/ik-start-ii/startseite/verein/39653,Norway
+398,SS Lazio,Lazio,Lazio,75,IT1,False,Roma,33,25.87,262050000,2026-12-08,https://www.transfermarkt.com/ss-lazio/startseite/verein/398,Italy
+39803,Sirens FC,Sirens FC,Sirens,106,MAL2,False,San Pawl il-Baħar,27,25.81,,,https://www.transfermarkt.com/sirens-fc/startseite/verein/39803,Malta
+39805,Beykoz Anadolu Spor,Beykoz Anadolu,Beykoz,174,TR4A,False,İstanbul,32,24.01,,,https://www.transfermarkt.com/beykoz-anadolu-spor/startseite/verein/39805,Türkiye
+39815,Red Bull New York II,RB New York II,RBII,184,MNP3,False,"Harrison, New Jersey",18,20.17,1250000,2026-12-08,https://www.transfermarkt.com/red-bull-new-york-ii/startseite/verein/39815,United States
+399,Leeds United,Leeds,LUFC,189,GB1,False,Leeds,24,27.58,453550000,2026-12-08,https://www.transfermarkt.com/leeds-united/startseite/verein/399,England
+4,1.FC Nuremberg,1.FC Nuremberg,1.FCN,40,L2,False,Nürnberg,30,23.77,63875000,2026-12-08,https://www.transfermarkt.com/1-fc-nuremberg/startseite/verein/4,Germany
+40,FC Girondins Bordeaux,G. Bordeaux,FCGB,50,,False,Le Haillan,22,25.67,,,https://www.transfermarkt.com/fc-girondins-bordeaux/startseite/verein/40,France
+40058,New York City FC,New York City,NYC,184,MLS1,False,"New York City, New York",35,25.38,76300000,2026-12-08,https://www.transfermarkt.com/new-york-city-fc/startseite/verein/40058,United States
+40173,Tiszakécskei LC,Tiszakécske,,178,UN2,False,Tiszakécske,25,25.74,1715000,2026-12-08,https://www.transfermarkt.com/tiszakecskei-lc/startseite/verein/40173,Hungary
+403,Willem II Tilburg,Willem II,WIL,122,NL1,False,Tilburg,29,25.1,20725000,2026-12-08,https://www.transfermarkt.com/willem-ii-tilburg/startseite/verein/403,Netherlands
+4030,CD Calahorra,Calahorra,Calah.,157,,False,Calahorra,17,25.38,,,https://www.transfermarkt.com/cd-calahorra/startseite/verein/4030,Spain
+4032,SD Ponferradina,Ponferradina,Ponfe,157,E3G1,False,Ponferrada,25,26.4,4550000,2026-12-08,https://www.transfermarkt.com/sd-ponferradina/startseite/verein/4032,Spain
+404,FC Den Bosch,FC Den Bosch,DBO,122,NL2,False,’s-Hertogenbosch,23,23.83,5600000,2026-12-08,https://www.transfermarkt.com/fc-den-bosch/startseite/verein/404,Netherlands
+40466,AJ Auxerre U17,AJ Auxerre U17,,50,F17C,False,Auxerre,20,16.42,,,https://www.transfermarkt.com/aj-auxerre-u17/startseite/verein/40466,France
+405,Aston Villa,Aston Villa,AVL,189,GB1,False,Birmingham,28,26.28,633700000,2026-12-08,https://www.transfermarkt.com/aston-villa/startseite/verein/405,England
+4059,NS Mura,NS Mura,Mura,155,SL1,False,Murska Sobota,34,23.73,5500000,2026-12-08,https://www.transfermarkt.com/ns-mura/startseite/verein/4059,Slovenia
+4074,Dartford FC,Dartford,DAR,189,,False,Dartford,17,26.26,,,https://www.transfermarkt.com/dartford-fc/startseite/verein/4074,England
+4078,CF Montréal,Montréal,MTL,80,MLS1,False,"Montreal, Quebec",29,25.18,34425000,2026-12-08,https://www.transfermarkt.com/cf-montreal/startseite/verein/4078,Canada
+4083,FC Crotone,Crotone,Croton,75,IT3C,False,Crotone,28,24.35,4575000,2026-12-08,https://www.transfermarkt.com/fc-crotone/startseite/verein/4083,Italy
+40835,Sacramento Republic FC,Sacramento FC,SAC,184,USL,False,"Sacramento, California",23,28.39,4675000,2026-12-08,https://www.transfermarkt.com/sacramento-republic-fc/startseite/verein/40835,United States
+409,Red Bull Salzburg,Salzburg,RBS,127,A1,False,Wals-Siezenheim,30,23.21,130600000,2026-12-08,https://www.transfermarkt.com/red-bull-salzburg/startseite/verein/409,Austria
+41,Hamburger SV,Hamburg,HSV,40,L1,False,Hamburg,29,24.9,145500000,2026-12-08,https://www.transfermarkt.com/hamburger-sv/startseite/verein/41,Germany
+410,Udinese Calcio,Udinese,Udine,75,IT1,False,Udine,28,27.09,161800000,2026-12-08,https://www.transfermarkt.com/udinese-calcio/startseite/verein/410,Italy
+4102,AC Carpi,Carpi,Carpi,75,IT3A,False,Carpi,25,25.2,3400000,2026-12-08,https://www.transfermarkt.com/ac-carpi/startseite/verein/4102,Italy
+41101,Juventus Next Gen,Juve Next Gen,JuveNG,75,IT3A,False,Torino,29,21.42,11875000,2026-12-08,https://www.transfermarkt.com/juventus-next-gen/startseite/verein/41101,Italy
+41107,Milan Futuro,Milan Futuro,ACM,75,IT4B,False,Milano,29,19.45,10000000,2026-12-08,https://www.transfermarkt.com/milan-futuro/startseite/verein/41107,Italy
+41110,Atalanta U23,Atalanta U23,AtaU23,75,IT3B,False,Bergamo,33,20.81,19075000,2026-12-08,https://www.transfermarkt.com/atalanta-u23/startseite/verein/41110,Italy
+4117,Wealdstone FC,Wealdstone,WEA,189,CNAT,False,"Ruislip, London Borough of Hillingdon",24,25.48,50000,2026-12-08,https://www.transfermarkt.com/wealdstone-fc/startseite/verein/4117,England
+41241,Royston Town,Royston Town,,189,,False,"Royston, Hertfordshire",17,26.91,,,https://www.transfermarkt.com/royston-town/startseite/verein/41241,England
+41274,Beerschot VA,Beerschot VA,BEER,19,BE2,False,Antwerpen-Kiel,27,26.91,8425000,2026-12-08,https://www.transfermarkt.com/beerschot-va/startseite/verein/41274,Belgium
+413,LASK,LASK,LASK,127,A1,False,Pasching ,26,25.58,62400000,2026-12-08,https://www.transfermarkt.com/lask/startseite/verein/413,Austria
+415,FC Toulouse,Toulouse,TFC,50,FR1,False,Toulouse,24,22.86,152300000,2026-12-08,https://www.transfermarkt.com/fc-toulouse/startseite/verein/415,France
+416,Torino FC,Torino,Torino,75,IT1,False,Torino,29,26.28,171100000,2026-12-08,https://www.transfermarkt.com/torino-fc/startseite/verein/416,Italy
+417,OGC Nice,Nice,Nice,50,FR1,False,Nice,29,25.86,178300000,2026-12-08,https://www.transfermarkt.com/ogc-nice/startseite/verein/417,France
+4172,Pisa Sporting Club,Pisa,Pisa,75,IT2,False,Pisa,31,25.42,64600000,2026-12-08,https://www.transfermarkt.com/pisa-sporting-club/startseite/verein/4172,Italy
+418,Real Madrid,Real Madrid,RMCF,157,ES1,False,Madrid,26,26.41,1495000000,2026-12-08,https://www.transfermarkt.com/real-madrid/startseite/verein/418,Spain
+419,GNK Dinamo Zagreb,GNK Dinamo,Dinamo,37,KR1,False,Zagreb,33,25.92,77950000,2026-12-08,https://www.transfermarkt.com/gnk-dinamo-zagreb/startseite/verein/419,Croatia
+42,Hannover 96,Hannover 96,H96,40,L2,False,Hannover,34,23.84,32100000,2026-12-08,https://www.transfermarkt.com/hannover-96/startseite/verein/42,Germany
+42246,Europa FC,Europa FC,Europa,266,GI1,False,Gibraltar,29,28.64,1375000,2026-12-08,https://www.transfermarkt.com/europa-fc/startseite/verein/42246,Gibraltar
+42394,Galway United FC,Galway United,Galway,72,IR1,False,Galway,24,25.26,2075000,2026-12-08,https://www.transfermarkt.com/galway-united-fc/startseite/verein/42394,Ireland
+4277,Drogheda United FC,Drogheda United,Droghe,72,IR1,False,Drogheda,29,23.82,3125000,2026-12-08,https://www.transfermarkt.com/drogheda-united-fc/startseite/verein/4277,Ireland
+4279,Farnborough FC,Farnborough,FAB,189,NLS6,False,Farnborough,21,27.81,75000,2026-12-08,https://www.transfermarkt.com/farnborough-fc/startseite/verein/4279,England
+428,Górnik Zabrze,Górnik Zabrze,Zabrze,135,PL1,False,Zabrze,28,25.86,32450000,2026-12-08,https://www.transfermarkt.com/gornik-zabrze/startseite/verein/428,Poland
+4282,Hyde United,Hyde United,Hyde,189,,False,Hyde,27,26.98,,,https://www.transfermarkt.com/hyde-united/startseite/verein/4282,England
+429,Apollon Limassol,Apol. Limassol,APOL,188,ZYP1,False,Limassol,28,27.33,14375000,2026-12-08,https://www.transfermarkt.com/apollon-limassol/startseite/verein/429,Cyprus
+4294,SC Farense,Farense,SCFare,136,PO2,False,Faro,28,26.24,8000000,2026-12-08,https://www.transfermarkt.com/sc-farense/startseite/verein/4294,Portugal
+43,Heart of Midlothian FC,Hearts,Hearts,190,SC1,False,Edinburgh,33,26.78,30975000,2026-12-08,https://www.transfermarkt.com/heart-of-midlothian-fc/startseite/verein/43,Scotland
+430,ACF Fiorentina,Fiorentina,ACF,75,IT1,False,Firenze,25,25.29,353250000,2026-12-08,https://www.transfermarkt.com/acf-fiorentina/startseite/verein/430,Italy
+43119,Hapoel Jerusalem,H. Jerusalem,HJerus,74,ISR1,False,Jerusalem,28,23.57,7750000,2026-12-08,https://www.transfermarkt.com/hapoel-jerusalem/startseite/verein/43119,Israel
+432,Chicago Fire FC,Chicago,CHI,184,MLS1,False,Bridgeview,29,26.91,54000000,2026-12-08,https://www.transfermarkt.com/chicago-fire-fc/startseite/verein/432,United States
+4326,AS Gubbio 1910,AS Gubbio,Gubbio,75,IT3B,False,Gubbio,23,26.39,3275000,2026-12-08,https://www.transfermarkt.com/as-gubbio-1910/startseite/verein/4326,Italy
+43560,Club NXT,Club NXT,NXT,19,BE2,False,Brugge,30,19.57,10050000,2026-12-08,https://www.transfermarkt.com/club-nxt/startseite/verein/43560,Belgium
+43570,Paris Saint-Germain Espoirs,Paris SG U23,,50,,False,,21,19.32,7800000,2026-12-08,https://www.transfermarkt.com/paris-saint-germain-espoirs/startseite/verein/43570,France
+4391,Buducnost Podgorica,B. Podgorica,Buduc,216,MNE1,False,Podgorica,27,25.56,3610000,2026-12-08,https://www.transfermarkt.com/buducnost-podgorica/startseite/verein/4391,Montenegro
+44,Hertha BSC,Hertha BSC,Hertha,40,L2,False,Berlin,28,24.04,32375000,2026-12-08,https://www.transfermarkt.com/hertha-bsc/startseite/verein/44,Germany
+443,Vejle Boldklub,Vejle BK,VB,39,DK2,False,Vejle,26,25.64,9150000,2026-12-08,https://www.transfermarkt.com/vejle-boldklub/startseite/verein/443,Denmark
+4441,Wolfsberger AC,Wolfsberger AC,WAC,127,A1,False,Wolfsberg,29,24.91,12675000,2026-12-08,https://www.transfermarkt.com/wolfsberger-ac/startseite/verein/4441,Austria
+4467,TSV Hartberg,TSV Hartberg,TSVH,127,A1,False,Hartberg,29,23.97,11900000,2026-12-08,https://www.transfermarkt.com/tsv-hartberg/startseite/verein/4467,Austria
+447,HNK Hajduk Split,Hajduk Split,Hajduk,37,KR1,False,Split,35,24.18,33275000,2026-12-08,https://www.transfermarkt.com/hnk-hajduk-split/startseite/verein/447,Croatia
+44796,GNK Dinamo Zagreb II,Din. Zagreb II,Dinamo,37,KR2,False,,24,19.14,1250000,2026-12-08,https://www.transfermarkt.com/gnk-dinamo-zagreb-ii/startseite/verein/44796,Croatia
+448,FK Vojvodina Novi Sad,Vojvodina,FKV,215,SER1,False,Novi Sad,32,25.14,29300000,2026-12-08,https://www.transfermarkt.com/fk-vojvodina-novi-sad/startseite/verein/448,Serbia
+449,Trabzonspor,Trabzonspor,TS,174,TR1,False,Trabzon,30,27.59,184300000,2026-12-08,https://www.transfermarkt.com/trabzonspor/startseite/verein/449,Türkiye
+450,FK Dukla Prague,Dukla Prague,Dukla,172,TS2,False,Praha-Dejvice,32,24.37,5775000,2026-12-08,https://www.transfermarkt.com/fk-dukla-prague/startseite/verein/450,Czech Republic
+452,BSC Young Boys,Young Boys,BSC YB,148,C1,False,Bern,26,26.52,67800000,2026-12-08,https://www.transfermarkt.com/bsc-young-boys/startseite/verein/452,Switzerland
+4542,Cultural Leonesa,CyD Leonesa,Leon.,157,E3G1,False,León,24,26.88,6850000,2026-12-08,https://www.transfermarkt.com/cultural-leonesa/startseite/verein/4542,Spain
+45457,Pafos FC,Pafos,Pafos,188,ZYP1,False,Paphos,33,26.17,31150000,2026-12-08,https://www.transfermarkt.com/pafos-fc/startseite/verein/45457,Cyprus
+4553,US Pergolettese 1932,Pergolettese,Pergo,75,IT3A,False,Crema,25,24.34,2675000,2026-12-08,https://www.transfermarkt.com/us-pergolettese-1932/startseite/verein/4553,Italy
+4554,FC Südtirol,Südtirol,Südtir,75,IT2,False,Bolzano,27,24.6,31400000,2026-12-08,https://www.transfermarkt.com/fc-suedtirol/startseite/verein/4554,Italy
+4556,Arminia Bielefeld U19,Bielefeld U19,DSC,40,19D9,False,Bielefeld,28,17.8,1000000,2026-12-08,https://www.transfermarkt.com/arminia-bielefeld-u19/startseite/verein/4556,Germany
+45604,Orlando City SC,Orlando,ORL,184,MLS1,False,"Lake Mary, Florida",29,25.49,59275000,2026-12-08,https://www.transfermarkt.com/orlando-city-sc/startseite/verein/45604,United States
+4575,PSV Eindhoven U19,PSV U19,PSV,122,NLJV,False,Eindhoven,27,17.8,,,https://www.transfermarkt.com/psv-eindhoven-u19/startseite/verein/4575,Netherlands
+458,Palermo FC,Palermo,Palerm,75,IT2,False,Palermo,26,29.14,53175000,2026-12-08,https://www.transfermarkt.com/palermo-fc/startseite/verein/458,Italy
+45922,Spennymoor Town,Spennymoor Town,SPE,189,NLN6,False,Spennymoor,29,26.66,,,https://www.transfermarkt.com/spennymoor-town/startseite/verein/45922,England
+46,Inter Milan,Inter,Inter,75,IT1,False,Milano,24,28.4,738300000,2026-12-08,https://www.transfermarkt.com/inter-milan/startseite/verein/46,Italy
+4602,Olympiakos Volos,Olymp. Volos,,56,,False,Volos,23,25.34,,,https://www.transfermarkt.com/olympiakos-volos/startseite/verein/4602,Greece
+4630,Al-Sailiya SC,Al-Sailiya SC,Sailiy,137,QSL,False,Doha,27,27.49,9250000,2026-12-08,https://www.transfermarkt.com/al-sailiya-sc/startseite/verein/4630,Qatar
+4641,Rabotnicki Skopje,Rabotnicki,Rabotn,100,,False,Skopje,28,22.8,25000,2026-12-08,https://www.transfermarkt.com/rabotnicki-skopje/startseite/verein/4641,North Macedonia
+465,St. Mirren FC,St. Mirren,StM,190,SC1,False,Paisley,27,25.24,8950000,2026-12-08,https://www.transfermarkt.com/st-mirren-fc/startseite/verein/465,Scotland
+466,Preston North End,Preston,PNE,189,GB2,False,Preston,28,26.36,51550000,2026-12-08,https://www.transfermarkt.com/preston-north-end/startseite/verein/466,England
+46643,FC Petrocub Hincesti,Petrocub,PET,112,MO1N,False,Hîncești,23,23.89,4925000,2026-12-08,https://www.transfermarkt.com/fc-petrocub-hincesti/startseite/verein/46643,Moldova
+467,NEC Nijmegen,N.E.C.,NEC,122,NL1,False,Nijmegen,30,25.75,58975000,2026-12-08,https://www.transfermarkt.com/nec-nijmegen/startseite/verein/467,Netherlands
+46721,Whitecaps FC 2,Whitecaps 2,WFC2,80,MNP3,False,"Vancouver, British Columbia ",11,21.15,,,https://www.transfermarkt.com/whitecaps-fc-2/startseite/verein/46721,Canada
+46736,Jong Genk,Jong Genk,J Genk,19,BE2,False,,30,19.03,8500000,2026-12-08,https://www.transfermarkt.com/jong-genk/startseite/verein/46736,Belgium
+53117,Crewe Alexandra U21,Crewe U21,,189,,False,,1,0.0,,,https://www.transfermarkt.com/crewe-alexandra-u21/startseite/verein/53117,England
+468,Sparta Rotterdam,Sparta R.,SPA,122,NL1,False,Rotterdam,25,25.11,35050000,2026-12-08,https://www.transfermarkt.com/sparta-rotterdam/startseite/verein/468,Netherlands
+46823,Toronto FC II,Toronto FC II,TOR,80,MNP3,False,"Toronto, Ontario",16,22.22,300000,2026-12-08,https://www.transfermarkt.com/toronto-fc-ii/startseite/verein/46823,Canada
+46842,Hereford FC,Hereford,HER,189,NLN6,False,Hereford,21,23.47,,,https://www.transfermarkt.com/hereford-fc/startseite/verein/46842,England
+46959,FC Brentford U21,Brentford U21,,189,GB21,False,,22,19.7,,,https://www.transfermarkt.com/fc-brentford-u21/startseite/verein/46959,England
+47027,Runcorn Linnets,Runcorn Linnets,,189,,False,Runcorn,15,28.41,,,https://www.transfermarkt.com/runcorn-linnets/startseite/verein/47027,England
+4713,Bayer 04 Leverkusen U19,Leverkusen U19,B04,40,19D7,False,Leverkusen,28,18.01,5000000,2026-12-08,https://www.transfermarkt.com/bayer-04-leverkusen-u19/startseite/verein/4713,Germany
+472,UD Las Palmas,UD Las Palmas,Palmas,157,ES2,False,Las Palmas de Gran Canaria,30,25.94,29650000,2026-12-08,https://www.transfermarkt.com/ud-las-palmas/startseite/verein/472,Spain
+475,Sint-Truidense VV,Sint-Truidense,STVV,19,BE1,False,Sint-Truiden,27,24.45,43175000,2026-12-08,https://www.transfermarkt.com/sint-truidense-vv/startseite/verein/475,Belgium
+4772,NK Olimpija Ljubljana,NK Olimpija,Olimpi,155,SL1,False,Ljubljana,29,25.13,11400000,2026-12-08,https://www.transfermarkt.com/nk-olimpija-ljubljana/startseite/verein/4772,Slovenia
+4795,FC Ingolstadt 04,FC Ingolstadt,FCI,40,L3,False,Ingolstadt,29,25.08,7425000,2026-12-08,https://www.transfermarkt.com/fc-ingolstadt-04/startseite/verein/4795,Germany
+48,Karlsruher SC,Karlsruher SC,KSC,40,L2,False,Karlsruhe,26,25.15,37825000,2026-12-08,https://www.transfermarkt.com/karlsruher-sc/startseite/verein/48,Germany
+485,NK Hrvatski Dragovoljac,Hrv Dragovoljac,HrvDra,37,,False,Zagreb,43,21.59,10000,2026-12-08,https://www.transfermarkt.com/nk-hrvatski-dragovoljac/startseite/verein/485,Croatia
+48744,Cleethorpes Town FC,Cleethorpes,,189,,False,,20,25.87,,,https://www.transfermarkt.com/cleethorpes-town-fc/startseite/verein/48744,England
+49283,FC Juárez,FC Juárez,FCJ,110,MEXA,False,Ciudad Juárez,28,26.69,42000000,2026-12-08,https://www.transfermarkt.com/fc-juarez/startseite/verein/49283,Mexico
+496,Malmö FF,Malmö,MFF,147,SE1,False,Malmö,36,24.4,31775000,2026-12-08,https://www.transfermarkt.com/malmoe-ff/startseite/verein/496,Sweden
+49734,FC Jumilla (- 2019),Jumilla,,157,,False,,0,0.0,,,https://www.transfermarkt.com/fc-jumilla-2019/startseite/verein/49734,Spain
+499,Vitesse Arnhem,Vitesse,VIT,122,NL2,False,Arnhem,28,24.22,7825000,2026-12-08,https://www.transfermarkt.com/vitesse-arnhem/startseite/verein/499,Netherlands
+5,AC Milan,AC Milan,Milan,75,IT1,False,Milano,28,25.82,503200000,2026-12-08,https://www.transfermarkt.com/ac-milan/startseite/verein/5,Italy
+501,FK Bodø/Glimt,Bodø/Glimt,Glimt,125,NO1,False,Bodø,26,26.34,79675000,2026-12-08,https://www.transfermarkt.com/fk-bodoe-glimt/startseite/verein/501,Norway
+5026,Lommel SK,Lommel,Lommel,19,BE1,False,Lommel,29,23.97,26950000,2026-12-08,https://www.transfermarkt.com/lommel-sk/startseite/verein/5026,Belgium
+50306,FK Vojvodina Novi Sad U19,Vojvodina U19,FKV,215,SB19,False,,28,17.75,25000,2026-12-08,https://www.transfermarkt.com/fk-vojvodina-novi-sad-u19/startseite/verein/50306,Serbia
+504,Grasshopper Club Zurich,Grasshoppers,GCZ,148,C1,False,Niederhasli,33,23.61,17610000,2026-12-08,https://www.transfermarkt.com/grasshopper-club-zurich/startseite/verein/504,Switzerland
+50531,Al-Fayha FC,Al-Fayha,,146,SA1,False,Al-Majma'ah,29,27.47,15775000,2026-12-08,https://www.transfermarkt.com/al-fayha-fc/startseite/verein/50531,Saudi Arabia
+506,Juventus FC,Juventus,Juve,75,IT1,False,Torino,29,27.94,613600000,2026-12-08,https://www.transfermarkt.com/juventus-fc/startseite/verein/506,Italy
+5091,Naestved Boldklub,Naestved BK,NBK,39,DK3O,False,Næstved,28,23.95,,,https://www.transfermarkt.com/naestved-boldklub/startseite/verein/5091,Denmark
+50973,Liaoning Tieren,LN Tieren,,34,CSL,False,,28,27.71,8700000,2026-12-08,https://www.transfermarkt.com/liaoning-tieren/startseite/verein/50973,China
+511,Dundee FC,Dundee FC,DFC,190,SC1,False,Dundee,25,25.69,7475000,2026-12-08,https://www.transfermarkt.com/dundee-fc/startseite/verein/511,Scotland
+512,Stoke City,Stoke City,STK,189,GB2,False,Stoke-on-Trent,28,26.46,120700000,2026-12-08,https://www.transfermarkt.com/stoke-city/startseite/verein/512,England
+515,Without Club,Without Club,,,,False,,133010,28.59,478720000,2026-12-08,,
+51663,Atlanta United FC,Atlanta,ATL ,184,MLS1,False,"Marietta, GA",25,26.93,59300000,2026-12-08,https://www.transfermarkt.com/atlanta-united-fc/startseite/verein/51663,United States
+51762,Philadelphia Union II,Union II,PHI,184,MNP3,False,"Chester, Pennsylvania",10,20.03,625000,2026-12-08,https://www.transfermarkt.com/philadelphia-union-ii/startseite/verein/51762,United States
+51772,FC Cincinnati,Cincinnati,CIN,184,MLS1,False,"Cincinnati, Ohio",32,26.29,70950000,2026-12-08,https://www.transfermarkt.com/fc-cincinnati/startseite/verein/51772,United States
+51828,Los Angeles FC,LAFC,LAFC,184,MLS1,False,"Los Angeles, California",28,27.83,58625000,2026-12-08,https://www.transfermarkt.com/los-angeles-fc/startseite/verein/51828,United States
+51931,Hapoel Hadera,Hapoel Hadera,HHader,74,,False,Hadera,22,23.46,,,https://www.transfermarkt.com/hapoel-hadera/startseite/verein/51931,Israel
+5196,Falkenbergs FF,Falkenbergs FF,FFF,147,SE2,False,Falkenberg,24,24.48,8150000,2026-12-08,https://www.transfermarkt.com/falkenbergs-ff/startseite/verein/5196,Sweden
+52,MSV Duisburg,MSV Duisburg,MSV,40,L3,False,Duisburg,26,25.34,8650000,2026-12-08,https://www.transfermarkt.com/msv-duisburg/startseite/verein/52,Germany
+520,Cercle Brugge ,Cercle Brugge,Cercle,19,BE1,False,Brügge,28,23.46,37775000,2026-12-08,https://www.transfermarkt.com/cercle-brugge/startseite/verein/520,Belgium
+5200,IFK Malmö,IFK Malmö,IFKM,147,,False,Malmö,9,27.89,,,https://www.transfermarkt.com/ifk-malmoe/startseite/verein/5200,Sweden
+5202,Västerås SK,Västerås SK,VSK,147,SE1,False,Västerås,27,24.36,10800000,2026-12-08,https://www.transfermarkt.com/vaesteraas-sk/startseite/verein/5202,Sweden
+5225,FC Zbrojovka Brno,Zbrojovka Brno,Brno,172,TS1,False,Brno,31,26.59,11775000,2026-12-08,https://www.transfermarkt.com/fc-zbrojovka-brno/startseite/verein/5225,Czech Republic
+5243,Parma Primavera,Parma U20,Parma,75,IJ1,False,Parma,34,18.63,3150000,2026-12-08,https://www.transfermarkt.com/parma-primavera/startseite/verein/5243,Italy
+527,FC Lausanne-Sport,Lausanne-Sport,LS,148,C1,False,Lausanne,28,24.58,33600000,2026-12-08,https://www.transfermarkt.com/fc-lausanne-sport/startseite/verein/527,Switzerland
+5299,FC Basel 1893 U21,FC Basel U21,FCBU21,148,CHPR,False,Basel,29,19.67,100000,2026-12-08,https://www.transfermarkt.com/fc-basel-1893-u21/startseite/verein/5299,Switzerland
+53088,Fleetwood Town U21,Fleetwood U21,,189,,False,,15,22.37,150000,2026-12-08,https://www.transfermarkt.com/fleetwood-town-u21/startseite/verein/53088,England
+53152,Cardiff Metropolitan University,Cardiff Met,CMU,191,WAL1,False,Cardiff,25,24.32,935000,2026-12-08,https://www.transfermarkt.com/cardiff-metropolitan-university/startseite/verein/53152,Wales
+533,TSG 1899 Hoffenheim,Hoffenheim,TSG,40,L1,False,Zuzenhausen,27,25.12,287550000,2026-12-08,https://www.transfermarkt.com/tsg-1899-hoffenheim/startseite/verein/533,Germany
+53646,Polissya Zhytomyr,Polissya,POL,177,UKR1,False,Zhytomyr,28,26.61,34700000,2026-12-08,https://www.transfermarkt.com/polissya-zhytomyr/startseite/verein/53646,Ukraine
+537,Botafogo de Futebol e Regatas,Botafogo,BOT,26,BRA1,False,Rio de Janeiro,37,26.12,130100000,2026-12-08,https://www.transfermarkt.com/botafogo-de-futebol-e-regatas/startseite/verein/537,Brazil
+5380,Inter Milan Primavera,Inter U20,Inter,75,IJ1,False,Milano,32,18.32,400000,2026-12-08,https://www.transfermarkt.com/inter-milan-primavera/startseite/verein/5380,Italy
+540,Slovan Bratislava,S. Bratislava,Slovan,154,SLO1,False,Bratislava,30,26.39,38175000,2026-12-08,https://www.transfermarkt.com/slovan-bratislava/startseite/verein/540,Slovakia
+54189,RWDM Brussels,RWDM Brussels,RWDM,19,BE3A,False,Sint-Jans-Molenbeek,26,24.03,350000,2026-12-08,https://www.transfermarkt.com/rwdm-brussels/startseite/verein/54189,Belgium
+543,Wolverhampton Wanderers,Wolves,WOLVES,189,GB2,False,Wolverhampton,29,26.77,231375000,2026-12-08,https://www.transfermarkt.com/wolverhampton-wanderers/startseite/verein/543,England
+54517,FK Vozdovac U19,Vozdovac U19,Voz,215,SB19,False,,24,18.12,,,https://www.transfermarkt.com/fk-vozdovac-u19/startseite/verein/54517,Serbia
+54525,STVV Youth,STVV Youth,STVV Y,19,VFVB,False,,24,19.0,350000,2026-12-08,https://www.transfermarkt.com/stvv-youth/startseite/verein/54525,Belgium
+54704,Brentford FC B,Brentford B,BRE,189,,False,,22,19.73,,,https://www.transfermarkt.com/brentford-fc-b/startseite/verein/54704,England
+5499,FC Stade-Lausanne-Ouchy,StadeLO,FC SLO,148,C2,False,Lausanne,27,25.06,6850000,2026-12-08,https://www.transfermarkt.com/fc-stade-lausanne-ouchy/startseite/verein/5499,Switzerland
+5502,Grasshopper Club Zürich U21,GC Zürich U21,GC U21,148,CHC2,False,,27,19.73,810000,2026-12-08,https://www.transfermarkt.com/grasshopper-club-zuerich-u21/startseite/verein/5502,Switzerland
+5508,BSC Young Boys U21,BSC YB U21,YB U21,148,CHPR,False,Bern,26,19.31,600000,2026-12-08,https://www.transfermarkt.com/bsc-young-boys-u21/startseite/verein/5508,Switzerland
+5548,Worcester City,Worcester,WRC,189,,False,Worcester,30,26.75,,,https://www.transfermarkt.com/worcester-city/startseite/verein/5548,England
+5551,Newcastle United Jets,Newcastle,Jets,12,AUS1,False,Broadmeadow,29,23.6,7375000,2026-12-08,https://www.transfermarkt.com/newcastle-united-jets/startseite/verein/5551,Australia
+5594,Portadown FC,Portadown,Portad,192,NIR1,False,Portadown,29,24.96,1485000,2026-12-08,https://www.transfermarkt.com/portadown-fc/startseite/verein/5594,Northern Ireland
+56089,Minnesota United FC,Minnesota,MIN,184,MLS1,False,"Golden Valley, Minnesota",30,25.98,43550000,2026-12-08,https://www.transfermarkt.com/minnesota-united-fc/startseite/verein/56089,United States
+5610,FK Sarajevo Academy U19,Sarajevo U19,FKS19,24,BI19,False,,25,17.63,100000,2026-12-08,https://www.transfermarkt.com/fk-sarajevo-academy-u19/startseite/verein/5610,Bosnia-Herzegovina
+5618,Lecce Primavera,Lecce U20,Lecce,75,IJ1,False,Lecce,29,18.82,2050000,2026-12-08,https://www.transfermarkt.com/lecce-primavera/startseite/verein/5618,Italy
+5621,AC Reggiana 1919,Reggiana,Reggio,75,IT3B,False,Reggio Emilia,28,26.62,7710000,2026-12-08,https://www.transfermarkt.com/ac-reggiana-1919/startseite/verein/5621,Italy
+5648,Gimnàstic de Tarragona,Gimnàstic,Nàstic,157,E3G2,False,Tarragona,24,25.58,4450000,2026-12-08,https://www.transfermarkt.com/gimnastic-de-tarragona/startseite/verein/5648,Spain
+5679,Arsenal FC U18,Arsenal U18,ARS,189,GB18,False,London,26,17.48,,,https://www.transfermarkt.com/arsenal-fc-u18/startseite/verein/5679,England
+56852,Salisbury FC,Salisbury,SAL,189,NLS6,False,Salisbury,24,23.2,100000,2026-12-08,https://www.transfermarkt.com/salisbury-fc/startseite/verein/56852,England
+5689,Cracovia,Cracovia,KSCK,135,PL1,False,Kraków,33,24.55,22800000,2026-12-08,https://www.transfermarkt.com/cracovia/startseite/verein/5689,Poland
+5716,BK Fremad Amager,Fremad Amager,FAM,39,DK3O,False,København S.,24,24.65,,,https://www.transfermarkt.com/bk-fremad-amager/startseite/verein/5716,Denmark
+5724,Randers FC,Randers FC,RFC,39,DK1,False,Randers,28,25.28,19200000,2026-12-08,https://www.transfermarkt.com/randers-fc/startseite/verein/5724,Denmark
+5733,Nyköbing FC,Nyköbing FC,NFC,39,DK3O,False,Nykøbing F.,23,23.47,50000,2026-12-08,https://www.transfermarkt.com/nykoebing-fc/startseite/verein/5733,Denmark
+5776,FC Fredericia,FC Fredericia,FCF,39,DK2,False,Fredericia,26,23.38,10775000,2026-12-08,https://www.transfermarkt.com/fc-fredericia/startseite/verein/5776,Denmark
+5781,Skive IK,Skive IK,SIK,39,DK3O,False,Skive,21,22.33,25000,2026-12-08,https://www.transfermarkt.com/skive-ik/startseite/verein/5781,Denmark
+58,RSC Anderlecht,Anderlecht,RSCA,19,BE1,False,Anderlecht (Brüssel),33,23.77,106100000,2026-12-08,https://www.transfermarkt.com/rsc-anderlecht/startseite/verein/58,Belgium
+5817,Sönderjyske Fodbold,Sönderjyske,SJF,39,DK1,False,Haderslev,30,25.46,15200000,2026-12-08,https://www.transfermarkt.com/soenderjyske-fodbold/startseite/verein/5817,Denmark
+5818,Hobro IK,Hobro IK,HIK,39,DK2,False,Hobro,25,24.13,6925000,2026-12-08,https://www.transfermarkt.com/hobro-ik/startseite/verein/5818,Denmark
+583,Paris Saint-Germain,PSG,PSG,50,FR1,False,Paris,25,24.84,1378300000,2026-12-08,https://www.transfermarkt.com/paris-saint-germain/startseite/verein/583,France
+585,São Paulo Futebol Clube,São Paulo,SPFC,26,BRA1,False,São Paulo,40,27.29,83000000,2026-12-08,https://www.transfermarkt.com/sao-paulo-futebol-clube/startseite/verein/585,Brazil
+5862,ND Gorica,ND Gorica,Gorica,155,,False,Nova Gorica,0,0.0,,,https://www.transfermarkt.com/nd-gorica/startseite/verein/5862,Slovenia
+58894,South Georgia Tormenta FC,Tormenta FC,TRM,184,,False,Statesboro,6,29.68,,,https://www.transfermarkt.com/south-georgia-tormenta-fc/startseite/verein/58894,United States
+589,Antalyaspor,Antalyaspor,ANT,174,TR2,False,Muratpaşa/ANTALYA,34,27.23,14700000,2026-12-08,https://www.transfermarkt.com/antalyaspor/startseite/verein/589,Türkiye
+595,SC Bastia,SC Bastia,SCB,50,FR3,False,Furiani,24,23.18,6600000,2026-12-08,https://www.transfermarkt.com/sc-bastia/startseite/verein/595,France
+59639,Young Reds,Young Reds,Y Reds,19,VFVB,False,Amberes,24,19.92,850000,2026-12-08,https://www.transfermarkt.com/young-reds/startseite/verein/59639,Belgium
+60,SC Freiburg,Freiburg,SCF,40,L1,False,Freiburg im Breisgau,27,27.21,244200000,2026-12-08,https://www.transfermarkt.com/sc-freiburg/startseite/verein/60,Germany
+601,KV Kortrijk,Kortrijk,KVK,19,BE1,False,Kortrijk,31,24.81,23100000,2026-12-08,https://www.transfermarkt.com/kv-kortrijk/startseite/verein/601,Belgium
+6012,IK Frej Täby,IK Frej Täby,IK FT,147,,False,Täby,10,25.77,,,https://www.transfermarkt.com/ik-frej-taeby/startseite/verein/6012,Sweden
+6017,IFK Mariehamn,IFK Mariehamn,IFKM,49,FI1,False,Mariehamn,28,23.66,3000000,2026-12-08,https://www.transfermarkt.com/ifk-mariehamn/startseite/verein/6017,Finland
+603,Cardiff City,Cardiff,CAR,191,GB2,False,Cardiff,25,25.0,42200000,2026-12-08,https://www.transfermarkt.com/cardiff-city/startseite/verein/603,Wales
+60529,Shabab Al-Ahli Club,Shabab Al-Ahli,Shabab,183,UAE1,False,Dubai,34,25.15,58450000,2026-12-08,https://www.transfermarkt.com/shabab-al-ahli-club/startseite/verein/60529,United Arab Emirates
+6055,ETO FC,ETO FC,ETO,178,UNG1,False,Győr,34,24.21,16300000,2026-12-08,https://www.transfermarkt.com/eto-fc/startseite/verein/6055,Hungary
+60551,SC Dnipro-1 ( - 2024),SC Dnipro-1,Dnipro,177,,False,Dnipro,0,0.0,,,https://www.transfermarkt.com/sc-dnipro-1-2024/startseite/verein/60551,Ukraine
+6066,Dundalk FC,Dundalk FC,Dundal,72,IR1,False,Dundalk,33,24.97,2425000,2026-12-08,https://www.transfermarkt.com/dundalk-fc/startseite/verein/6066,Ireland
+6069,University College Dublin,UCD,UCD,72,IR2,False,Dublin,33,20.77,,,https://www.transfermarkt.com/university-college-dublin/startseite/verein/6069,Ireland
+607,Venezia FC,Venezia,Venezi,75,IT1,False,Mestre,35,26.25,120250000,2026-12-08,https://www.transfermarkt.com/venezia-fc/startseite/verein/607,Italy
+609,Cruzeiro Esporte Clube,Cruzeiro,ECC,26,BRA1,False,Belo Horizonte,32,26.77,185900000,2026-12-08,https://www.transfermarkt.com/cruzeiro-esporte-clube/startseite/verein/609,Brazil
+610,Ajax Amsterdam,Ajax,AJA,122,NL1,False,Amsterdam,29,26.2,237000000,2026-12-08,https://www.transfermarkt.com/ajax-amsterdam/startseite/verein/610,Netherlands
+6112,Piast Gliwice,Piast Gliwice,Piast,135,PL1,False,Gliwice,25,25.74,10400000,2026-12-08,https://www.transfermarkt.com/piast-gliwice/startseite/verein/6112,Poland
+61336,Lee Man,Lee Man,LeeMan,218,HGKG,False,Kwun Tong,25,26.69,3520000,2026-12-08,https://www.transfermarkt.com/lee-man/startseite/verein/61336,Hongkong
+614,CR Flamengo,Flamengo,CRF,26,BRA1,False,Rio de Janeiro,27,29.15,211250000,2026-12-08,https://www.transfermarkt.com/cr-flamengo/startseite/verein/614,Brazil
+61431,FC Borgo,Borgo,FCB,50,FR4A,False,,24,25.37,150000,2026-12-08,https://www.transfermarkt.com/fc-borgo/startseite/verein/61431,France
+6168,Barrow AFC,Barrow,BRW,189,CNAT,False,Barrow-in-Furness,28,25.26,375000,2026-12-08,https://www.transfermarkt.com/barrow-afc/startseite/verein/6168,England
+6169,Dulwich Hamlet,Dulwich Hamlet,DUL,189,,False,London,19,29.5,,,https://www.transfermarkt.com/dulwich-hamlet/startseite/verein/6169,England
+618,AS Saint-Étienne,Saint-Étienne,ASSE,50,FR2,False,Saint-Étienne,24,24.07,80225000,2026-12-08,https://www.transfermarkt.com/as-saint-etienne/startseite/verein/618,France
+6182,Valencia Mestalla,Valencia B,Mestal,157,E4G3,False,Valencia,26,20.12,2500000,2026-12-08,https://www.transfermarkt.com/valencia-mestalla/startseite/verein/6182,Spain
+6195,SSC Napoli,Napoli,Napoli,75,IT1,False,Napoli,27,27.96,424500000,2026-12-08,https://www.transfermarkt.com/ssc-napoli/startseite/verein/6195,Italy
+6199,Aberdeen FC B,Aberdeen FC B,,190,,False,Aberdeen,0,0.0,,,https://www.transfermarkt.com/aberdeen-fc-b/startseite/verein/6199,Scotland
+62,SK Slavia Prague,Slavia Prague,Slavia,172,TS1,False,Praha 10,29,24.7,111200000,2026-12-08,https://www.transfermarkt.com/sk-slavia-prague/startseite/verein/62,Czech Republic
+62026,Penybont FC,Penybont,Peny,191,WAL1,False,Bridgend,26,27.23,1560000,2026-12-08,https://www.transfermarkt.com/penybont-fc/startseite/verein/62026,Wales
+621,Athletic Bilbao,Athletic Club,Athl.,157,ES1,False,Bilbao-Bilbo (Bizkaia),26,27.12,229800000,2026-12-08,https://www.transfermarkt.com/athletic-bilbao/startseite/verein/621,Spain
+623,Red Bull New York,New York,RBNY,184,MLS1,False,Secaucus,32,23.93,50100000,2026-12-08,https://www.transfermarkt.com/red-bull-new-york/startseite/verein/623,United States
+6251,Kuopion Palloseura,KuPS Kuopio,KuPS,49,FI1,False,Kuopio,31,26.1,6650000,2026-12-08,https://www.transfermarkt.com/kuopion-palloseura/startseite/verein/6251,Finland
+626,New England Revolution,New England,NE,184,MLS1,False,"Foxborough, Massachusetts",35,25.26,50175000,2026-12-08,https://www.transfermarkt.com/new-england-revolution/startseite/verein/626,United States
+631,Chelsea FC,Chelsea,CHE,189,GB1,False,London,28,24.6,1151700000,2026-12-08,https://www.transfermarkt.com/chelsea-fc/startseite/verein/631,England
+6321,Vancouver Whitecaps FC,Vancouver,VAN,80,MLS1,False,"Vancouver, British Columbia",30,26.07,61200000,2026-12-08,https://www.transfermarkt.com/vancouver-whitecaps-fc/startseite/verein/6321,Canada
+6326,Paris Saint-Germain U19,Paris SG U19,PSG,50,F19A,False,Paris,24,17.87,,,https://www.transfermarkt.com/paris-saint-germain-u19/startseite/verein/6326,France
+6334,Motherwell FC B,Motherwell B,,190,,False,Motherwell,0,0.0,,,https://www.transfermarkt.com/motherwell-fc-b/startseite/verein/6334,Scotland
+6335,Valletta FC,Valletta,VFC,106,MT1N,False,Valletta,22,28.72,5320000,2026-12-08,https://www.transfermarkt.com/valletta-fc/startseite/verein/6335,Malta
+634,MTK Budapest,MTK Budapest,MTK,178,UNG1,False,Budapest,26,24.72,10600000,2026-12-08,https://www.transfermarkt.com/mtk-budapest/startseite/verein/634,Hungary
+6340,Braintree Town,Braintree,BRA,189,NLS6,False,Braintree,16,24.39,,,https://www.transfermarkt.com/braintree-town/startseite/verein/6340,England
+6357,St. Mirren FC B,St. Mirren B,,190,,False,Paisley,1,18.9,75000,2026-12-08,https://www.transfermarkt.com/st-mirren-fc-b/startseite/verein/6357,Scotland
+6365,FC Locomotive Tbilisi,FC Locomotive,Loco,53,,False,Tbilisi,24,23.37,,,https://www.transfermarkt.com/fc-locomotive-tbilisi/startseite/verein/6365,Georgia
+641,Middlesbrough FC,Middlesbrough,MID,189,GB2,False,Middlesbrough,28,26.15,185850000,2026-12-08,https://www.transfermarkt.com/middlesbrough-fc/startseite/verein/641,England
+642,De Graafschap Doetinchem,De Graafschap,GRA,122,NL2,False,Doetinchem,31,23.43,8175000,2026-12-08,https://www.transfermarkt.com/de-graafschap-doetinchem/startseite/verein/642,Netherlands
+6429,FC Universitatea Cluj,U Cluj,UCJ,140,RO1,False,Cluj-Napoca,29,27.2,16600000,2026-12-08,https://www.transfermarkt.com/fc-universitatea-cluj/startseite/verein/6429,Romania
+64328,Atlanta United 2,ATL UTD 2,ATL2,184,MNP3,False,"Kennesaw, Georgia",15,21.15,575000,2026-12-08,https://www.transfermarkt.com/atlanta-united-2/startseite/verein/64328,United States
+64480,Birmingham Legion FC,Legion FC,BLFC,184,USL,False,"Birmingham, Alabama",9,27.07,1400000,2026-12-08,https://www.transfermarkt.com/birmingham-legion-fc/startseite/verein/64480,United States
+648,CD Tenerife,CD Tenerife,CDT,157,ES2,False,Tenerife,27,26.92,11000000,2026-12-08,https://www.transfermarkt.com/cd-tenerife/startseite/verein/648,Spain
+6499,Daejeon Hana Citizen,Daejeon Hana C.,DHCFC,87,RSK1,False,Daejeon,41,28.74,14425000,2026-12-08,https://www.transfermarkt.com/daejeon-hana-citizen/startseite/verein/6499,"Korea, South"
+65,SpVgg Greuther Fürth,Greuther Fürth,Fürth,40,L2,False,Fürth,28,24.65,24500000,2026-12-08,https://www.transfermarkt.com/spvgg-greuther-fuerth/startseite/verein/65,Germany
+6502,Jeonbuk Hyundai Motors,Jeonbuk Hyundai,Jeonbk,87,RSK1,False,"Jeonju, Jeollabuk",56,24.93,16625000,2026-12-08,https://www.transfermarkt.com/jeonbuk-hyundai-motors/startseite/verein/6502,"Korea, South"
+6505,Gimcheon Sangmu,Gimcheon Sangmu,Sangmu,87,RSK1,False,"Gimcheon, Gyeongbuk",35,25.43,9300000,2026-12-08,https://www.transfermarkt.com/gimcheon-sangmu/startseite/verein/6505,"Korea, South"
+6572,Montpellier HSC B,Montpellier B,MHSC B,50,FR5G,False,Montpellier,19,19.15,150000,2026-12-08,https://www.transfermarkt.com/montpellier-hsc-b/startseite/verein/6572,France
+6574,US Sassuolo,Sassuolo,Sassuo,75,IT1,False,Sassuolo,32,25.76,219100000,2026-12-08,https://www.transfermarkt.com/us-sassuolo/startseite/verein/6574,Italy
+66,SpVgg Unterhaching,Unterhaching,UHG,40,RLB3,False,Unterhaching,29,21.37,2075000,2026-12-08,https://www.transfermarkt.com/spvgg-unterhaching/startseite/verein/66,Germany
+660,Shakhtar Donetsk,Shakhtar,Shakht,177,UKR1,False,Shchaslyve village,34,24.37,197600000,2026-12-08,https://www.transfermarkt.com/shakhtar-donetsk/startseite/verein/660,Ukraine
+6600,Sport Club Internacional,Internacional,SCI,26,BRA1,False,Porto Alegre,31,27.54,72000000,2026-12-08,https://www.transfermarkt.com/sport-club-internacional/startseite/verein/6600,Brazil
+6621,FK Cukaricki,Cukaricki,FKČ,215,SER1,False,Belgrade,40,24.71,14000000,2026-12-08,https://www.transfermarkt.com/fk-cukaricki/startseite/verein/6621,Serbia
+663,Dinamo Tbilisi,Dinamo Tbilisi,Dinamo,53,GE1N,False,Tbilisi,27,26.25,7925000,2026-12-08,https://www.transfermarkt.com/dinamo-tbilisi/startseite/verein/663,Georgia
+6630,Sanliurfaspor,Sanliurfaspor ,URFA,174,TR3A,False,Şanliufra,32,26.62,2080000,2026-12-08,https://www.transfermarkt.com/sanliurfaspor/startseite/verein/6630,Türkiye
+6631,FC Tokyo,FC Tokyo,FCT,77,JAP1,False,"Chofu, Tokio",32,26.71,17650000,2026-12-08,https://www.transfermarkt.com/fc-tokyo/startseite/verein/6631,Japan
+6643,Real Salt Lake City,Salt Lake,RSL,184,MLS1,False,"Sandy, Utah",41,24.2,55100000,2026-12-08,https://www.transfermarkt.com/real-salt-lake-city/startseite/verein/6643,United States
+6646,Fatih Karagümrük,Karagümrük,KGM,174,TR2,False,"Fatih, İstanbul",27,26.39,11700000,2026-12-08,https://www.transfermarkt.com/fatih-karaguemruek/startseite/verein/6646,Türkiye
+66530,Club Brugge U18,Club Brugge U18,,19,BEY1,False,,23,17.08,,,https://www.transfermarkt.com/club-brugge-u18/startseite/verein/66530,Belgium
+6665,CD Basconia,CD Basconia,Basco,157,E4G1,False,Basauri,27,19.37,1000000,2026-12-08,https://www.transfermarkt.com/cd-basconia/startseite/verein/6665,Spain
+667,RC Strasbourg Alsace,R. Strasbourg,RCSA,50,FR1,False,Strasbourg,30,21.64,308500000,2026-12-08,https://www.transfermarkt.com/rc-strasbourg-alsace/startseite/verein/667,France
+6684,Gainsborough Trinity,Gainsborough,GTR,189,,False,,22,25.71,,,https://www.transfermarkt.com/gainsborough-trinity/startseite/verein/6684,England
+6688,Bilbao Athletic,Bilbao Athletic,Athlet,157,E3G1,False,Bilbao-Bilbo (Bizkaia),24,20.47,12250000,2026-12-08,https://www.transfermarkt.com/bilbao-athletic/startseite/verein/6688,Spain
+669,FK Partizan Belgrade,Partizan,PFC,215,SER1,False,Belgrade,34,24.01,36400000,2026-12-08,https://www.transfermarkt.com/fk-partizan-belgrade/startseite/verein/669,Serbia
+67295,Inverness Caledonian FC U18,Inverness U18,ICT U1,190,,False,,1,20.83,,,https://www.transfermarkt.com/inverness-caledonian-fc-u18/startseite/verein/67295,Scotland
+6692,Novara FC,Novara,Novara,75,IT3A,False,Novara,26,25.2,4925000,2026-12-08,https://www.transfermarkt.com/novara-fc/startseite/verein/6692,Italy
+6699,Exeter City,Exeter City,EXE,189,GB4,False,Exeter  ,28,24.19,3875000,2026-12-08,https://www.transfermarkt.com/exeter-city/startseite/verein/6699,England
+67000,Cavalry FC,Cavalry FC,CAV,80,CDN1,False,"Calgary, Alberta",26,25.26,3045000,2026-12-08,https://www.transfermarkt.com/cavalry-fc/startseite/verein/67000,Canada
+67277,Aberdeen FC U18,Aberdeen U18,,190,,False,,1,18.09,100000,2026-12-08,https://www.transfermarkt.com/aberdeen-fc-u18/startseite/verein/67277,Scotland
+67284,Kilmarnock FC B,Kilmarnock B,,190,,False,,1,0.0,,,https://www.transfermarkt.com/kilmarnock-fc-b/startseite/verein/67284,Scotland
+67292,Hibernian FC U18,Hibernian U18,,190,,False,,15,17.67,,,https://www.transfermarkt.com/hibernian-fc-u18/startseite/verein/67292,Scotland
+6767,Real Madrid Castilla,RM Castilla,RMCAST,157,E3G2,False,Madrid,25,20.6,67875000,2026-12-08,https://www.transfermarkt.com/real-madrid-castilla/startseite/verein/6767,Spain
+677,Ipswich Town,Ipswich,IPS,189,GB1,False,Ipswich,28,27.44,380750000,2026-12-08,https://www.transfermarkt.com/ipswich-town/startseite/verein/677,England
+6776,SSV Jeddeloh II,SSV Jeddeloh II,SSV,40,RLN3,False,Edewecht,23,25.82,1280000,2026-12-08,https://www.transfermarkt.com/ssv-jeddeloh-ii/startseite/verein/6776,Germany
+67774,Huddersfield Town U19,Huddersf. U19,HUD,189,,False,,1,0.0,,,https://www.transfermarkt.com/huddersfield-town-u19/startseite/verein/67774,England
+678,Aarhus GF,Aarhus,AGF,39,DK1,False,Århus C.,28,26.27,39825000,2026-12-08,https://www.transfermarkt.com/aarhus-gf/startseite/verein/678,Denmark
+679,Club Athletico Paranaense,Athletico-PR,CAP,26,BRA1,False,Curitiba,31,26.26,109725000,2026-12-08,https://www.transfermarkt.com/club-athletico-paranaense/startseite/verein/679,Brazil
+68029,Forge FC,Forge FC,FOR,80,CDN1,False,"Hamilton, Ontario",25,26.33,3600000,2026-12-08,https://www.transfermarkt.com/forge-fc/startseite/verein/68029,Canada
+68077,SC Braga U23,Braga U23,SCB 23,136,PT23,False,,43,19.49,675000,2026-12-08,https://www.transfermarkt.com/sc-braga-u23/startseite/verein/68077,Portugal
+681,Real Sociedad,Real Sociedad,Real,157,ES1,False,Donostia-San Sebastián (Gipuzkoa),26,25.51,291800000,2026-12-08,https://www.transfermarkt.com/real-sociedad/startseite/verein/681,Spain
+68228,Pontypridd United,Pontypridd,Ponty,191,WA2S,False,Treforest,24,28.05,,,https://www.transfermarkt.com/pontypridd-united/startseite/verein/68228,Wales
+683,Olympiacos Piraeus,Olympiacos,OSFP,56,GR1,False,Piraeus,30,27.36,185650000,2026-12-08,https://www.transfermarkt.com/olympiacos-piraeus/startseite/verein/683,Greece
+68608,CF Os Belenenses,Belenenses,CFB,136,PT3A,False,Lisboa,30,26.12,150000,2026-12-08,https://www.transfermarkt.com/cf-os-belenenses/startseite/verein/68608,Portugal
+687,Molde FK,Molde FK,MFK,125,NO1,False,Molde,29,24.27,45900000,2026-12-08,https://www.transfermarkt.com/molde-fk/startseite/verein/687,Norway
+68770,Modern Sport Club,Modern Sport,,2,EGY1,False,,34,26.34,4625000,2026-12-08,https://www.transfermarkt.com/modern-sport-club/startseite/verein/68770,Egypt
+68780,SL Benfica U23,Benfica U23,SLB 23,136,PT23,False,,42,18.94,8050000,2026-12-08,https://www.transfermarkt.com/sl-benfica-u23/startseite/verein/68780,Portugal
+6890,Basaksehir FK,Basaksehir,IBFK,174,TR1,False,Istanbul,30,27.32,72150000,2026-12-08,https://www.transfermarkt.com/basaksehir-fk/startseite/verein/6890,Türkiye
+6893,Southampton FC U18,Southampton U18,SOU,189,GB18,False,Southampton,26,17.58,100000,2026-12-08,https://www.transfermarkt.com/southampton-fc-u18/startseite/verein/6893,England
+69,SSV Ulm 1846,SSV Ulm 1846,Ulm,40,RLSW,False,Ulm,30,25.54,3750000,2026-12-08,https://www.transfermarkt.com/ssv-ulm-1846/startseite/verein/69,Germany
+6908,Hayes & Yeading FC,Hayes & Yeading,,189,,False,"Hayes, Greater London",22,26.72,,,https://www.transfermarkt.com/hayes-yeading-fc/startseite/verein/6908,England
+6918,Chelsea FC U18,Chelsea U18,CHE,189,GB18,False,London,16,17.31,,,https://www.transfermarkt.com/chelsea-fc-u18/startseite/verein/6918,England
+6920,Everton FC U18,Everton U18,EVE,189,GB18,False,Liverpool,22,17.38,,,https://www.transfermarkt.com/everton-fc-u18/startseite/verein/6920,England
+6922,Liverpool FC U18,Liverpool U18,LIV 18,189,GB18,False,Liverpool,25,17.4,,,https://www.transfermarkt.com/liverpool-fc-u18/startseite/verein/6922,England
+69261,Inter Miami CF,Miami,MIA,184,MLS1,False,"Fort Lauderdale, Florida",31,25.56,96750000,2026-12-08,https://www.transfermarkt.com/inter-miami-cf/startseite/verein/69261,United States
+6928,Tottenham Hotspur U18,Spurs U18,TOT,189,GB18,False,London,25,17.34,,,https://www.transfermarkt.com/tottenham-hotspur-u18/startseite/verein/6928,England
+6933,Aston Villa U18,Aston Villa U18,AVL,189,GB18,False,Birmingham,24,17.4,,,https://www.transfermarkt.com/aston-villa-u18/startseite/verein/6933,England
+6942,Fulham FC U18,Fulham U18,FUL,189,GB18,False,London,26,17.38,,,https://www.transfermarkt.com/fulham-fc-u18/startseite/verein/6942,England
+6945,Crystal Palace U21,Palace U21,CP U23,189,GB21,False,London,21,19.61,3100000,2026-12-08,https://www.transfermarkt.com/crystal-palace-u21/startseite/verein/6945,England
+6949,Blackburn Rovers U18,Blackburn U18,BLA,189,GB18,False,"Blackburn, Lancashire",25,17.59,300000,2026-12-08,https://www.transfermarkt.com/blackburn-rovers-u18/startseite/verein/6949,England
+6954,Central Coast Mariners,Central Coast,CC M,12,AUS1,False,Gosford,35,21.48,4900000,2026-12-08,https://www.transfermarkt.com/central-coast-mariners/startseite/verein/6954,Australia
+697,FC Slovan Liberec,Slovan Liberec,FCSL,172,TS1,False,Liberec ,32,25.12,23825000,2026-12-08,https://www.transfermarkt.com/fc-slovan-liberec/startseite/verein/697,Czech Republic
+698,Bristol City,Bristol City,BRC,189,GB2,False,Bristol,26,26.33,74000000,2026-12-08,https://www.transfermarkt.com/bristol-city/startseite/verein/698,England
+7006,Melbourne Victory,Melb. Victory,Mel. V,12,AUS1,False,Melbourne,25,25.08,7300000,2026-12-08,https://www.transfermarkt.com/melbourne-victory/startseite/verein/7006,Australia
+7008,AC Oulu,AC Oulu,ACO,49,FI1,False,Oulu,28,24.89,3775000,2026-12-08,https://www.transfermarkt.com/ac-oulu/startseite/verein/7008,Finland
+701,Trelleborgs FF,Trelleborg,TFF,147,SE3S,False,Trelleborg,24,24.61,75000,2026-12-08,https://www.transfermarkt.com/trelleborgs-ff/startseite/verein/701,Sweden
+7020,CD Everton,CD Everton,EVE,33,CLPD,False,Viña del Mar,25,27.55,9475000,2026-12-08,https://www.transfermarkt.com/cd-everton/startseite/verein/7020,Chile
+703,Nottingham Forest,Nott'm Forest,FOR,189,GB1,False,West Bridgford,24,27.28,554000000,2026-12-08,https://www.transfermarkt.com/nottingham-forest/startseite/verein/703,England
+7047,Maidstone United,Maidstone,MSU,189,NLS6,False,Maidstone,23,23.04,,,https://www.transfermarkt.com/maidstone-united/startseite/verein/7047,England
+7048,Bradford (Park Avenue),Bradford PA,BPA,189,,False,Bradford,22,29.21,,,https://www.transfermarkt.com/bradford-park-avenue/startseite/verein/7048,England
+7056,CD Mafra,Mafra,CDM,136,PT3A,False,Mafra,28,25.08,,,https://www.transfermarkt.com/cd-mafra/startseite/verein/7056,Portugal
+70662,Qingdao West Coast,QD West Coast,,34,CSL,False,"Qingdao, Shandong",31,27.24,6435000,2026-12-08,https://www.transfermarkt.com/qingdao-west-coast/startseite/verein/70662,China
+7077,FC Cartagena,FC Cartagena,Cartag,157,E3G2,False,Cartagena,28,26.25,3925000,2026-12-08,https://www.transfermarkt.com/fc-cartagena/startseite/verein/7077,Spain
+709,Kispest–Honvéd FC,Honvéd,KHFC,178,UNG1,False,Budapest,26,27.38,6475000,2026-12-08,https://www.transfermarkt.com/kispest-honved-fc/startseite/verein/709,Hungary
+71085,Macarthur FC,Macarthur,MFC,12,AUS1,False,Oran Park,28,23.95,8150000,2026-12-08,https://www.transfermarkt.com/macarthur-fc/startseite/verein/71085,Australia
+712,Etar Veliko Tarnovo,Etar,Etar,28,BU2,False,Veliko Tarnovo,24,22.86,2560000,2026-12-08,https://www.transfermarkt.com/etar-veliko-tarnovo/startseite/verein/712,Bulgaria
+7123,Maidenhead United,Maidenhead Utd.,MHU,189,NLS6,False,Maidenhead,22,27.35,50000,2026-12-08,https://www.transfermarkt.com/maidenhead-united/startseite/verein/7123,England
+7124,Quevilly - Rouen Métropole,QRM,QRM,50,FR3,False,Le Petit-Quevilly,24,24.09,3750000,2026-12-08,https://www.transfermarkt.com/quevilly-rouen-metropole/startseite/verein/7124,France
+714,RCD Espanyol Barcelona,Espanyol,Espany,157,ES1,False,Barcelona,26,26.75,141625000,2026-12-08,https://www.transfermarkt.com/rcd-espanyol-barcelona/startseite/verein/714,Spain
+7146,Warta Poznan,Warta Poznan,Warta,135,PL2,False,Poznań,32,23.44,2235000,2026-12-08,https://www.transfermarkt.com/warta-poznan/startseite/verein/7146,Poland
+7154,Radomiak Radom,Radomiak,Radom,135,PL1,False,Radom,32,26.37,10925000,2026-12-08,https://www.transfermarkt.com/radomiak-radom/startseite/verein/7154,Poland
+7179,CD Tondela,Tondela,CDT,136,PO2,False,Tondela,28,26.6,11200000,2026-12-08,https://www.transfermarkt.com/cd-tondela/startseite/verein/7179,Portugal
+71863,Steadfast FC,Steadfast FC,,54,,False,,4,24.9,,,https://www.transfermarkt.com/steadfast-fc/startseite/verein/71863,Ghana
+720,FC Porto,Porto,FCP,136,PO1,False,Porto,29,26.08,471500000,2026-12-08,https://www.transfermarkt.com/fc-porto/startseite/verein/720,Portugal
+723,Almere City FC,Almere City,ALM,122,NL2,False,Almere,28,24.43,9275000,2026-12-08,https://www.transfermarkt.com/almere-city-fc/startseite/verein/723,Netherlands
+72309,Austin FC,Austin,ATX,184,MLS1,False,Austin,23,27.97,35525000,2026-12-08,https://www.transfermarkt.com/austin-fc/startseite/verein/72309,United States
+724,FC Volendam,FC Volendam,VOL,122,NL2,False,Volendam,25,24.97,6725000,2026-12-08,https://www.transfermarkt.com/fc-volendam/startseite/verein/724,Netherlands
+73711,CSF Spartanii Sportul Selemet,Spartanii,Sparta,112,MDL2,False,Selemet,28,20.65,,,https://www.transfermarkt.com/csf-spartanii-sportul-selemet/startseite/verein/73711,Moldova
+738,Le Havre AC,Le Havre AC,HAC,50,FR1,False,Le Havre ,29,24.59,66900000,2026-12-08,https://www.transfermarkt.com/le-havre-ac/startseite/verein/738,France
+73900,Basaksehir FK U19,Basaksehir U19,,174,T191,False,,31,18.4,,,https://www.transfermarkt.com/basaksehir-fk-u19/startseite/verein/73900,Türkiye
+7454,Welling United,Welling Utd.,WEL,189,,False,"Welling, London Borough of Bexley",25,27.84,,,https://www.transfermarkt.com/welling-united/startseite/verein/7454,England
+7462,NAC Breda U19,NAC Breda U19,NAC-19,122,,False,Breda,23,17.97,,,https://www.transfermarkt.com/nac-breda-u19/startseite/verein/7462,Netherlands
+749,FC Empoli,FC Empoli,Empoli,75,IT2,False,Empoli,24,24.89,25375000,2026-12-08,https://www.transfermarkt.com/fc-empoli/startseite/verein/749,Italy
+750,FC Sochaux-Montbéliard,FC Sochaux,FCSM,50,FR2,False,Montbéliard,25,27.32,10000000,2026-12-08,https://www.transfermarkt.com/fc-sochaux-montbeliard/startseite/verein/750,France
+75337,FC Famalicão U23,Famalicão U23,Fama23,136,PT23,False,,32,19.78,1500000,2026-12-08,https://www.transfermarkt.com/fc-famalicao-u23/startseite/verein/75337,Portugal
+7557,SV Mattersburg II (-2020),Mattersburg II,SVM II,127,,False,Mattersburg,0,0.0,,,https://www.transfermarkt.com/sv-mattersburg-ii-2020/startseite/verein/7557,Austria
+76,Vålerenga Fotball Elite,Vålerenga,VIF,125,NO1,False,Oslo,28,26.14,14125000,2026-12-08,https://www.transfermarkt.com/vaalerenga-fotball-elite/startseite/verein/76,Norway
+7609,Waterford FC,Waterford FC,WFC,72,IR1,False,Waterford,30,23.47,2400000,2026-12-08,https://www.transfermarkt.com/waterford-fc/startseite/verein/7609,Ireland
+762,Newcastle United,Newcastle,NEW,189,GB1,False,Newcastle upon Tyne,25,26.29,712100000,2026-12-08,https://www.transfermarkt.com/newcastle-united/startseite/verein/762,England
+7661,Olympiacos Piraeus U19,Olympiacos U19,,56,GR20,False,Piraeus,37,18.11,475000,2026-12-08,https://www.transfermarkt.com/olympiacos-piraeus-u19/startseite/verein/7661,Greece
+7732,Al-Ettifaq FC,Al-Ettifaq,Ettifa,146,SA1,False,Dammam,30,26.71,42750000,2026-12-08,https://www.transfermarkt.com/al-ettifaq-fc/startseite/verein/7732,Saudi Arabia
+776,Coritiba Foot Ball Club,Coritiba FC,CFC,26,BRA1,False,Curitiba,36,27.98,50300000,2026-12-08,https://www.transfermarkt.com/coritiba-foot-ball-club/startseite/verein/776,Brazil
+7831,Brisbane Roar,Brisbane Roar,Roar,12,AUS1,False,Brisbane,26,23.9,6025000,2026-12-08,https://www.transfermarkt.com/brisbane-roar/startseite/verein/7831,Australia
+78311,Øygarden FK,Øygarden FK,ØFK,125,,False,Straume,0,0.0,,,https://www.transfermarkt.com/oeygarden-fk/startseite/verein/78311,Norway
+78435,Charlotte FC,Charlotte,CFC,184,MLS1,False,"Charlotte, North Carolina",33,26.63,46875000,2026-12-08,https://www.transfermarkt.com/charlotte-fc/startseite/verein/78435,United States
+786,AEL Limassol,AEL Limassol,AEL,188,ZYP1,False,Limassol ,29,27.4,10225000,2026-12-08,https://www.transfermarkt.com/ael-limassol/startseite/verein/786,Cyprus
+789,NK Rudar Velenje,Rudar Velenje,Rudar,155,SL2,False,Velenje,26,21.82,1330000,2026-12-08,https://www.transfermarkt.com/nk-rudar-velenje/startseite/verein/789,Slovenia
+79,VfB Stuttgart,Stuttgart,VfB,40,L1,False,Stuttgart,30,25.57,399450000,2026-12-08,https://www.transfermarkt.com/vfb-stuttgart/startseite/verein/79,Germany
+790,NK Maribor,NK Maribor,Maribo,155,SL1,False,Maribor,27,26.4,9450000,2026-12-08,https://www.transfermarkt.com/nk-maribor/startseite/verein/790,Slovenia
+79389,Union Touarga Sportif,Union Touarga,UTS,107,MAR1,False,,30,25.28,5675000,2026-12-08,https://www.transfermarkt.com/union-touarga-sportif/startseite/verein/79389,Morocco
+7945,IK Sirius,Sirius,IKS,147,SE1,False,Uppsala,31,23.3,31925000,2026-12-08,https://www.transfermarkt.com/ik-sirius/startseite/verein/7945,Sweden
+7968,Racing Strasbourg B,R. Strasbourg B,RCSA B,50,FR5E,False,Strasbourg,27,19.96,3175000,2026-12-08,https://www.transfermarkt.com/racing-strasbourg-b/startseite/verein/7968,France
+798,Excelsior Rotterdam,Excelsior,EXC,122,NL1,False,Rotterdam,26,23.61,20500000,2026-12-08,https://www.transfermarkt.com/excelsior-rotterdam/startseite/verein/798,Netherlands
+80,VfL Bochum,VfL Bochum,VfL,40,L2,False,Bochum,28,26.1,26375000,2026-12-08,https://www.transfermarkt.com/vfl-bochum/startseite/verein/80,Germany
+800,Atalanta BC,Atalanta,ABC,75,IT1,False,Bergamo,25,26.8,449050000,2026-12-08,https://www.transfermarkt.com/atalanta-bc/startseite/verein/800,Italy
+801,IFK Göteborg,IFK Göteborg,IFK,147,SE1,False,Göteborg,28,24.89,18250000,2026-12-08,https://www.transfermarkt.com/ifk-goeteborg/startseite/verein/801,Sweden
+8042,FC Inter Turku,FC Inter,Inter,49,FI1,False,Turku,29,24.96,5875000,2026-12-08,https://www.transfermarkt.com/fc-inter-turku/startseite/verein/8042,Finland
+8054,Sydney FC,Sydney FC,SFC,12,AUS1,False,Sydney,27,23.67,8275000,2026-12-08,https://www.transfermarkt.com/sydney-fc/startseite/verein/8054,Australia
+81,VfL Osnabrück,VfL Osnabrück,VfL,40,L2,False,Osnabrück,26,26.08,13000000,2026-12-08,https://www.transfermarkt.com/vfl-osnabrueck/startseite/verein/81,Germany
+8123,Worthing FC,Worthing,WFC,189,CNAT,False,"Worthing, West Sussex",24,25.61,,,https://www.transfermarkt.com/worthing-fc/startseite/verein/8123,England
+813,Columbus Crew,Columbus,CLB,184,MLS1,False,Columbus,32,27.52,61250000,2026-12-08,https://www.transfermarkt.com/columbus-crew/startseite/verein/813,United States
+81337,PSV U18,PSV U18,PSV-18,122,,False,,0,0.0,,,https://www.transfermarkt.com/psv-u18/startseite/verein/81337,Netherlands
+8152,RC Lens B,RC Lens B,Lens B,50,,False,Avion,0,0.0,,,https://www.transfermarkt.com/rc-lens-b/startseite/verein/8152,France
+8154,Stade Rennais FC B,Rennes B,SRFC B,50,FR5C,False,Rennes,21,19.48,,,https://www.transfermarkt.com/stade-rennais-fc-b/startseite/verein/8154,France
+8172,Atlético Nacional,Atl. Nacional,AN,83,COL1,False,Medellín,29,27.34,24375000,2026-12-08,https://www.transfermarkt.com/atletico-nacional/startseite/verein/8172,Colombia
+88016,Seongnam FC U18,Seongnam FC U18,,87,,False,"Seongnam, Gyeonggi",28,17.73,,,https://www.transfermarkt.com/seongnam-fc-u18/startseite/verein/88016,"Korea, South"
+8179,FC Metz B,FC Metz B,FCM B,50,FR5E,False,Metz,12,19.45,150000,2026-12-08,https://www.transfermarkt.com/fc-metz-b/startseite/verein/8179,France
+82,VfL Wolfsburg,Wolfsburg,WOB,40,L2,False,Wolfsburg,29,25.99,94800000,2026-12-08,https://www.transfermarkt.com/vfl-wolfsburg/startseite/verein/82,Germany
+826,RC Lens,Lens,RCL,50,FR1,False,Avion,29,26.7,239100000,2026-12-08,https://www.transfermarkt.com/rc-lens/startseite/verein/826,France
+828,Urawa Red Diamonds,Urawa Reds,Reds,77,JAP1,False,"Saitama, Saitama",33,26.25,15800000,2026-12-08,https://www.transfermarkt.com/urawa-red-diamonds/startseite/verein/828,Japan
+830,CA Banfield,Banfield,CAB,9,ARGC,False,Banfield,30,26.41,12050000,2026-12-08,https://www.transfermarkt.com/ca-banfield/startseite/verein/830,Argentina
+83016,FC Balti,Balti,Bălți,112,MO1N,False,Balti,20,23.56,665000,2026-12-08,https://www.transfermarkt.com/fc-balti/startseite/verein/83016,Moldova
+8305,AC Ajaccio B,AC Ajaccio B,ACA B,50,,False,Ajaccio,0,0.0,,,https://www.transfermarkt.com/ac-ajaccio-b/startseite/verein/8305,France
+83678,Metalist Kharkiv,Metalist,MKH,177,UKR2,False,Kharkiv,28,21.21,3085000,2026-12-08,https://www.transfermarkt.com/metalist-kharkiv/startseite/verein/83678,Ukraine
+840,Enosis Neon Paralimni,EN Paralimni,ENP,188,CYP2,False,Paralimni,26,25.26,475000,2026-12-08,https://www.transfermarkt.com/enosis-neon-paralimni/startseite/verein/840,Cyprus
+8445,Wellington Phoenix,Wellington,WPFC,120,AUS1,False,Wellington,24,24.0,7100000,2026-12-08,https://www.transfermarkt.com/wellington-phoenix/startseite/verein/8445,New Zealand
+8457,Shonan Bellmare,Shonan Bellmare,Bellma,77,JAP2,False,"Hiratsuka, Kanagawa",34,27.46,7825000,2026-12-08,https://www.transfermarkt.com/shonan-bellmare/startseite/verein/8457,Japan
+850,FC Wil 1900,FC Wil 1900,Wil,148,C2,False,Wil,28,23.29,5050000,2026-12-08,https://www.transfermarkt.com/fc-wil-1900/startseite/verein/850,Switzerland
+8505,Fiorentina Primavera,Fiorentina U20,Fiore,75,IJ1,False,Firenze,32,18.62,5200000,2026-12-08,https://www.transfermarkt.com/fiorentina-primavera/startseite/verein/8505,Italy
+8513,Ternana Primavera,Ternana U19,TerU19,75,,False,Terni,4,17.87,,,https://www.transfermarkt.com/ternana-primavera/startseite/verein/8513,Italy
+8516,CA Osasuna Promesas,Osasuna B,Osas.B,157,E4G2,False,Pamplona,27,20.22,1900000,2026-12-08,https://www.transfermarkt.com/ca-osasuna-promesas/startseite/verein/8516,Spain
+8517,Genoa U20,Genoa U20,Genoa,75,IJ1,False,Genova,37,18.55,7250000,2026-12-08,https://www.transfermarkt.com/genoa-u20/startseite/verein/8517,Italy
+8519,Sevilla Atlético,Sevilla Atl.,Sevill,157,E4G4,False,Sevilla,26,20.7,3625000,2026-12-08,https://www.transfermarkt.com/sevilla-atletico/startseite/verein/8519,Spain
+8524,Olympique de Marseille B,Marseille B,OM B,50,FR5G,False,Marseille,28,20.28,3000000,2026-12-08,https://www.transfermarkt.com/olympique-de-marseille-b/startseite/verein/8524,France
+85287,Macclesfield FC,Macclesfield,,189,NLN6,False,Macclesfield,28,26.03,50000,2026-12-08,https://www.transfermarkt.com/macclesfield-fc/startseite/verein/85287,England
+856,SV Mattersburg (-2020),SV Mattersburg,SVM,127,,False,Mattersburg,0,0.0,,,https://www.transfermarkt.com/sv-mattersburg-2020/startseite/verein/856,Austria
+86,SV Werder Bremen,Werder Bremen,Werder,40,L1,False,Bremen,31,25.83,124250000,2026-12-08,https://www.transfermarkt.com/sv-werder-bremen/startseite/verein/86,Germany
+865,FC Midtjylland,Midtjylland,FCM,39,DK1,False,Herning,29,25.05,79800000,2026-12-08,https://www.transfermarkt.com/fc-midtjylland/startseite/verein/865,Denmark
+87,SV Werder Bremen II,W. Bremen II,SVW 2,40,RLN3,False,Bremen,25,21.93,3175000,2026-12-08,https://www.transfermarkt.com/sv-werder-bremen-ii/startseite/verein/87,Germany
+8718,Sport Club do Recife,Sport Recife,Sport,26,BRA2,False,Recife,30,27.25,21450000,2026-12-08,https://www.transfermarkt.com/sport-club-do-recife/startseite/verein/8718,Brazil
+873,Crystal Palace,Crystal Palace,CRY,189,GB1,False,London,28,26.83,603200000,2026-12-08,https://www.transfermarkt.com/crystal-palace/startseite/verein/873,England
+8733,RC Celta Fortuna,Celta Fortuna,CeltaB,157,ES2,False,Vigo,26,21.22,12750000,2026-12-08,https://www.transfermarkt.com/rc-celta-fortuna/startseite/verein/8733,Spain
+875,Adelaide United,Adelaide United,A. Utd,12,AUS1,False,Adelaide,30,24.31,8875000,2026-12-08,https://www.transfermarkt.com/adelaide-united/startseite/verein/875,Australia
+8780,Sligo Rovers,Sligo Rovers,Sligo,72,IR1,False,"Sligo, Co Sligo",35,23.47,2700000,2026-12-08,https://www.transfermarkt.com/sligo-rovers/startseite/verein/8780,Ireland
+88141,Gwangju FC U18,Gwangju FC U18,,87,,False,,27,17.75,75000,2026-12-08,https://www.transfermarkt.com/gwangju-fc-u18/startseite/verein/88141,"Korea, South"
+8815,Bröndby IF U19,Bröndby IF U19,BIFu19,39,DKDL,False,Brøndby,23,18.1,,,https://www.transfermarkt.com/broendby-if-u19/startseite/verein/8815,Denmark
+8816,FC Dallas,Dallas,DAL,184,MLS1,False,"Frisco, Texas",35,24.81,48225000,2026-12-08,https://www.transfermarkt.com/fc-dallas/startseite/verein/8816,United States
+8817,Ajax Amsterdam U21,Ajax U21,AJA II,122,NL2,False,Amsterdam,34,19.69,33525000,2026-12-08,https://www.transfermarkt.com/ajax-amsterdam-u21/startseite/verein/8817,Netherlands
+8824,Sheffield United U21,Sheff Utd U21,SHU,189,,False,Sheffield,20,19.56,100000,2026-12-08,https://www.transfermarkt.com/sheffield-united-u21/startseite/verein/8824,England
+8851,MC Oran,MC Oran,MCO,4,ALG1,False,Oran,30,26.8,8125000,2026-12-08,https://www.transfermarkt.com/mc-oran/startseite/verein/8851,Algeria
+8880,Deportivo Alavés B,Alavés B,Ala. B,157,E4G1,False,Vitoria-Gasteiz,25,21.67,2725000,2026-12-08,https://www.transfermarkt.com/deportivo-alaves-b/startseite/verein/8880,Spain
+8889,SL Benfica U19,Benfica U19,SLB 19,136,,False,Lisboa,19,17.82,,,https://www.transfermarkt.com/sl-benfica-u19/startseite/verein/8889,Portugal
+89,1.FC Union Berlin,Union Berlin,Union,40,L1,False,Berlin,30,27.32,111975000,2026-12-08,https://www.transfermarkt.com/1-fc-union-berlin/startseite/verein/89,Germany
+8908,Carshalton Athletic,Carshalton Ath.,,189,,False,"Carshalton, London Borough of Sutton",18,26.26,,,https://www.transfermarkt.com/carshalton-athletic/startseite/verein/8908,England
+8924,Celtic Glasgow U20,Celtic U20,,190,,False,Glasgow,0,0.0,,,https://www.transfermarkt.com/celtic-glasgow-u20/startseite/verein/8924,Scotland
+8925,TSG 1899 Hoffenheim U19,Hoffenheim U19,TSG,40,19D5,False,Zuzenhausen,31,18.04,1400000,2026-12-08,https://www.transfermarkt.com/tsg-1899-hoffenheim-u19/startseite/verein/8925,Germany
+8933,Cove Rangers FC,Cove Rangers,Cove,190,SC3,False,Aberdeen,22,23.91,,,https://www.transfermarkt.com/cove-rangers-fc/startseite/verein/8933,Scotland
+897,Deportivo A Coruña,Dep. A Coruña,Depor,157,ES1,False,La Coruña,27,26.75,125000000,2026-12-08,https://www.transfermarkt.com/deportivo-a-coruna/startseite/verein/897,Spain
+8970,Frosinone Calcio,Frosinone,Frosin,75,IT1,False,Frosinone,29,25.6,113550000,2026-12-08,https://www.transfermarkt.com/frosinone-calcio/startseite/verein/8970,Italy
+8981,Bromley FC,Bromley,BRO,189,GB3,False,London Borough of Bromley ,34,26.97,5375000,2026-12-08,https://www.transfermarkt.com/bromley-fc/startseite/verein/8981,England
+8984,Sandecja Nowy Sacz,Sandecja,SNS,135,PL2L,False,Nowy Sącz,27,26.43,275000,2026-12-08,https://www.transfermarkt.com/sandecja-nowy-sacz/startseite/verein/8984,Poland
+899,Walsall FC,Walsall,WAL,189,GB4,False,Walsall,24,25.27,3925000,2026-12-08,https://www.transfermarkt.com/walsall-fc/startseite/verein/899,England
+9,Kalamata FC,Kalamata,,56,GR1,False,Kalamata,33,25.93,12075000,2026-12-08,https://www.transfermarkt.com/kalamata-fc/startseite/verein/9,Greece
+9007,Arsenal Kyiv (-2019),Arsenal Kyiv,FCAK,177,,False,Kyiv,0,0.0,,,https://www.transfermarkt.com/arsenal-kyiv-2019/startseite/verein/9007,Ukraine
+9010,FCV Dender EH,FCV Dender EH,FCVDEH,19,BE2,False,Denderleeuw,24,25.02,10200000,2026-12-08,https://www.transfermarkt.com/fcv-dender-eh/startseite/verein/9010,Belgium
+91896,Pyeongtaek Jinwee FC U18,Jinwee U18,PJFC18,87,,False,"Pyeongtaek, Gyeonggi",2,18.76,,,https://www.transfermarkt.com/pyeongtaek-jinwee-fc-u18/startseite/verein/91896,"Korea, South"
+9026,Glentoran FC,Glentoran,Glens,192,NIR1,False,Belfast,30,26.85,2910000,2026-12-08,https://www.transfermarkt.com/glentoran-fc/startseite/verein/9026,Northern Ireland
+903,Hibernian FC,Hibernian FC,Hibs,190,SC1,False,Edinburgh,28,26.67,16700000,2026-12-08,https://www.transfermarkt.com/hibernian-fc/startseite/verein/903,Scotland
+9043,Celtic FC B,Celtic B,,190,SC5L,False,Glasgow,6,19.39,100000,2026-12-08,https://www.transfermarkt.com/celtic-fc-b/startseite/verein/9043,Scotland
+9046,Kilmarnock FC U20,,,190,,False,Kilmarnock,0,0.0,,,https://www.transfermarkt.com/kilmarnock-fc-u20/startseite/verein/9046,Scotland
+9054,FC Midtjylland U19,Midtjylland U19,,39,DKDL,False,Herning,28,18.35,25000,2026-12-08,https://www.transfermarkt.com/fc-midtjylland-u19/startseite/verein/9054,Denmark
+91,Preußen Münster,Pr. Münster,SCP,40,L3,False,Münster,30,25.81,8525000,2026-12-08,https://www.transfermarkt.com/preussen-muenster/startseite/verein/91,Germany
+91119,FC New Salamis,New Salamis,,189,,False,,0,0.0,,,https://www.transfermarkt.com/fc-new-salamis/startseite/verein/91119,England
+91395,Voska Sport,Voska Sport,Voska,100,,False,Ohrid,0,0.0,,,https://www.transfermarkt.com/voska-sport/startseite/verein/91395,North Macedonia
+9165,Truro City FC,Truro City,TRU,189,NLS6,False,Truro,27,26.09,50000,2026-12-08,https://www.transfermarkt.com/truro-city-fc/startseite/verein/9165,England
+9168,Houston Dynamo FC,Houston,HOU,184,MLS1,False,"Houston, Texas",26,27.77,34350000,2026-12-08,https://www.transfermarkt.com/houston-dynamo-fc/startseite/verein/9168,United States
+9178,FC St. Gallen 1879 U21,St. Gallen U21,FCSG I,148,CHC3,False,,29,19.95,250000,2026-12-08,https://www.transfermarkt.com/fc-st-gallen-1879-u21/startseite/verein/9178,Switzerland
+91868,Olympiacos Piraeus B,Olympiacos B,OSFP,56,GRS2,False,Piraeus,32,20.75,4925000,2026-12-08,https://www.transfermarkt.com/olympiacos-piraeus-b/startseite/verein/91868,Greece
+91911,SC Farense U23,SC Farense U23,SCF 23,136,PT23,False,,34,19.89,200000,2026-12-08,https://www.transfermarkt.com/sc-farense-u23/startseite/verein/91911,Portugal
+920,Derry City,Derry City,Derry,192,IR1,False,Derry,33,25.05,3700000,2026-12-08,https://www.transfermarkt.com/derry-city/startseite/verein/920,Northern Ireland
+9202,USL Dunkerque,USL Dunkerque,USLD,50,FR2,False,Dunkerque,26,25.11,17050000,2026-12-08,https://www.transfermarkt.com/usl-dunkerque/startseite/verein/9202,France
+9211,Bohemian Football Club,Bohemians,Bohs,72,IR1,False,Dublin,29,24.84,4600000,2026-12-08,https://www.transfermarkt.com/bohemian-football-club/startseite/verein/9211,Ireland
+9241,Diósgyőri VTK,Diósgyőr,DVTK,178,UN2,False,Miskolc,32,24.25,2935000,2026-12-08,https://www.transfermarkt.com/diosgyori-vtk/startseite/verein/9241,Hungary
+92433,Luton Town U21,Luton U21,,189,,False,,16,19.58,150000,2026-12-08,https://www.transfermarkt.com/luton-town-u21/startseite/verein/92433,England
+9249,Arsenal FC U21,Arsenal U21,ARS,189,GB21,False,London,21,19.38,12575000,2026-12-08,https://www.transfermarkt.com/arsenal-fc-u21/startseite/verein/9249,England
+9250,Chelsea FC U21,Chelsea U21,CHE,189,GB21,False,London,23,18.9,9100000,2026-12-08,https://www.transfermarkt.com/chelsea-fc-u21/startseite/verein/9250,England
+9251,Manchester United U21,Man Utd U21,MUN 21,189,GB21,False,Manchester,23,19.36,8100000,2026-12-08,https://www.transfermarkt.com/manchester-united-u21/startseite/verein/9251,England
+9252,Liverpool FC U21,Liverpool U21,LIV,189,GB21,False,Liverpool,28,20.62,4875000,2026-12-08,https://www.transfermarkt.com/liverpool-fc-u21/startseite/verein/9252,England
+9253,Newcastle United U21,Newcastle U21,NEW,189,GB21,False,Newcastle upon Tyne,20,19.61,2350000,2026-12-08,https://www.transfermarkt.com/newcastle-united-u21/startseite/verein/9253,England
+9254,Tottenham Hotspur U21,Tottenham U21,TOT,189,GB21,False,London,26,20.18,9800000,2026-12-08,https://www.transfermarkt.com/tottenham-hotspur-u21/startseite/verein/9254,England
+9256,Middlesbrough FC U21,Boro U21,MID,189,GB21,False,Middlesbrough,20,19.82,135000,2026-12-08,https://www.transfermarkt.com/middlesbrough-fc-u21/startseite/verein/9256,England
+9258,Blackburn Rovers U21,Blackburn U21,Rovers,189,GB21,False,"Blackburn, Lancashire",19,19.93,750000,2026-12-08,https://www.transfermarkt.com/blackburn-rovers-u21/startseite/verein/9258,England
+9259,Bolton Wanderers B,Bolton B,BOL,189,,False,Bolton,12,21.23,,,https://www.transfermarkt.com/bolton-wanderers-b/startseite/verein/9259,England
+9260,Charlton Athletic U21,Charlton U21,,189,,False,"Charlton, London",23,18.98,150000,2026-12-08,https://www.transfermarkt.com/charlton-athletic-u21/startseite/verein/9260,England
+9261,Everton FC U21,Everton U21,EVE,189,GB21,False,Liverpool,18,20.09,275000,2026-12-08,https://www.transfermarkt.com/everton-fc-u21/startseite/verein/9261,England
+9262,Fulham FC U21,Fulham U21,FUL,189,GB21,False,London,16,19.94,200000,2026-12-08,https://www.transfermarkt.com/fulham-fc-u21/startseite/verein/9262,England
+9264,Sunderland AFC U21,Sunderland U21,SUN,189,GB21,False,Sunderland,16,19.7,850000,2026-12-08,https://www.transfermarkt.com/sunderland-afc-u21/startseite/verein/9264,England
+9265,Manchester City U21,Man City U21,MCI,189,GB21,False,Manchester,22,19.37,7700000,2026-12-08,https://www.transfermarkt.com/manchester-city-u21/startseite/verein/9265,England
+9267,West Ham United U21,West Ham U21,WHU,189,GB21,False,London,16,19.56,100000,2026-12-08,https://www.transfermarkt.com/west-ham-united-u21/startseite/verein/9267,England
+9268,Wigan Athletic U21,Wigan U21,WIG,189,,False,Wigan,9,20.17,,,https://www.transfermarkt.com/wigan-athletic-u21/startseite/verein/9268,England
+931,Fulham FC,Fulham,FUL,189,GB1,False,London,26,26.97,418600000,2026-12-08,https://www.transfermarkt.com/fulham-fc/startseite/verein/931,England
+932,Lokomotiv Moscow,Loko Moscow,Loko,141,RU1,False,Moskau,28,25.9,71600000,2026-12-08,https://www.transfermarkt.com/lokomotiv-moscow/startseite/verein/932,Russia
+9371,Toulouse FC B,Toulouse B,TFC B,50,FR5A,False,,33,19.48,,,https://www.transfermarkt.com/toulouse-fc-b/startseite/verein/9371,France
+938,FC Thun,Thun,Thun,148,C1,False,Thun,30,24.52,19700000,2026-12-08,https://www.transfermarkt.com/fc-thun/startseite/verein/938,Switzerland
+940,Celta de Vigo,Celta,Celta,157,ES1,False,Vigo,26,26.98,180300000,2026-12-08,https://www.transfermarkt.com/celta-de-vigo/startseite/verein/940,Spain
+94192,Dubai City FC,Dubai City FC,,183,UAE2,False,"Business Bay, Dubai",35,26.37,225000,2026-12-08,https://www.transfermarkt.com/dubai-city-fc/startseite/verein/94192,United Arab Emirates
+943,Yokohama FC,Yokohama FC,YFC,77,JAP2,False,"Yokohama, Kanagawa",34,24.61,7825000,2026-12-08,https://www.transfermarkt.com/yokohama-fc/startseite/verein/943,Japan
+94560,Vancouver FC,Vancouver FC,VFC,80,CDN1,False,,24,26.0,2900000,2026-12-08,https://www.transfermarkt.com/vancouver-fc/startseite/verein/94560,Canada
+9463,Ilkeston Town (- 2010),Ilkeston Town,,189,,False,,0,0.0,,,https://www.transfermarkt.com/ilkeston-town-2010/startseite/verein/9463,England
+947,Boldklubben af 1893,B.93,B.93,39,DK3O,False,København Ø.,27,25.21,,,https://www.transfermarkt.com/boldklubben-af-1893/startseite/verein/947,Denmark
+95,KFC Uerdingen 05,KFC Uerdingen,KFC,40,OLNI,False,Krefeld,26,24.29,,,https://www.transfermarkt.com/kfc-uerdingen-05/startseite/verein/95,Germany
+9540,Santos FC U20,Santos U20,SFC,26,,False,Santos,41,19.48,5500000,2026-12-08,https://www.transfermarkt.com/santos-fc-u20/startseite/verein/9540,Brazil
+9597,Avispa Fukuoka,Avispa Fukuoka,Avispa,77,JAP1,False,"Fukuoka, Fukuoka",39,26.55,11675000,2026-12-08,https://www.transfermarkt.com/avispa-fukuoka/startseite/verein/9597,Japan
+9598,Kawasaki Frontale,Kawasaki Front.,Fronta,77,JAP1,False,"Kawasaki, Kanagawa",39,26.17,20550000,2026-12-08,https://www.transfermarkt.com/kawasaki-frontale/startseite/verein/9598,Japan
+9614,Östersunds FK,Östersund,ÖFK,147,SE2,False,Östersund,26,25.32,6195000,2026-12-08,https://www.transfermarkt.com/oestersunds-fk/startseite/verein/9614,Sweden
+9789,IFK Lidingö,IFK Lidingö,IFKL,147,,False,Lidingö,31,25.57,,,https://www.transfermarkt.com/ifk-lidingoe/startseite/verein/9789,Sweden
+964,Zenit St. Petersburg,Zenit S-Pb,Zenit,141,RU1,False,Sankt Petersburg,25,26.19,177500000,2026-12-08,https://www.transfermarkt.com/zenit-st-petersburg/startseite/verein/964,Russia
+9641,GNK Dinamo Zagreb U19,Din. Zagreb U19,,37,,False,Zagreb,23,17.93,,,https://www.transfermarkt.com/gnk-dinamo-zagreb-u19/startseite/verein/9641,Croatia
+9644,Raków Częstochowa,Raków,Raków,135,PL1,False,Częstochowa,31,24.3,31150000,2026-12-08,https://www.transfermarkt.com/rakow-czestochowa/startseite/verein/9644,Poland
+9668,AS Monaco U21,Monaco U21,ASM 21,113,,False,Monaco,26,19.09,1850000,2026-12-08,https://www.transfermarkt.com/as-monaco-u21/startseite/verein/9668,Monaco
+968,KVC Westerlo,Westerlo,KVCWes,19,BE1,False,Westerlo,31,22.99,50950000,2026-12-08,https://www.transfermarkt.com/kvc-westerlo/startseite/verein/968,Belgium
+9681,AS Verbroedering Geel,ASV Geel,Geel,19,BE5B,False,Geel,25,26.5,,,https://www.transfermarkt.com/as-verbroedering-geel/startseite/verein/9681,Belgium
+969,Montpellier HSC,Montpellier,MHSC,50,FR2,False,Montpellier,28,23.54,51900000,2026-12-08,https://www.transfermarkt.com/montpellier-hsc/startseite/verein/969,France
+970,Perth Glory,Perth Glory,Perth,12,AUS1,False,Perth,28,24.3,8150000,2026-12-08,https://www.transfermarkt.com/perth-glory/startseite/verein/970,Australia
+9715,PSV Eindhoven U21,PSV U21,PSV II,122,NL2,False,Eindhoven,29,19.32,15450000,2026-12-08,https://www.transfermarkt.com/psv-eindhoven-u21/startseite/verein/9715,Netherlands
+972,Yeovil Town FC,Yeovil Town,YEO,189,CNAT,False,Yeovil,24,24.6,225000,2026-12-08,https://www.transfermarkt.com/yeovil-town-fc/startseite/verein/972,England
+978,Clube de Regatas Vasco da Gama,Vasco da Gama,Vasco,26,BRA1,False,Rio de Janeiro,37,26.4,151050000,2026-12-08,https://www.transfermarkt.com/clube-de-regatas-vasco-da-gama/startseite/verein/978,Brazil
+979,Moreirense FC,Moreirense ,MFC,136,PO1,False,Moreira de Cónegos - Guimarães,27,23.57,28150000,2026-12-08,https://www.transfermarkt.com/moreirense-fc/startseite/verein/979,Portugal
+982,CD Nacional,Nacional,CDN,136,PO1,False,Funchal,32,24.53,21750000,2026-12-08,https://www.transfermarkt.com/cd-nacional/startseite/verein/982,Portugal
+9829,Southport FC,Southport,SPT,189,NLN6,False,Southport,29,26.1,75000,2026-12-08,https://www.transfermarkt.com/southport-fc/startseite/verein/9829,England
+983,TSG 1899 Hoffenheim II,Hoffenheim II,1899 2,40,L3,False,Zuzenhausen,34,21.39,17475000,2026-12-08,https://www.transfermarkt.com/tsg-1899-hoffenheim-ii/startseite/verein/983,Germany
+984,West Bromwich Albion,West Brom,WBA,189,GB2,False,"West Bromwich, West Mids.",23,25.43,92250000,2026-12-08,https://www.transfermarkt.com/west-bromwich-albion/startseite/verein/984,England
+9840,Al-Shabab FC,Al-Shabab,Shabab,146,SA1,False,Riyadh,28,27.69,45000000,2026-12-08,https://www.transfermarkt.com/al-shabab-fc/startseite/verein/9840,Saudi Arabia
+9844,FC Porto U19,FC Porto U19,,136,,False,Porto,31,18.24,,,https://www.transfermarkt.com/fc-porto-u19/startseite/verein/9844,Portugal
+985,Manchester United,Man United,MUN,189,GB1,False,Manchester,29,26.43,928800000,2026-12-08,https://www.transfermarkt.com/manchester-united/startseite/verein/985,England
+9855,LDU Quito,LDU Quito,LDU,44,EC1N,False,Quito,30,28.13,21025000,2026-12-08,https://www.transfermarkt.com/ldu-quito/startseite/verein/9855,Ecuador
+986,Cambridge United,Cambridge Utd.,CAM,189,GB3,False,Cambridge,24,26.02,6575000,2026-12-08,https://www.transfermarkt.com/cambridge-united/startseite/verein/986,England
+987,Motherwell FC,Motherwell FC,M'well,190,SC1,False,Motherwell,27,25.52,15100000,2026-12-08,https://www.transfermarkt.com/motherwell-fc/startseite/verein/987,Scotland
+9875,Club Libertad Asunción,Libertad,,132,PR1C,False,Asunción,31,26.32,20875000,2026-12-08,https://www.transfermarkt.com/club-libertad-asuncion/startseite/verein/9875,Paraguay
+988,Oxford United,Oxford United,OXF,189,GB3,False,Oxford,27,25.74,16750000,2026-12-08,https://www.transfermarkt.com/oxford-united/startseite/verein/988,England
+989,AFC Bournemouth,Bournemouth,BOU,189,GB1,False,Bournemouth,28,25.97,624200000,2026-12-08,https://www.transfermarkt.com/afc-bournemouth/startseite/verein/989,England
+9899,Real Sociedad B,Real Sociedad B,Sanse,157,ES2,False,Donostia-San Sebastián (Gipuzkoa),25,21.64,22250000,2026-12-08,https://www.transfermarkt.com/real-sociedad-b/startseite/verein/9899,Spain
+990,Coventry City,Coventry,COV,189,GB1,False,Coventry,29,27.3,322700000,2026-12-08,https://www.transfermarkt.com/coventry-city/startseite/verein/990,England
+991,Milton Keynes Dons,MK Dons,MKD,189,GB3,False,Milton Keynes ,26,28.55,13175000,2026-12-08,https://www.transfermarkt.com/milton-keynes-dons/startseite/verein/991,England
+995,FC Nantes,FC Nantes,FCN,50,FR2,False,La Chapelle-sur-Erdre,27,26.18,52450000,2026-12-08,https://www.transfermarkt.com/fc-nantes/startseite/verein/995,France
+9955,West Ham United U18,West Ham U18,WHU,189,GB18,False,London,25,17.42,,,https://www.transfermarkt.com/west-ham-united-u18/startseite/verein/9955,England
+9987,Ullensaker/Kisa IL,Ullensaker/Kisa,,125,NO32,False,Jessheim,25,23.45,100000,2026-12-08,https://www.transfermarkt.com/ullensaker-kisa-il/startseite/verein/9987,Norway

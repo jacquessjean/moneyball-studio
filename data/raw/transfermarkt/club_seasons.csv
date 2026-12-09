@@ -1,0 +1,148 @@
+competition_id,season,club_id,club_name,squad_size,average_age,foreigners_number,total_market_value_eur,competition_name
+GB1,2026,281,Manchester City,24,25.7,17,1500000000,Premier League
+GB1,2026,11,Arsenal FC,24,26.7,16,1380000000,Premier League
+GB1,2026,631,Chelsea FC,28,24.6,18,1150000000,Premier League
+GB1,2026,31,Liverpool FC,31,25.6,23,1090000000,Premier League
+GB1,2026,985,Manchester United,29,26.4,20,928800000,Premier League
+GB1,2026,148,Tottenham Hotspur,29,26.5,22,840000000,Premier League
+GB1,2026,762,Newcastle United,25,26.3,15,712100000,Premier League
+GB1,2026,1237,Brighton & Hove Albion,30,25.4,27,700000000,Premier League
+GB1,2026,1148,Brentford FC,29,25.3,24,633800000,Premier League
+GB1,2026,405,Aston Villa,28,26.3,21,633700000,Premier League
+GB1,2026,989,AFC Bournemouth,28,26.0,21,624200000,Premier League
+GB1,2026,873,Crystal Palace,28,26.8,20,603200000,Premier League
+GB1,2026,703,Nottingham Forest,24,27.3,19,554000000,Premier League
+GB1,2026,289,Sunderland AFC,29,26.1,24,458580000,Premier League
+GB1,2026,399,Leeds United,24,27.6,18,453550000,Premier League
+GB1,2026,29,Everton FC,22,26.7,10,436800000,Premier League
+GB1,2026,931,Fulham FC,26,27.0,22,418600000,Premier League
+GB1,2026,677,Ipswich Town,28,27.4,19,380750000,Premier League
+GB1,2026,990,Coventry City,29,27.3,17,322700000,Premier League
+GB1,2026,3008,Hull City,33,26.3,20,295300000,Premier League
+GB2,2026,379,West Ham United,28,25.5,18,240850000,Championship
+GB2,2026,543,Wolverhampton Wanderers,29,26.8,23,231380000,Championship
+GB2,2026,641,Middlesbrough FC,28,26.2,17,185850000,Championship
+GB2,2026,180,Southampton FC,28,26.3,13,148800000,Championship
+GB2,2026,1132,Burnley FC,34,27.1,26,121600000,Championship
+GB2,2026,512,Stoke City,28,26.5,19,120700000,Championship
+GB2,2026,337,Birmingham City,26,27.0,15,114250000,Championship
+GB2,2026,350,Sheffield United,26,27.4,12,114000000,Championship
+GB2,2026,2288,Swansea City,27,26.1,21,113300000,Championship
+GB2,2026,1123,Norwich City,30,24.6,20,112430000,Championship
+GB2,2026,1112,Wrexham AFC,28,27.9,9,95980000,Championship
+GB2,2026,984,West Bromwich Albion,23,25.4,16,92250000,Championship
+GB2,2026,1010,Watford FC,30,25.4,24,91150000,Championship
+GB2,2026,1028,Millwall FC,30,25.9,15,85830000,Championship
+GB2,2026,1039,Queens Park Rangers,28,24.9,22,75150000,Championship
+GB2,2026,698,Bristol City,26,26.3,11,74000000,Championship
+GB2,2026,22,Derby County,31,28.7,16,64300000,Championship
+GB2,2026,466,Preston North End,28,26.4,14,51550000,Championship
+GB2,2026,164,Blackburn Rovers,28,26.4,16,50450000,Championship
+GB2,2026,1020,Portsmouth FC,33,25.5,17,45730000,Championship
+GB2,2026,358,Charlton Athletic,31,26.0,16,44130000,Championship
+GB2,2026,603,Cardiff City,25,25.0,17,42200000,Championship
+GB2,2026,355,Bolton Wanderers,26,26.4,16,37600000,Championship
+GB2,2026,1198,Lincoln City,28,26.2,14,29630000,Championship
+GB3,2026,1003,Leicester City,28,25.9,14,57150000,League One
+GB3,2026,1031,Luton Town,26,26.5,14,21630000,League One
+GB3,2026,1035,Sheffield Wednesday,28,26.7,15,20850000,League One
+GB3,2026,1110,Huddersfield Town,27,27.1,13,18080000,League One
+GB3,2026,988,Oxford United,27,25.7,14,16750000,League One
+GB3,2026,1150,Leyton Orient,33,24.3,16,16270000,League One
+GB3,2026,991,Milton Keynes Dons,26,28.5,5,13180000,League One
+GB3,2026,1032,Reading FC,25,26.6,12,12380000,League One
+GB3,2026,2262,Plymouth Argyle,23,26.1,11,12230000,League One
+GB3,2026,1071,Wigan Athletic,29,24.3,8,12230000,League One
+GB3,2026,1181,Blackpool FC,25,27.2,9,11380000,League One
+GB3,2026,1027,Bradford City,26,27.4,6,11180000,League One
+GB3,2026,2805,Wycombe Wanderers,27,27.8,13,10450000,League One
+GB3,2026,1098,Stockport County,26,25.8,9,9530000,League One
+GB3,2026,3684,Stevenage FC,26,26.0,12,8430000,League One
+GB3,2026,1045,Notts County,30,26.1,17,8400000,League One
+GB3,2026,349,Barnsley FC,28,23.3,17,7950000,League One
+GB3,2026,1072,Peterborough United,29,23.3,12,7700000,League One
+GB3,2026,2963,Burton Albion,24,24.6,12,7480000,League One
+GB3,2026,2454,Doncaster Rovers,27,27.1,10,6980000,League One
+GB3,2026,3820,Mansfield Town,25,30.0,10,6900000,League One
+GB3,2026,986,Cambridge United,24,26.0,12,6580000,League One
+GB3,2026,3884,AFC Wimbledon,27,26.2,7,6350000,League One
+GB3,2026,8981,Bromley FC,34,27.0,12,5380000,League One
+GB4,2026,34888,Salford City,29,27.6,12,7780000,League Two
+GB4,2026,1211,Port Vale FC,27,26.6,9,6950000,League Two
+GB4,2026,1219,Chesterfield FC,29,25.6,11,6300000,League Two
+GB4,2026,1194,Rotherham United,27,25.1,13,5100000,League Two
+GB4,2026,2455,Bristol Rovers,26,26.1,11,4970000,League Two
+GB4,2026,1042,Crewe Alexandra,23,25.0,8,4450000,League Two
+GB4,2026,1302,Northampton Town,28,26.3,11,4400000,League Two
+GB4,2026,352,Swindon Town,31,26.3,10,4400000,League Two
+GB4,2026,2804,Barnet FC,23,26.2,7,4280000,League Two
+GB4,2026,1060,Colchester United,24,26.1,6,4220000,League Two
+GB4,2026,1034,Grimsby Town,30,24.7,9,4220000,League Two
+GB4,2026,1088,Rochdale AFC,31,27.1,5,4220000,League Two
+GB4,2026,3716,Newport County,29,25.7,17,4180000,League Two
+GB4,2026,3054,Shrewsbury Town,23,25.0,5,4180000,League Two
+GB4,2026,2814,Gillingham FC,31,25.8,9,3980000,League Two
+GB4,2026,899,Walsall FC,24,25.3,10,3930000,League Two
+GB4,2026,6699,Exeter City,28,24.2,10,3880000,League Two
+GB4,2026,1074,Tranmere Rovers,28,27.1,7,3880000,League Two
+GB4,2026,3537,Crawley Town,29,25.3,11,3610000,League Two
+GB4,2026,3688,Accrington Stanley,27,26.7,8,3580000,League Two
+GB4,2026,3371,Cheltenham Town,23,26.5,8,3300000,League Two
+GB4,2026,11177,Fleetwood Town,28,24.5,12,3280000,League Two
+GB4,2026,1252,York City,25,26.7,1,2830000,League Two
+GB4,2026,1078,Oldham Athletic,25,27.1,10,2800000,League Two
+CNAT,2026,3455,Forest Green Rovers ,31,25.4,15,,National League
+CNAT,2026,3456,Gateshead FC,27,23.8,6,,National League
+CNAT,2026,2796,Woking FC,28,26.3,9,,National League
+CNAT,2026,10391,Eastleigh FC,25,26.4,6,,National League
+CNAT,2026,1220,Carlisle United,30,26.2,8,,National League
+CNAT,2026,2793,Southend United,24,25.2,7,,National League
+CNAT,2026,6168,Barrow AFC,28,25.3,10,,National League
+CNAT,2026,3717,Aldershot Town,24,24.9,7,,National League
+CNAT,2026,3489,Boston United,23,25.2,6,,National League
+CNAT,2026,3868,Hornchurch FC,29,27.3,6,,National League
+CNAT,2026,3867,Boreham Wood FC,22,26.7,4,,National League
+CNAT,2026,972,Yeovil Town FC,24,24.6,4,,National League
+CNAT,2026,1127,FC Halifax Town,23,23.6,5,,National League
+CNAT,2026,2962,Altrincham FC,34,26.2,6,,National League
+CNAT,2026,2577,Hartlepool United,28,25.1,4,,National League
+CNAT,2026,12020,Harrogate Town,25,27.0,3,,National League
+CNAT,2026,22672,AFC Fylde,25,25.1,5,,National League
+CNAT,2026,1195,Kidderminster Harriers,27,25.0,4,,National League
+CNAT,2026,3539,Tamworth FC,28,26.4,5,,National League
+CNAT,2026,4117,Wealdstone FC,24,25.5,4,,National League
+CNAT,2026,12335,Solihull Moors,25,26.1,7,,National League
+CNAT,2026,2964,Scunthorpe United,26,26.8,5,,National League
+CNAT,2026,3052,Sutton United,22,25.2,6,,National League
+CNAT,2026,8123,Worthing FC,24,25.6,8,,National League
+GB21,2026,9249,Arsenal FC U21,21,19.4,7,,Premier League 2
+GB21,2026,9254,Tottenham Hotspur U21,26,20.2,8,,Premier League 2
+GB21,2026,9250,Chelsea FC U21,23,18.9,6,,Premier League 2
+GB21,2026,9251,Manchester United U21,23,19.4,10,,Premier League 2
+GB21,2026,9265,Manchester City U21,22,19.4,5,,Premier League 2
+GB21,2026,9252,Liverpool FC U21,28,20.6,6,,Premier League 2
+GB21,2026,6945,Crystal Palace U21,21,19.6,6,,Premier League 2
+GB21,2026,9253,Newcastle United U21,20,19.6,10,,Premier League 2
+GB21,2026,12124,Aston Villa U21,21,19.5,6,,Premier League 2
+GB21,2026,38967,AFC Bournemouth U21,16,19.8,5,,Premier League 2
+GB21,2026,9264,Sunderland AFC U21,16,19.7,5,,Premier League 2
+GB21,2026,9258,Blackburn Rovers U21,19,19.9,3,,Premier League 2
+GB21,2026,24214,Burnley FC U21,23,20.5,8,,Premier League 2
+GB21,2026,24226,Wolverhampton Wanderers U21,20,19.8,10,,Premier League 2
+GB21,2026,36546,Southampton FC U21,21,20.2,5,,Premier League 2
+GB21,2026,39336,Brighton & Hove Albion U21,26,19.8,8,,Premier League 2
+GB21,2026,29990,West Bromwich Albion U21,18,19.3,3,,Premier League 2
+GB21,2026,38588,Nottingham Forest U21,17,20.1,6,,Premier League 2
+GB21,2026,24219,Stoke City U21,27,20.2,9,,Premier League 2
+GB21,2026,9261,Everton FC U21,18,20.1,8,,Premier League 2
+GB21,2026,33614,Norwich City U21,22,19.5,9,,Premier League 2
+GB21,2026,9262,Fulham FC U21,16,19.9,7,,Premier League 2
+GB21,2026,20116,Leeds United U21,20,20.4,7,,Premier League 2
+GB21,2026,9256,Middlesbrough FC U21,20,19.8,4,,Premier League 2
+GB21,2026,9267,West Ham United U21,16,19.6,3,,Premier League 2
+GB21,2026,26117,Ipswich Town U21,24,19.7,9,,Premier League 2
+GB21,2026,24212,Birmingham City U21,15,19.4,3,,Premier League 2
+GB21,2026,46959,FC Brentford U21,22,19.7,8,,Premier League 2
+GB21,2026,39337,Derby County U21,27,19.6,8,,Premier League 2
+GB21,2026,39341,Leicester City U21,16,19.6,5,,Premier League 2
+GB21,2026,36123,Reading FC U21,20,19.7,3,,Premier League 2

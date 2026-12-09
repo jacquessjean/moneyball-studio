@@ -29,9 +29,6 @@ POSITION_MAP = {
     "Striker": "ST",
 }
 
-os.environ["KAGGLE_USERNAME"] = "jacquessjeann"
-os.environ["KAGGLE_KEY"] = "KGAT_9aa93aefd03c5492ac8231cf8e479cee"
-
 with open(os.path.join('data', 'raw', 'total', 'fotmob_leagues.csv'), 'r') as f:
     reader = csv.reader(f)
     next(reader)
@@ -282,61 +279,53 @@ def get_all_players_ids():
     return df
 
 
+TRANSFERMARKT_DIR = os.path.join('data', 'raw', 'transfermarkt')
+
+
+# Leagues and clubs come from the Kaggle Transfermarkt dataset (more complete club coverage);
+# players and market values come from the local export in TRANSFERMARKT_DIR.
+# Kaggle credentials: set KAGGLE_USERNAME / KAGGLE_KEY env vars or use ~/.kaggle/kaggle.json.
+KAGGLE_TRANSFERMARKT_DATASET = "kberkek00/transfermarkt-datas"
+
+
 def get_transfermarkt_league_ids():
     """
         Load league IDs from the Transfermarkt dataset on Kaggle.
-        Loaded data format:
-            'competition_id'
-            'competition'
-            'competition_url'
-            'country_id'
-            'country'
-            'area_id'
-            'area'
-            'flag_url'
-            'competition_list_url'
         Output:
-            dataframe with columns 'competition_id' and 'competition'
+            dataframe with columns 'competition_id', 'competition' and 'country'
     """
     print("Loading league_ids from Kaggle dataset...")
-    df = kagglehub.dataset_load( 
+    df = kagglehub.dataset_load(
         KaggleDatasetAdapter.PANDAS,
-        "kberkek00/transfermarkt-datas",
+        KAGGLE_TRANSFERMARKT_DATASET,
         "TransferMarkt/competition_list.csv"
     )
-    df = df[['competition_id', 'competition', 'country']]
-    return df
+    return df[['competition_id', 'competition', 'country']]
 
 def get_transfermarkt_club_ids():
     """
         Load club IDs from the Transfermarkt dataset on Kaggle.
-        Loaded data format:
-            'team_id'
-            'team' 
-            'team_url' 
-            'competition_id' 
-            'competition'
         Output:
-            dataframe with columns 'team_id' and 'team'
+            dataframe with columns 'competition_id', 'team_id' and 'team'
     """
     print("Loading club_ids from Kaggle dataset...")
-    df = kagglehub.dataset_load( 
-        KaggleDatasetAdapter.PANDAS,
-        "kberkek00/transfermarkt-datas",
-        "TransferMarkt/team.csv"
-    )
-    df = df[['competition_id', 'team_id', 'team']]
-    return df
-
-def get_transfermarkt_player_ids():
-    print("Loading player_ids from Kaggle dataset...")
     df = kagglehub.dataset_load(
         KaggleDatasetAdapter.PANDAS,
-        "kberkek00/transfermarkt-datas",
-        "TransferMarkt/player_list.csv"
+        KAGGLE_TRANSFERMARKT_DATASET,
+        "TransferMarkt/team.csv"
     )
-    df = df[['team_id', 'tmid', 'player']]
-    return df
+    return df[['competition_id', 'team_id', 'team']]
+
+def get_transfermarkt_player_ids():
+    """
+        Load player IDs from the local Transfermarkt export (data/raw/transfermarkt/players.csv).
+        Output:
+            dataframe with columns 'team_id', 'tmid' and 'player'
+    """
+    print("Loading player_ids from local Transfermarkt export...")
+    df = pd.read_csv(os.path.join(TRANSFERMARKT_DIR, 'players.csv'))
+    df = df.rename(columns={'current_club_id': 'team_id', 'player_id': 'tmid', 'name': 'player'})
+    return df[['team_id', 'tmid', 'player']]
 
 def merge_leagues():
     """
@@ -527,6 +516,7 @@ def merge_clubs():
 
     tm_to_fotmob_mapping.to_csv(os.path.join('data', 'raw', 'mapped_clubs.csv'), index=False)
     return tm_to_fotmob_mapping
+
 
 EQUIVALENT_NAMES = {
     "Daniel": ["Dan", "Danny", "Dani"],
@@ -886,81 +876,66 @@ def merge_players():
     return tm_to_fotmob_mapping
 
 
-def get_player_price(tm_id: int = 937958):
-    url = f"https://tmapi.transfermarkt.technology/players?ids[]={tm_id}"
-    headers = {
-        "accept": "*/*",
-        "accept-encoding": "gzip, deflate, br",
-        "accept-language": "en-US,en;q=0.9",
-        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-    }
+# Live Transfermarkt API price lookup, replaced by the local export in get_all_players_prices().
+# def get_player_price(tm_id: int = 937958):
+#     url = f"https://tmapi.transfermarkt.technology/players?ids[]={tm_id}"
+#     headers = {
+#         "accept": "*/*",
+#         "accept-encoding": "gzip, deflate, br",
+#         "accept-language": "en-US,en;q=0.9",
+#         "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+#     }
 
-    print(f"Connecting to user-facing endpoint: {url}")
-    response = requests.get(url, headers=headers)
-    if response.status_code != 200:
-        print(f"Error fetching player price for ID {tm_id}")
-        return None
-    json = response.json()
-    try:
-        value = json['data'][0]['marketValueDetails']['current']['value']
-    except (KeyError, IndexError):
-        print(f"Error extracting player price for ID {tm_id}")
-        return None
-    return value
+#     print(f"Connecting to user-facing endpoint: {url}")
+#     response = requests.get(url, headers=headers)
+#     if response.status_code != 200:
+#         print(f"Error fetching player price for ID {tm_id}")
+#         return None
+#     json = response.json()
+#     try:
+#         value = json['data'][0]['marketValueDetails']['current']['value']
+#     except (KeyError, IndexError):
+#         print(f"Error extracting player price for ID {tm_id}")
+#         return None
+#     return value
 
-def _get_single_player_price(player_data):
-    player_id, tm_id = player_data
-    try:
-        price = get_player_price(tm_id)
-        print(price)
-        if price is None:
-            print(f"Failed: {player_id} (ID: {tm_id}) - No data returned.")
-        return player_id, price
-    except Exception as e:
-        print(f"Error: {player_id} (ID: {tm_id}) - {e}")
-        return None
-    
+# def _get_single_player_price(player_data):
+#     player_id, tm_id = player_data
+#     try:
+#         price = get_player_price(tm_id)
+#         print(price)
+#         if price is None:
+#             print(f"Failed: {player_id} (ID: {tm_id}) - No data returned.")
+#         return player_id, price
+#     except Exception as e:
+#         print(f"Error: {player_id} (ID: {tm_id}) - {e}")
+#         return None
+
+
 def get_all_players_prices():
-    fotmob_df = pd.read_csv(os.path.join('data', 'raw', 'mapped_players.csv'))
-    players_list = [(row['fotmob_player_id'], row['tm_player_id']) for _, row in fotmob_df.iterrows() if pd.notnull(row['tm_player_id'])]
+    """
+        Look up each mapped player's current market value in the local Transfermarkt export
+        (data/raw/transfermarkt/players.csv) via the FotMob -> Transfermarkt player mapping.
+        Only confidently matched players (status 'matched' or 'nickname') get a value.
+        Output: data/raw/transfermarkt_players_values.csv with columns player_id (FotMob ID), transfermarkt_value
+    """
+    mapped_df = pd.read_csv(os.path.join('data', 'raw', 'mapped_players.csv'))
+    mapped_df = mapped_df[mapped_df['tm_player_id'].notna()]
+    if 'status' in mapped_df.columns:
+        mapped_df = mapped_df[mapped_df['status'].isin(['matched', 'nickname'])]
+
+    df_tm = pd.read_csv(os.path.join(TRANSFERMARKT_DIR, 'players.csv'), usecols=['player_id', 'market_value_in_eur'])
+    tm_values = dict(zip(df_tm['player_id'], df_tm['market_value_in_eur']))
+
+    out_df = pd.DataFrame({
+        'player_id': mapped_df['fotmob_player_id'].astype(int),
+        'transfermarkt_value': mapped_df['tm_player_id'].astype(int).map(tm_values),
+    }).drop_duplicates(subset=['player_id'], keep='first')
+
     out_file_path = os.path.join('data', 'raw', 'transfermarkt_players_values.csv')
-
-    processed_ids = set()
-    if os.path.exists(out_file_path):
-        try:
-            existing_df = pd.read_csv(out_file_path, usecols=['player_id'])
-            processed_ids = set(existing_df['player_id'].dropna().astype(int))
-            print(f"Found {len(processed_ids)} already processed players. Skipping them...")
-        except Exception as e:
-            print(f"Could not read existing CSV for resume check: {e}")
-
-    players_to_fetch = [p for p in players_list if p[0] not in processed_ids]
-
-    if not players_to_fetch:
-        print("All players have already been processed!")
-        return pd.read_csv(out_file_path)
-    
-    max_workers = 10
-    print(f"Starting parallel fetch for {len(players_to_fetch)} players with {max_workers} threads...")
-
-    with ThreadPoolExecutor(max_workers=max_workers) as executor:
-        future_to_player = {executor.submit(_get_single_player_price, p): p for p in players_to_fetch}
-
-        for future in as_completed(future_to_player):
-            result = future.result()
-            if result is not None:
-                player_id, price = result
-                write_header = not os.path.exists(out_file_path)
-                pd.DataFrame([[player_id, price]], columns=['player_id', 'transfermarkt_value']).to_csv(
-                    out_file_path,
-                    mode='a',
-                    header=write_header,
-                    index=False
-                )
-                print(f"Saved: FotMob ID: {player_id}, Price: {price}")
-
-    print("\nScraping complete!")
-    return pd.read_csv(out_file_path)
+    out_df.to_csv(out_file_path, index=False)
+    print(f"Saved {out_df['transfermarkt_value'].notna().sum()}/{len(out_df)} player values to {out_file_path}")
+    return out_df
 
 
 def get_player_info(fotmob_id: int = 292462):

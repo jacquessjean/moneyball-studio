@@ -6,3 +6,4 @@ ScraperFC==4.5.0
 scikit-learn
 psycopg2-binary
 numpy
+kagglehub[pandas-datasets]

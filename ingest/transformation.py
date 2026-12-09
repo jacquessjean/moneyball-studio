@@ -274,7 +274,7 @@ def scale_features():
     # creative_df = df[df['main_role'] == 'Creative Attacker'].copy()
     # X = creative_df[['sot_per_90_z', 'xa_per_90_z', 'succ_crosses_per_90_z', 'succ_dribbles_per_90_z', 'tackles_per_90_z']]
 
-    return
+    # return
     # ======================================================================================================================================
 
     # PCA for dimensionality reduction to 17 dimensions (to remove overlap and redundancy in features)

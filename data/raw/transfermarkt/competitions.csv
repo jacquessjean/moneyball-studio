@@ -1,0 +1,7 @@
+competition_id,name,country_id,current_season,is_tournament,total_market_value_eur,url,country_name
+GB1,Premier League,189,2026,False,14111375000,https://www.transfermarkt.com/premier-league/startseite/wettbewerb/GB1,England
+GB2,Championship,189,2026,False,2383075000,https://www.transfermarkt.com/championship/startseite/wettbewerb/GB2,England
+GB3,League One,189,2026,False,315375000,https://www.transfermarkt.com/league-one/startseite/wettbewerb/GB3,England
+GB4,League Two,189,2026,False,104685000,https://www.transfermarkt.com/league-two/startseite/wettbewerb/GB4,England
+CNAT,National League,189,2026,False,5950000,https://www.transfermarkt.com/national-league/startseite/wettbewerb/CNAT,England
+GB21,Premier League 2,189,2026,False,66335000,https://www.transfermarkt.com/premier-league-2/startseite/wettbewerb/GB21,England
