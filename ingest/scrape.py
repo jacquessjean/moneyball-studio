@@ -5,6 +5,8 @@ import pandas as pd
 from pprint import pprint
 import os
 import csv
+import re
+import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from itertools import combinations, permutations
 import kagglehub
@@ -1045,220 +1047,147 @@ def get_all_players_info():
     return pd.read_csv(os.path.join('data', 'raw', 'fotmob_players_info.csv'))
 
 
-def get_player_stats(player_id: int = 292462, team_id: int = 568727, is_two_year_season: bool = True):
-    player = {
-        "player_id": player_id,
-        "minutes_played": None,
-        "npxg_per_90": None,
-        "shots_per_90": None,
-        "sot_per_90": None,
-        "headed_shots_per_90": None,
-        "top_speed": None,
-        "distance_covered_per_90": None,
-        "running_distance_per_90": None,
-        "sprint_distance_per_90": None,
-        "sprints_per_90": None,
-        "xa_per_90": None,
-        "succ_pass_per_90": None,
-        "succ_pass_rate": None,
-        "acc_long_balls_per_90": None,
-        "succ_long_balls_rate": None,
-        "chances_created_per_90": None,
-        "big_chances_created_per_90": None,
-        "succ_crosses_per_90": None,
-        "succ_crosses_rate": None,
-        "succ_dribbles_per_90": None,
-        "succ_dribbles_rate": None,
-        "duels_won_per_90": None,
-        "duels_won_rate": None,
-        "aerials_won_per_90": None,
-        "aerials_won_rate": None,
-        "touches_per_90": None,
-        "touches_opp_box_per_90": None,
-        "dispossessed_per_90": None,
-        "fouls_won_per_90": None,
-        "defcon_per_90": None,
-        "tackles_per_90": None,
-        "interceptions_per_90": None,
-        "blocks_per_90": None,
-        "fouls_committed_per_90": None,
-        "recoveries_per_90": None,
-        "poss_won_final_3rd_per_90": None,
-        "succ_dribbles_def_per_90": None,
-        "clearances_per_90": None
-    }
+# Season stats come from the public player page (https://www.fotmob.com/players/<id>):
+# the stats sit in its __NEXT_DATA__ JSON. robots.txt allows these pages; /api/ is disallowed.
+NEXT_DATA = re.compile(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', re.S)
 
-    url = f"https://www.fotmob.com/api/data/playerData?id={player_id}"
+# Season names that count as "this season" (two-year and one-year formats).
+CURRENT_SEASONS = {"2026/2027", "2026"}
+
+# Output column -> FotMob stat id. FotMob's "per90" field holds the exact value;
+# for percentages and top speed it is the value itself.
+STAT_COLUMNS = {
+    "npxg_per_90": "non_penalty_xg",
+    "shots_per_90": "shots",
+    "sot_per_90": "ShotsOnTarget",
+    "headed_shots_per_90": "headed_shots",
+    "top_speed": "physical_metrics_topspeed",
+    "distance_covered_per_90": "physical_metrics_distance_covered",
+    "running_distance_per_90": "physical_metrics_running",
+    "sprint_distance_per_90": "physical_metrics_sprinting",
+    "sprints_per_90": "physical_metrics_number_of_sprints",
+    "xa_per_90": "expected_assists",
+    "succ_pass_per_90": "successful_passes",
+    "succ_pass_rate": "successful_passes_accuracy",
+    "acc_long_balls_per_90": "long_balls_accurate",
+    "succ_long_balls_rate": "long_ball_succeeeded_accuracy",
+    "chances_created_per_90": "chances_created",
+    "big_chances_created_per_90": "big_chance_created_team_title",
+    "succ_crosses_per_90": "crosses_succeeeded",
+    "succ_crosses_rate": "crosses_succeeeded_accuracy",
+    "succ_dribbles_per_90": "dribbles_succeeded",
+    "succ_dribbles_rate": "won_contest_subtitle",
+    "duels_won_per_90": "duel_won",
+    "duels_won_rate": "duel_won_percent",
+    "aerials_won_per_90": "aerials_won",
+    "aerials_won_rate": "aerials_won_percent",
+    "touches_per_90": "touches",
+    "touches_opp_box_per_90": "touches_opp_box",
+    "dispossessed_per_90": "dispossessed",
+    "fouls_won_per_90": "fouls_won",
+    "defcon_per_90": "defensive_actions",
+    "tackles_per_90": "matchstats.headers.tackles",
+    "interceptions_per_90": "interceptions",
+    "blocks_per_90": "blocked_shots",
+    "fouls_committed_per_90": "fouls",
+    "recoveries_per_90": "recoveries",
+    "poss_won_final_3rd_per_90": "poss_won_att_3rd_team_title",
+    "succ_dribbles_def_per_90": "dribbled_past",
+    "clearances_per_90": "clearances",
+}
+
+
+def _fetch_player_page_data(player_id: int, retries: int = 4):
+    """
+        Download a FotMob player page and return the player JSON embedded in it.
+        Retries transport errors and bad pages with backoff; on 403/429 waits for
+        Retry-After (or 60s per attempt) before trying again.
+        Output: dict of player data, or None if the page could not be read.
+    """
+    url = f"https://www.fotmob.com/players/{player_id}"
     headers = {
-        "accept": "*/*",
-        "accept-encoding": "gzip, deflate, br, zstd",
-        "accept-language": "en-US,en;q=0.9",
-        "cookie": "_gcl_au=1.1.543096671.1780835303; _ga=GA1.1.991595523.1780835303; _pubcid=47534508-996a-42a3-89ad-76345befc5f7; NEXT_LOCALE=en;", # Truncated for readability; keep yours full
-        "priority": "u=1, i",
-        "referer": "https://www.fotmob.com/teams/568727/overview/gimnasia-mendoza",
-        "sec-ch-ua": '"Google Chrome";v="149", "Chromium";v="149", "Not)A;Brand";v="24"',
-        "sec-ch-ua-mobile": "?0",
-        "sec-ch-ua-platform": '"Windows"',
-        "sec-fetch-dest": "empty",
-        "sec-fetch-mode": "cors",
-        "sec-fetch-site": "same-origin",
-        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-        "x-mas": "eyJib2R5Ijp7InVybCI6Ii9hcGkvZGF0YS90bHRhYmxlP2xlYWd1ZUlkPTExMiZ0ZWFtcz0lNUI1Njg3MjclNUQiLCJjb2RlIjoxNzgyMTU3MjI4MDQ2LCJmb28iOiJwcm9kdWN0aW9uOjRlYjM1Y2Q3MjIyMWNkMzVhYjI4NzJkOGQ0NTQ2YjUzY2I0NjU0YzcifSwic2lnbmF0dXJlIjoiNDlEQjcwNTIwNUMxMDNERENCMjQwRDhFNEE4NzBDQTgifQ=="
+        "accept-language": "en",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
     }
-    print(f"Connecting to user-facing endpoint: {url}")
+    error = None
+    for attempt in range(retries):
+        print(f"Connecting to user-facing endpoint: {url}")
+        try:
+            response = requests.get(url, headers=headers, timeout=30)
+        except requests.RequestException as e:
+            error = type(e).__name__
+            time.sleep(2 ** attempt)
+            continue
 
-    response = requests.get(url, headers=headers)
-    if response.status_code != 200:
-        print(f" {player_id}: HTTP Connection failed: {response.status_code}")
-        return None
-    
-    json = response.json()
-    try:
-        position = json['positionDescription']['positions'][0]['strPosShort']['label']
-    except (KeyError, IndexError):
-        position = json['positionDescription']['primaryPosition']['label']
-    pprint(f"Player {player_id} position: {position}")
-    if position == 'GK' or position == 'keeper':
-        return None  # Skip goalkeepers as they have different stats
-    
-    recent_matches = json['recentMatches']
-    scraped_team_id = recent_matches[0]['teamId'] if recent_matches else None
-    try:
-        all_stats = json['firstSeasonStats']['statsSection']['items']
-        player['minutes_played'] = None
-        tabs = json['firstSeasonStats']['topStatCard']['items']
-        # pprint(tabs)
-        for t in tabs:
-            if t['localizedTitleId'] == 'minutes_played':
-                player["minutes_played"] = t['statValue']
-    except (KeyError, TypeError):
-        url = f"https://www.fotmob.com/api/data/playerStats?playerId={player_id}&seasonId=1-0&isFirstSeason=false"
-        response = requests.get(url, headers=headers)
-        if response.status_code != 200:
-            print(f" {player_id}: HTTP Connection failed: {response.status_code}")
+        if response.status_code in (403, 429):
+            retry_after = response.headers.get("retry-after", "")
+            wait = int(retry_after) if retry_after.isdigit() else 60 * (attempt + 1)
+            print(f" {player_id}: HTTP {response.status_code}, waiting {wait}s")
+            error = f"http {response.status_code}"
+            time.sleep(wait)
+            continue
+        if response.status_code == 404:
+            print(f" {player_id}: player page not found")
             return None
-        print(f" {player_id}: Connecting to user-facing endpoint: {url}")
-        json = response.json()
-        player["minutes_played"] = json['topStatCard']['items'][5]['statValue'] 
-        all_stats = json['statsSection']['items']
-        # print(f" {player_id}: Error: 'firstSeasonStats' or 'statsSection' not found in JSON response")
-        # return None
 
-    try:
-        is_next_season = json['mainLeague']['season'] == "2026/2027"
-    except KeyError:
-        is_next_season = False
+        match = NEXT_DATA.search(response.text) if response.status_code == 200 else None
+        if match:
+            data = json.loads(match[1])["props"]["pageProps"].get("data")
+            if data and str(data.get("id")) == str(player_id):
+                return data
+            error = "page has no player data"
+        else:
+            error = f"http {response.status_code}"
+        time.sleep(2 ** attempt)
 
-    print({player_id, scraped_team_id, team_id, is_two_year_season})
-    if (is_two_year_season and scraped_team_id != team_id) or is_next_season:
-        url = f"https://www.fotmob.com/api/data/playerStats?playerId={player_id}&seasonId=1-0&isFirstSeason=false"
-        response = requests.get(url, headers=headers)
-        if response.status_code != 200:
-            print(f" {player_id}: HTTP Connection failed: {response.status_code}")
-            return None
-        print(f" {player_id}: Connecting to user-facing endpoint: {url}")
-        json = response.json()
-        player["minutes_played"] = json['topStatCard']['items'][5]['statValue'] 
-        all_stats = json['statsSection']['items']
-    if all_stats is None or len(all_stats) < 1:
-        print(f" {player_id}: No stats found for player")
+    print(f" {player_id}: giving up after {retries} attempts ({error})")
+    return None
+
+
+def get_player_stats(player_id: int = 292462):
+    """
+        Get this season's stats for a FotMob player from their public player page.
+        Only outfield players with detailed stats in a season from CURRENT_SEASONS are kept.
+        Input:
+            player_id: Fotmob player ID (int)
+        Output:
+            dict with 'player_id', 'minutes_played' and every STAT_COLUMNS key, or None
+    """
+    data = _fetch_player_page_data(player_id)
+    if data is None:
         return None
 
-    for stat_type in all_stats:
-        for stat in stat_type['items']:
-            if stat['localizedTitleId'] == "non_penalty_xg":
-                player["npxg_per_90"] = stat['per90']
-            elif stat['localizedTitleId'] == "shots":
-                player["shots_per_90"] = stat['per90']
-            elif stat['localizedTitleId'] == "ShotsOnTarget":
-                player["sot_per_90"] = stat['per90']
-            elif stat['localizedTitleId'] == "headed_shots":
-                player["headed_shots_per_90"] = stat['per90']
-            elif stat['localizedTitleId'] == "physical_metrics_topspeed":
-                player["top_speed"] = stat['per90']
-            elif stat['localizedTitleId'] == "physical_metrics_distance_covered":
-                player["distance_covered_per_90"] = stat['per90']
-            elif stat['localizedTitleId'] == "physical_metrics_running":
-                player["running_distance_per_90"] = stat['per90']
-            elif stat['localizedTitleId'] == "physical_metrics_sprinting":
-                player["sprint_distance_per_90"] = stat['per90']
-            elif stat['localizedTitleId'] == "physical_metrics_number_of_sprints":
-                player["sprints_per_90"] = stat['per90']
-            elif stat['localizedTitleId'] == "expected_assists":
-                player["xa_per_90"] = stat['per90']
-            elif stat['localizedTitleId'] == "successful_passes":
-                player["succ_pass_per_90"] = stat['per90']
-            elif stat['localizedTitleId'] == "successful_passes_accuracy":
-                player["succ_pass_rate"] = stat['per90']
-            elif stat['localizedTitleId'] == "long_balls_accurate":
-                player["acc_long_balls_per_90"] = stat['per90']
-            elif stat['localizedTitleId'] == "long_ball_succeeeded_accuracy":
-                player["succ_long_balls_rate"] = stat['per90']
-            elif stat['localizedTitleId'] == "chances_created":
-                player["chances_created_per_90"] = stat['per90']
-            elif stat['localizedTitleId'] == "big_chance_created_team_title":
-                player["big_chances_created_per_90"] = stat['per90']
-            elif stat['localizedTitleId'] == "crosses_succeeeded":
-                player["succ_crosses_per_90"] = stat['per90']
-            elif stat['localizedTitleId'] == "crosses_succeeeded_accuracy":
-                player["succ_crosses_rate"] = stat['per90']
-            elif stat['localizedTitleId'] == "dribbles_succeeded":
-                player["succ_dribbles_per_90"] = stat['per90']
-            elif stat['localizedTitleId'] == "won_contest_subtitle":
-                player["succ_dribbles_rate"] = stat['per90'] 
-            elif stat['localizedTitleId'] == "duel_won":
-                player["duels_won_per_90"] = stat['per90']
-            elif stat['localizedTitleId'] == "duel_won_percent":
-                player["duels_won_rate"] = stat['per90']
-            elif stat['localizedTitleId'] == "aerials_won":
-                player["aerials_won_per_90"] = stat['per90']
-            elif stat['localizedTitleId'] == "aerials_won_percent":
-                player["aerials_won_rate"] = stat['per90']
-            elif stat['localizedTitleId'] == "touches":
-                player["touches_per_90"] = stat['per90']
-            elif stat['localizedTitleId'] == "touches_opp_box":
-                player["touches_opp_box_per_90"] = stat['per90']
-            elif stat['localizedTitleId'] == "dispossessed":
-                player["dispossessed_per_90"] = stat['per90']
-            elif stat['localizedTitleId'] == "fouls_won":
-                player["fouls_won_per_90"] = stat['per90']
-            elif stat['localizedTitleId'] == "defensive_actions":
-                player["defcon_per_90"] = stat['per90'] 
-            elif stat['localizedTitleId'] == "matchstats.headers.tackles":
-                player["tackles_per_90"] = stat['per90']
-            elif stat['localizedTitleId'] == "interceptions":
-                player["interceptions_per_90"] = stat['per90']
-            elif stat['localizedTitleId'] == "blocked_shots":
-                player["blocks_per_90"] = stat['per90']
-            elif stat['localizedTitleId'] == "fouls":
-                player["fouls_committed_per_90"] = stat['per90']
-            elif stat['localizedTitleId'] == "recoveries":
-                player["recoveries_per_90"] = stat['per90']
-            elif stat['localizedTitleId'] == "poss_won_att_3rd_team_title":
-                player["poss_won_final_3rd_per_90"] = stat['per90']
-            elif stat['localizedTitleId'] == "dribbled_past":
-                player["succ_dribbles_def_per_90"] = stat['per90']
-            elif stat['localizedTitleId'] == "clearances":
-                player["clearances_per_90"] = stat['per90']
-    
+    first_season = data.get("firstSeasonStats") or {}
+    stat_seasons = data.get("statSeasons") or []
+    season_name = (stat_seasons[0] if stat_seasons else {}).get("seasonName")
+
+    top_items = (first_season.get("topStatCard") or {}).get("items") or []
+    minutes = next((i.get("statValue") for i in top_items
+                    if i.get("localizedTitleId") == "minutes_played"), None)
+
+    stats = {i.get("localizedTitleId"): i.get("per90")
+             for section in (first_season.get("statsSection") or {}).get("items") or []
+             for i in section.get("items") or []}
+
+    # Goalkeepers have no "shots" stat, so this also skips them.
+    if season_name not in CURRENT_SEASONS or "shots" not in stats or not minutes:
+        print(f" {player_id}: skipped (season {season_name}, goalkeeper or no detailed stats)")
+        return None
+
+    player = {"player_id": player_id, "minutes_played": minutes}
+    for column, stat_id in STAT_COLUMNS.items():
+        player[column] = stats.get(stat_id)
     return player
 
 
-def _process_single_player_stats(player_data):
+def _process_single_player_stats(player_id):
     """Helper function to process a single player for the thread pool."""
-    player_id, team_id, season_type = player_data
-    is_two_year_season = True if season_type == 2 else False
-    
     try:
-        player_stats = get_player_stats(
-            player_id=int(player_id),
-            team_id=int(team_id),
-            is_two_year_season=is_two_year_season
-        )
-        
+        player_stats = get_player_stats(player_id=int(player_id))
+
         if player_stats is None:
             print(f"Failed: (ID: {player_id}) - No data returned.")
-            
+
         return player_stats
     except Exception as e:
         print(f"Error: (ID: {player_id}) - {e}")
@@ -1267,9 +1196,9 @@ def _process_single_player_stats(player_data):
 def get_all_players_stats():
     # 1. Read input data
     players_info_df = pd.read_csv(os.path.join('data', 'raw', 'fotmob_players_ids.csv'))
-    players_list = [(int(row['player_id']), int(row['team_id']), row['season_type']) for _, row in players_info_df.iterrows()]
+    players_list = [int(row['player_id']) for _, row in players_info_df.iterrows()]
     out_file_path = os.path.join('data', 'raw', 'fotmob_players_stats.csv')
-    
+
     # 2. Check existing data to enable resuming
     processed_ids = set()
     if os.path.exists(out_file_path):
@@ -1282,38 +1211,39 @@ def get_all_players_stats():
             print(f"Could not read existing CSV for resume check: {e}")
 
     # Filter out players we already have
-    players_to_fetch = [p for p in players_list if p[0] not in processed_ids]
-    
+    players_to_fetch = [p for p in players_list if p not in processed_ids]
+
     if not players_to_fetch:
         print("All players have already been processed!")
         return pd.read_csv(out_file_path)
 
-    # 3. Parallelize the API calls
-    max_workers = 10 
+    # 3. Parallelize the page downloads
+    max_workers = 10
     print(f"Starting parallel fetch for {len(players_to_fetch)} players with {max_workers} threads...")
-    
+
     with ThreadPoolExecutor(max_workers=max_workers) as executor:
         future_to_player = {executor.submit(_process_single_player_stats, p): p for p in players_to_fetch}
-        
+
         # 4. Save immediately as each thread completes (in the main thread)
         for future in as_completed(future_to_player):
             stats = future.result()
-            
+
             if stats is not None:
                 # If the file doesn't exist yet, write the header. Otherwise, append without header.
                 write_header = not os.path.exists(out_file_path)
-                
+
                 # Append the single row directly to the CSV
                 pd.DataFrame([stats], columns=stats.keys()).to_csv(
-                    out_file_path, 
-                    mode='a', 
-                    header=write_header, 
+                    out_file_path,
+                    mode='a',
+                    header=write_header,
                     index=False
                 )
-                print(f"Saved: {stats.get('player_name')} (ID: {stats.get('player_id')})")
+                print(f"Saved: (ID: {stats.get('player_id')})")
 
     print("\nScraping complete!")
     return pd.read_csv(out_file_path)
+
 
 def join_value_and_info():
     df_values = pd.read_csv(os.path.join('data', 'raw', 'transfermarkt_players_values.csv'))
