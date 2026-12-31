@@ -188,11 +188,11 @@ def get_percentiles():
 
     # Compute per-90 percentile columns
     per90_stats = PER90_STATS
-    inverted_stats = {'dispossessed_per_90', 'fouls_committed_per_90'}
+    inverted_stats = {'dispossessed_per_90', 'fouls_committed_per_90', 'succ_dribbles_def_per_90'}
 
     total_stats = list(total.keys())
     assert total_stats == TOTAL_STATS, "total stats must match TOTAL_STATS (used to map percentiles to DB columns)"
-    inverted_total = {'dispossessed', 'fouls_committed'}
+    inverted_total = {'dispossessed', 'fouls_committed', 'succ_dribbles_def'}
 
     pct_cols = {}
     for stat in per90_stats:
@@ -279,7 +279,7 @@ def scale_features():
     pca_stats = pca.fit_transform(scaled_features)
 
     # UMAP for further dimensionality reduction to 2D for visualization and similarity search
-    reducer = UMAP(n_neighbors=15, min_dist=0.1, n_components=2, random_state=42)
+    reducer = UMAP(n_neighbors=15, min_dist=0.1, n_components=2, random_state=42, n_jobs=1, compatibility_layout=True)
     umap_embedding = reducer.fit_transform(pca_stats)
 
     df = pd.concat([df, pd.DataFrame({

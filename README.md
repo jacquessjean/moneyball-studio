@@ -28,7 +28,7 @@ A football scouting platform for the top 5 European leagues (2024/25). Search 1,
 
 | Method | Path | Description |
 | ------ | ---- | ----------- |
-| `GET` | `/api/players/` | List players. Query: `season`, `position`, `country_id`, `club_id`. Each row carries market value + season stats (enables client-side search/filter/percentiles). |
+| `GET` | `/api/players/` | List players. Query: `season`, `position`, `country_id`, `club_id`. Each row carries market value + season stats and precomputed percentiles (enables client-side search/filter). |
 | `GET` | `/api/players/{id}` | Full player detail incl. season stats. Query: `season`. |
 | `GET` | `/api/players/{id}/similar` | Top lookalikes by cosine similarity, same position. Query: `season`, `limit` (1–100). Returns `similarity_score` in `[0,1]`. |
 | `GET` | `/health` | Liveness probe. |
@@ -108,6 +108,6 @@ The backend reads two env vars: `DATABASE_URL` and `CORS_ORIGINS` (comma-separat
 
 ## Tech notes
 
-- Percentile radars are computed client-side against each player's positional cohort — the FBref/StatsBomb convention — from the one cached player list.
+- Percentiles are precomputed in the ingest step (`ingest/transformation.py`) and stored in Postgres. Each stat is ranked among players in the same role (900+ minutes), once for every role a player has, and stats where lower is better (dispossessed, fouls committed, dribbled past) are flipped.
 - Routes that pull in Recharts (detail/similar/compare) are lazy-loaded, so the browse page ships ~110 KB gzipped.
 - Player photos, club crests and flags degrade gracefully to initials/glyph fallbacks if a remote asset fails.
