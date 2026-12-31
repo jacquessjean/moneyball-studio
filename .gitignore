@@ -2,3 +2,22 @@
 .venv/
 __pycache__/
 *.pyc
+
+# Logs, editor settings, OS files
+*.log
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Third-party dataset (download from Kaggle)
+data/raw/transfermarkt/
+
+# Unused data and stray files
+data/raw/total/*_SOME_USELESS.csv
+data/raw/total/fotmob_leagues_temp.csv
+1.png
