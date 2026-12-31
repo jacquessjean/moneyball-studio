@@ -29,10 +29,12 @@ differentiators. Don't lead with them.
 
 - [ ] **No league strength adjustment.** About 40 leagues are compared on raw per-90
   numbers, so 0.5 npxG/90 in Belgium counts the same as 0.5 in the Premier League.
-- [x] **Possession adjustment.** Measured on the data: only clearances (fully) and
+  Tried and removed: the factors can't be validated with one season. Revisit once there
+  are past seasons.
+- [ ] **Possession adjustment.** Tried and removed until it can be validated on past
+  seasons. Measured on the data: only clearances (fully) and
   defcon (half strength) depend on possession enough to matter. Tackles, interceptions
-  and the rest are left raw, and recoveries go *up* with possession. See the README
-  section "Possession adjustment (PAdj)".
+  and the rest are left raw, and recoveries go *up* with possession.
 - [ ] **The similarity search is never tested.** Nothing shows that the nearest
   neighbours are meaningful.
 - [ ] **PCA runs on mixed volume and rate stats with equal feature weights.** This is
@@ -72,9 +74,9 @@ differentiators. Don't lead with them.
 - [ ] Report the error (MAE or MAPE) on a held-out set.
 
 ### 2. Make the method defensible, and measure it
-- [ ] **League strength adjustment.** Use ClubElo ratings, or a strength coefficient
-  derived from European competition results.
-- [x] **Possession-adjusted** defensive stats (clearances, defcon).
+- [ ] **League strength adjustment.** On hold, needs past seasons: estimate the factors
+  from players who changed leagues.
+- [ ] **Possession-adjusted** defensive stats (clearances, defcon). On hold, needs past seasons.
 - [ ] **Test the similarity search.** Once you have several seasons, check whether a
   player's closest match in season N is usually himself in season N-1. Report the
   top-1 and top-5 hit rates.
@@ -141,5 +143,5 @@ differentiators. Don't lead with them.
 
 ## If time is short
 
-Do the **market value model and the league adjustment** together. They fix the
-biggest analytical weakness and add the most impressive feature.
+Do the **market value model**. It works on raw stats, with the league as a model input,
+so it doesn't depend on the league or possession adjustments.
