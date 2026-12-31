@@ -1,0 +1,40 @@
+rank,league_id,country,league,rating,league_factor
+1,47,England,Premier League,90.8,1.0
+2,54,Germany,Bundesliga,86.4,0.9511
+3,87,Spain,LaLiga,86.4,0.9511
+4,55,Italy,Serie A,85.7,0.9433
+5,53,France,Ligue 1,85.2,0.9378
+6,268,Brazil,Campeonato Brasileiro Série A,84.0,0.9244
+7,40,Belgium,First Division A,82.7,0.91
+8,61,Portugal,Liga Portugal,82.0,0.9022
+9,112,Argentina,Liga Profesional,81.6,0.8978
+10,48,England,EFL Championship,81.2,0.8933
+11,57,Netherlands,Eredivisie,80.5,0.8856
+12,59,Norway,Eliteserien,80.3,0.8833
+13,130,United States,MLS,80.1,0.8811
+14,230,Mexico,Liga MX,80.0,0.88
+15,122,Czech Republic,1. Liga,80.0,0.88
+16,196,Poland,Ekstraklasa,79.8,0.8778
+17,274,Colombia,Primera A,79.8,0.8778
+18,246,Ecuador,LigaPro,79.6,0.8756
+19,71,Türkiye,Süper Lig,79.4,0.8733
+20,46,Denmark,Superligaen,79.2,0.8711
+21,146,Germany,2. Bundesliga,78.9,0.8678
+22,69,Switzerland,Swiss Super League,78.8,0.8667
+23,63,Russia,Russian Premier League,78.8,0.8667
+24,38,Austria,Austrian Bundesliga,78.8,0.8667
+25,140,Spain,LaLiga2,78.6,0.8644
+26,252,Croatia,HNL,78.3,0.8611
+27,135,Greece,Super League 1,78.2,0.86
+28,223,Japan,J. League,77.3,0.85
+29,67,Sweden,Allsvenskan,77.2,0.8489
+30,64,Scotland,Premiership,76.8,0.8444
+31,536,Saudi Arabia,Saudi Pro League,76.5,0.8411
+32,110,France,Ligue 2,76.5,0.8411
+33,86,Italy,Serie B,76.1,0.8367
+34,9080,"Korea, South",K League 1,76.0,0.8356
+35,519,Egypt,Egyptian Premier League,76.0,0.8356
+36,189,Romania,Liga I,75.5,0.83
+37,108,England,EFL League One,75.4,0.8289
+38,537,South Africa,Premier Soccer League,73.5,0.8078
+39,51,Finland,Veikkausliiga,72.8,0.8

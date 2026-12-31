@@ -1245,6 +1245,129 @@ def get_all_players_stats():
     return pd.read_csv(out_file_path)
 
 
+# Team possession comes from each league's public stats page (https://www.fotmob.com/leagues/<id>/stats),
+# whose __NEXT_DATA__ lists every season's stat files on data.fotmob.com (the page's own "see all" links).
+FOTMOB_HEADERS = {
+    "accept-language": "en",
+    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+}
+
+
+def _get_league_stat_links(league_id: int):
+    """
+        Read the per-season stat links from a league's public stats page.
+        If the newest season has no stats yet (the page then redirects to the overview),
+        retry with the earlier seasons until a page lists them.
+        Output: list of {"Name", "TournamentId", ...} dicts, newest season first, or [] if none.
+    """
+    url = f"https://www.fotmob.com/leagues/{league_id}/stats/league/teams"
+    seasons = [None]
+    tried = set()
+    while seasons:
+        season = seasons.pop(0)
+        if season in tried:
+            continue
+        tried.add(season)
+        print(f"Connecting to user-facing endpoint: {url}" + (f" (season {season})" if season else ""))
+        try:
+            response = requests.get(url, headers=FOTMOB_HEADERS, params={"season": season} if season else None, timeout=30)
+        except requests.RequestException as e:
+            print(f" league {league_id}: {type(e).__name__}")
+            return []
+        match = NEXT_DATA.search(response.text) if response.status_code == 200 else None
+        if not match:
+            print(f" league {league_id}: HTTP {response.status_code}, no page data")
+            return []
+        page = json.loads(match[1])["props"]["pageProps"]
+        links = (page.get("stats") or {}).get("seasonStatLinks") or []
+        if links:
+            return links
+        if season is None:
+            seasons = list(page.get("allAvailableSeasons") or [])[1:3]
+    return []
+
+
+def get_team_possession(league_id: int = 47):
+    """
+        Get every team's average possession for a league's current season (see CURRENT_SEASONS).
+        Leagues split into stages (Apertura/Clausura) list one stat file per stage under the
+        same season name; those are merged, weighted by matches played.
+        Input:
+            league_id: Fotmob league ID (int)
+        Output:
+            DataFrame with 'league_id', 'season', 'team_id', 'team_name', 'matches_played'
+            and 'avg_possession' (percent), or None if no current-season data was found
+    """
+    links = _get_league_stat_links(league_id)
+    current = [l for l in links if l.get("Name") in CURRENT_SEASONS]
+    if not current:
+        print(f" league {league_id}: no current-season stats (seasons: {[l.get('Name') for l in links[:3]]})")
+        return None
+
+    season_name = current[0]["Name"]
+    # Split leagues keep each stage in its own folder (stats/<id>/season/<tid>/Apertura/topstats.json).
+    stat_dirs = list(dict.fromkeys(
+        l.get("RelativePath", f"stats/{league_id}/season/{l['TournamentId']}/topstats.json").rsplit("/", 1)[0]
+        for l in current if l["Name"] == season_name))
+
+    rows = []
+    for stat_dir in stat_dirs:
+        url = f"https://data.fotmob.com/{stat_dir}/possession_percentage_team.json"
+        print(f"Connecting to user-facing endpoint: {url}")
+        try:
+            response = requests.get(url, headers=FOTMOB_HEADERS, timeout=30)
+        except requests.RequestException as e:
+            print(f" league {league_id}: {type(e).__name__}")
+            continue
+        if response.status_code != 200:
+            print(f" league {league_id}: HTTP {response.status_code} for {stat_dir}")
+            continue
+        for top_list in response.json().get("TopLists") or []:
+            for team in top_list.get("StatList") or []:
+                rows.append((team["TeamId"], team["ParticipantName"], team.get("MatchesPlayed") or 0, team["StatValue"]))
+
+    if not rows:
+        print(f" league {league_id}: no possession data for season {season_name}")
+        return None
+
+    df = pd.DataFrame(rows, columns=["team_id", "team_name", "matches_played", "avg_possession"])
+    df["weighted"] = df["avg_possession"] * df["matches_played"].clip(lower=1)
+    df["weight"] = df["matches_played"].clip(lower=1)
+    df = df.groupby("team_id", as_index=False).agg(
+        team_name=("team_name", "first"),
+        matches_played=("matches_played", "sum"),
+        weighted=("weighted", "sum"),
+        weight=("weight", "sum"),
+    )
+    df["avg_possession"] = (df["weighted"] / df["weight"]).round(1)
+    df.insert(0, "season", season_name)
+    df.insert(0, "league_id", league_id)
+    return df.drop(columns=["weighted", "weight"]).sort_values("avg_possession", ascending=False)
+
+
+def get_all_team_possession():
+    """
+        Get every team's average possession for all leagues in the LEAGUES dictionary
+        and save it to data/raw/fotmob_team_possession.csv
+    """
+    frames = []
+    for league_id, (country_name, league_name) in LEAGUES.items():
+        print(f"League: {league_name}, Country: {country_name}, league_id: {league_id}")
+        df = get_team_possession(league_id=league_id)
+        if df is not None:
+            frames.append(df)
+        time.sleep(1)
+
+    if not frames:
+        print("No possession data found.")
+        return None
+    df = pd.concat(frames, ignore_index=True)
+    out_file_path = os.path.join('data', 'raw', 'fotmob_team_possession.csv')
+    df.to_csv(out_file_path, index=False)
+    print(f"Saved possession for {len(df)} teams from {df['league_id'].nunique()} leagues to {out_file_path}")
+    return df
+
+
 def join_value_and_info():
     df_values = pd.read_csv(os.path.join('data', 'raw', 'transfermarkt_players_values.csv'))
     df_info = pd.read_csv(os.path.join('data', 'raw', 'fotmob_players_info.csv'))
@@ -1275,8 +1398,10 @@ def run():
     # get_all_players_prices()
     # print("Combining player info and values...")
     # join_value_and_info()
-    print("Getting all players statistics...")
-    get_all_players_stats()
+    # print("Getting all players statistics...")
+    # get_all_players_stats()
+    print("Getting all teams' average possession...")
+    get_all_team_possession()
 
 if __name__ == "__main__":
     run()
