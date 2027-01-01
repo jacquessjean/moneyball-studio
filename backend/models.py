@@ -52,6 +52,19 @@ class AlternateRole(BaseModel):
     possession_won_final_third_per_90_percentile: Optional[float] = None
     dribbled_past_per_90_percentile: Optional[float] = None
     clearances_per_90_percentile: Optional[float] = None
+    goals_per_90_percentile: Optional[float] = None
+    xg_per_90_percentile: Optional[float] = None
+    xgot_per_90_percentile: Optional[float] = None
+    penalty_goals_per_90_percentile: Optional[float] = None
+    penalties_won_per_90_percentile: Optional[float] = None
+    assists_per_90_percentile: Optional[float] = None
+    line_breaking_passes_per_90_percentile: Optional[float] = None
+    clean_sheets_per_90_percentile: Optional[float] = None
+    goals_conceded_on_pitch_per_90_percentile: Optional[float] = None
+    xg_against_on_pitch_per_90_percentile: Optional[float] = None
+    yellow_cards_per_90_percentile: Optional[float] = None
+    red_cards_per_90_percentile: Optional[float] = None
+    penalties_conceded_per_90_percentile: Optional[float] = None
     npxg_percentile: Optional[float] = None
     shots_percentile: Optional[float] = None
     shots_on_target_percentile: Optional[float] = None
@@ -78,6 +91,19 @@ class AlternateRole(BaseModel):
     possession_won_final_third_percentile: Optional[float] = None
     dribbled_past_percentile: Optional[float] = None
     clearances_percentile: Optional[float] = None
+    goals_percentile: Optional[float] = None
+    xg_percentile: Optional[float] = None
+    xgot_percentile: Optional[float] = None
+    penalty_goals_percentile: Optional[float] = None
+    penalties_won_percentile: Optional[float] = None
+    assists_percentile: Optional[float] = None
+    line_breaking_passes_percentile: Optional[float] = None
+    clean_sheets_percentile: Optional[float] = None
+    goals_conceded_on_pitch_percentile: Optional[float] = None
+    xg_against_on_pitch_percentile: Optional[float] = None
+    yellow_cards_percentile: Optional[float] = None
+    red_cards_percentile: Optional[float] = None
+    penalties_conceded_percentile: Optional[float] = None
 
 class PlayerSummary(BaseModel):
     id: int
@@ -126,6 +152,19 @@ class PlayerSummary(BaseModel):
     possession_won_final_third_per90: Optional[float] = None
     dribbled_past_per90: Optional[float] = None
     clearances_per90: Optional[float] = None
+    goals_per90: Optional[float] = None
+    xg_per90: Optional[float] = None
+    xgot_per90: Optional[float] = None
+    penalty_goals_per90: Optional[float] = None
+    penalties_won_per90: Optional[float] = None
+    assists_per90: Optional[float] = None
+    line_breaking_passes_per90: Optional[float] = None
+    clean_sheets_per90: Optional[float] = None
+    goals_conceded_on_pitch_per90: Optional[float] = None
+    xg_against_on_pitch_per90: Optional[float] = None
+    yellow_cards_per90: Optional[float] = None
+    red_cards_per90: Optional[float] = None
+    penalties_conceded_per90: Optional[float] = None
     # Primary role per-90 percentiles
     npxg_per_90_percentile: Optional[float] = None
     shots_per_90_percentile: Optional[float] = None
@@ -159,6 +198,19 @@ class PlayerSummary(BaseModel):
     possession_won_final_third_per_90_percentile: Optional[float] = None
     dribbled_past_per_90_percentile: Optional[float] = None
     clearances_per_90_percentile: Optional[float] = None
+    goals_per_90_percentile: Optional[float] = None
+    xg_per_90_percentile: Optional[float] = None
+    xgot_per_90_percentile: Optional[float] = None
+    penalty_goals_per_90_percentile: Optional[float] = None
+    penalties_won_per_90_percentile: Optional[float] = None
+    assists_per_90_percentile: Optional[float] = None
+    line_breaking_passes_per_90_percentile: Optional[float] = None
+    clean_sheets_per_90_percentile: Optional[float] = None
+    goals_conceded_on_pitch_per_90_percentile: Optional[float] = None
+    xg_against_on_pitch_per_90_percentile: Optional[float] = None
+    yellow_cards_per_90_percentile: Optional[float] = None
+    red_cards_per_90_percentile: Optional[float] = None
+    penalties_conceded_per_90_percentile: Optional[float] = None
     # Primary role total percentiles
     npxg_percentile: Optional[float] = None
     shots_percentile: Optional[float] = None
@@ -186,6 +238,19 @@ class PlayerSummary(BaseModel):
     possession_won_final_third_percentile: Optional[float] = None
     dribbled_past_percentile: Optional[float] = None
     clearances_percentile: Optional[float] = None
+    goals_percentile: Optional[float] = None
+    xg_percentile: Optional[float] = None
+    xgot_percentile: Optional[float] = None
+    penalty_goals_percentile: Optional[float] = None
+    penalties_won_percentile: Optional[float] = None
+    assists_percentile: Optional[float] = None
+    line_breaking_passes_percentile: Optional[float] = None
+    clean_sheets_percentile: Optional[float] = None
+    goals_conceded_on_pitch_percentile: Optional[float] = None
+    xg_against_on_pitch_percentile: Optional[float] = None
+    yellow_cards_percentile: Optional[float] = None
+    red_cards_percentile: Optional[float] = None
+    penalties_conceded_percentile: Optional[float] = None
     umap_x: Optional[float] = None
     umap_y: Optional[float] = None
 
@@ -193,6 +258,13 @@ class PlayerDetail(PlayerSummary):
     date_of_birth: Optional[str] = None
     preferred_foot: Optional[str] = None
     height_cm: Optional[int] = None
+    matches: Optional[int] = None
+    starts: Optional[int] = None
+    rating: Optional[float] = None
+    contract_end: Optional[str] = None
+    joined: Optional[str] = None
+    last_contract_extension: Optional[str] = None
+    market_value_date: Optional[str] = None
 
 class SimilarPlayer(BaseModel):
     player: PlayerSummary

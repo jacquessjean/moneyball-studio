@@ -14,9 +14,9 @@ interface PlayerCardProps {
 // Three headline metrics surfaced on hover, chosen per position.
 const HOVER_METRICS: Record<string, { key: (typeof METRICS)[number]['key']; short: string }[]> = {
   Attack: [
+    { key: 'goals_per90', short: 'Goals' },
     { key: 'npxg_per90', short: 'npxG' },
     { key: 'xa_per90', short: 'xA' },
-    { key: 'shots_on_target_per90', short: 'SoT' },
   ],
   Midfield: [
     { key: 'xa_per90', short: 'xA' },
@@ -83,7 +83,7 @@ export function PlayerCard({ player, index }: PlayerCardProps) {
         {/* Name plate */}
         <div className="px-3 pt-2.5 pb-3">
           <div className="flex items-center gap-1.5 text-[11px] text-chalk-faint mb-0.5">
-            <span className="truncate">{player.club?.name ?? 'Free agent'}</span>
+            <span className="truncate">{player.club?.name ?? 'Club not listed'}</span>
             {player.age != null && (
               <>
                 <span className="text-ink-500">·</span>
@@ -98,7 +98,7 @@ export function PlayerCard({ player, index }: PlayerCardProps) {
         <div className="pointer-events-none absolute inset-x-0 bottom-0 translate-y-full opacity-0 transition-all duration-300 ease-out group-hover:translate-y-0 group-hover:opacity-100">
           <div className="m-2 rounded-xl surface-raised shadow-card p-3 backdrop-blur">
             <div className="flex items-center justify-between mb-2">
-              <span className="text-[10px] font-bold uppercase tracking-widest text-chalk-faint">Season 24/25</span>
+              <span className="text-[10px] font-bold uppercase tracking-widest text-chalk-faint">This season</span>
               <span className="text-[10px] font-bold uppercase tracking-widest text-signal-400">View profile →</span>
             </div>
             <div className="grid grid-cols-3 gap-2">

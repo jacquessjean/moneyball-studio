@@ -1094,7 +1094,32 @@ STAT_COLUMNS = {
     "poss_won_final_3rd_per_90": "poss_won_att_3rd_team_title",
     "succ_dribbles_def_per_90": "dribbled_past",
     "clearances_per_90": "clearances",
+    "goals_per_90": "goals",
+    "xg_per_90": "expected_goals",
+    "xgot_per_90": "expected_goals_on_target",
+    "penalty_goals_per_90": "goals_subtitle",
+    "assists_per_90": "assists",
+    "line_breaking_passes_per_90": "line_breaking_passes",
+    "penalties_won_per_90": "penalty_won_title",
+    "clean_sheets_per_90": "clean_sheet_team_title",
+    "goals_conceded_on_pitch_per_90": "goals_conceded_while_on_pitch",
+    "xg_against_on_pitch_per_90": "expected_goals_against_while_on_pitch",
+    "penalties_conceded_per_90": "penalty_conceded_title",
+    "yellow_cards_per_90": "yellow_cards",
+    "red_cards_per_90": "red_cards",
 }
+STAT_NAMES = {stat_id: column for column, stat_id in STAT_COLUMNS.items()}
+
+# FotMob stat id -> output column, for stats kept as season values instead of per 90
+SEASON_TOTALS = {
+    "minutes_played": "minutes_played",
+    "matches_uppercase": "matches",
+    "player_started_matches": "starts",
+    "rating": "rating",
+}
+
+RAW_STATS_PATH = os.path.join('data', 'raw', 'fotmob_players_all_stats.jsonl')
+ALL_STATS_PATH = os.path.join('data', 'raw', 'fotmob_players_all_stats.csv')
 
 
 def _fetch_player_page_data(player_id: int, retries: int = 4):
@@ -1146,103 +1171,167 @@ def _fetch_player_page_data(player_id: int, retries: int = 4):
 
 def get_player_stats(player_id: int = 292462):
     """
-        Get this season's stats for a FotMob player from their public player page.
-        Only outfield players with detailed stats in a season from CURRENT_SEASONS are kept.
+        Get every stat FotMob shows for a player's current league season.
         Input:
             player_id: Fotmob player ID (int)
         Output:
-            dict with 'player_id', 'minutes_played' and every STAT_COLUMNS key, or None
+            dict with the player's season, league, team, contract end and 'stats'
+            ({stat id: {'value', 'per90', 'format'}}); a dict with 'skipped' for goalkeepers and
+            players without detailed current-season stats; None if the page could not be read
     """
     data = _fetch_player_page_data(player_id)
     if data is None:
         return None
 
+    season = (data.get("statSeasons") or [{}])[0]
+    season_name = season.get("seasonName")
+    league = (season.get("tournaments") or [{}])[0]
     first_season = data.get("firstSeasonStats") or {}
-    stat_seasons = data.get("statSeasons") or []
-    season_name = (stat_seasons[0] if stat_seasons else {}).get("seasonName")
 
-    top_items = (first_season.get("topStatCard") or {}).get("items") or []
-    minutes = next((i.get("statValue") for i in top_items
-                    if i.get("localizedTitleId") == "minutes_played"), None)
-
-    stats = {i.get("localizedTitleId"): i.get("per90")
-             for section in (first_season.get("statsSection") or {}).get("items") or []
-             for i in section.get("items") or []}
+    items = list((first_season.get("topStatCard") or {}).get("items") or [])
+    for section in (first_season.get("statsSection") or {}).get("items") or []:
+        items.extend(section.get("items") or [])
+    stats = {i["localizedTitleId"]: {"value": i.get("statValue"), "per90": i.get("per90"), "format": i.get("statFormat")}
+             for i in items if i.get("localizedTitleId")}
 
     # Goalkeepers have no "shots" stat, so this also skips them.
-    if season_name not in CURRENT_SEASONS or "shots" not in stats or not minutes:
-        print(f" {player_id}: skipped (season {season_name}, goalkeeper or no detailed stats)")
-        return None
+    if season_name not in CURRENT_SEASONS or "shots" not in stats or not stats.get("minutes_played", {}).get("value"):
+        return {"player_id": player_id, "skipped": f"season {season_name}, goalkeeper or no detailed stats"}
 
-    player = {"player_id": player_id, "minutes_played": minutes}
-    for column, stat_id in STAT_COLUMNS.items():
-        player[column] = stats.get(stat_id)
-    return player
+    return {
+        "player_id": player_id,
+        "season": season_name,
+        "league_id": league.get("tournamentId"),
+        "league_name": league.get("name"),
+        "team_id": (data.get("primaryTeam") or {}).get("teamId"),
+        "contract_end": (data.get("contractEnd") or {}).get("utcTime"),
+        "stats": stats,
+    }
 
 
 def _process_single_player_stats(player_id):
     """Helper function to process a single player for the thread pool."""
     try:
-        player_stats = get_player_stats(player_id=int(player_id))
-
-        if player_stats is None:
-            print(f"Failed: (ID: {player_id}) - No data returned.")
-
-        return player_stats
+        return get_player_stats(player_id=int(player_id))
     except Exception as e:
         print(f"Error: (ID: {player_id}) - {e}")
         return None
 
-def get_all_players_stats():
-    # 1. Read input data
-    players_info_df = pd.read_csv(os.path.join('data', 'raw', 'fotmob_players_ids.csv'))
-    players_list = [int(row['player_id']) for _, row in players_info_df.iterrows()]
-    out_file_path = os.path.join('data', 'raw', 'fotmob_players_stats.csv')
 
-    # 2. Check existing data to enable resuming
-    processed_ids = set()
-    if os.path.exists(out_file_path):
-        try:
-            # Read existing IDs to skip them
-            existing_df = pd.read_csv(out_file_path, usecols=['player_id'])
-            processed_ids = set(existing_df['player_id'].dropna().astype(int))
-            print(f"Found {len(processed_ids)} already processed players. Skipping them...")
-        except Exception as e:
-            print(f"Could not read existing CSV for resume check: {e}")
+def _read_stats_records():
+    """Read the raw stats file, ignoring a last line cut short by an interrupted run."""
+    records = []
+    if os.path.exists(RAW_STATS_PATH):
+        with open(RAW_STATS_PATH, encoding='utf-8') as f:
+            for line in f:
+                try:
+                    records.append(json.loads(line))
+                except json.JSONDecodeError:
+                    continue
+    return records
 
-    # Filter out players we already have
-    players_to_fetch = [p for p in players_list if p not in processed_ids]
 
-    if not players_to_fetch:
-        print("All players have already been processed!")
-        return pd.read_csv(out_file_path)
+def get_all_players_stats(player_ids=None):
+    """
+        Scrape the given players (default: everyone in fotmob_players_ids.csv) and build
+        fotmob_players_all_stats.csv.
+        Each page is saved as one line of RAW_STATS_PATH, so an interrupted run resumes where it
+        stopped. Delete that file to scrape everything again.
+    """
+    if player_ids is None:
+        player_ids = pd.read_csv(os.path.join('data', 'raw', 'fotmob_players_ids.csv'))['player_id']
+    done = {r['player_id'] for r in _read_stats_records()}
+    players_to_fetch = [p for p in dict.fromkeys(int(p) for p in player_ids) if p not in done]
+    print(f"{len(done)} players already processed, {len(players_to_fetch)} to fetch")
 
-    # 3. Parallelize the page downloads
-    max_workers = 10
-    print(f"Starting parallel fetch for {len(players_to_fetch)} players with {max_workers} threads...")
+    failed = 0
+    with ThreadPoolExecutor(max_workers=10) as executor, open(RAW_STATS_PATH, 'a', encoding='utf-8') as f:
+        futures = [executor.submit(_process_single_player_stats, p) for p in players_to_fetch]
+        for n, future in enumerate(as_completed(futures), start=1):
+            record = future.result()
+            if record is None:
+                failed += 1
+            else:
+                f.write(json.dumps(record, ensure_ascii=False) + '\n')
+                f.flush()
+            if n % 500 == 0:
+                print(f"Progress: {n}/{len(players_to_fetch)} ({failed} failed)")
 
-    with ThreadPoolExecutor(max_workers=max_workers) as executor:
-        future_to_player = {executor.submit(_process_single_player_stats, p): p for p in players_to_fetch}
+    print(f"Scraping complete, {failed} pages could not be read (run again to retry them)")
+    return build_players_stats_csv()
 
-        # 4. Save immediately as each thread completes (in the main thread)
-        for future in as_completed(future_to_player):
-            stats = future.result()
 
-            if stats is not None:
-                # If the file doesn't exist yet, write the header. Otherwise, append without header.
-                write_header = not os.path.exists(out_file_path)
+def _stat_column(stat_id: str, stat_format: str):
+    """Column name for a stat: ours if it has one, otherwise built from FotMob's id."""
+    if stat_id in STAT_NAMES:
+        return STAT_NAMES[stat_id]
+    name = re.sub(r'\W+', '_', stat_id).strip('_').lower()
+    return f"{name}_rate" if stat_format == "percent" else f"{name}_per_90"
 
-                # Append the single row directly to the CSV
-                pd.DataFrame([stats], columns=stats.keys()).to_csv(
-                    out_file_path,
-                    mode='a',
-                    header=write_header,
-                    index=False
-                )
-                print(f"Saved: (ID: {stats.get('player_id')})")
 
-    print("\nScraping complete!")
-    return pd.read_csv(out_file_path)
+def build_players_stats_csv():
+    """
+        Turn the raw records into one row per player and one column per stat.
+        A stat missing from a player's page stays empty: it is not the same as 0.
+    """
+    rows = []
+    for record in _read_stats_records():
+        if 'skipped' in record:
+            continue
+        row = {k: v for k, v in record.items() if k != 'stats'}
+        for stat_id, stat in record['stats'].items():
+            if stat_id in SEASON_TOTALS:
+                row[SEASON_TOTALS[stat_id]] = pd.to_numeric(stat['value'], errors='coerce')
+            else:
+                row[_stat_column(stat_id, stat['format'])] = stat['per90']
+        rows.append(row)
+
+    df = pd.DataFrame(rows).drop_duplicates('player_id', keep='last')
+    df.to_csv(ALL_STATS_PATH, index=False, encoding='utf-8')
+    print(f"Saved {len(df)} players and {df.shape[1]} columns to {ALL_STATS_PATH}")
+    return df
+
+
+def get_all_players_contracts():
+    """
+        Contract end date for each scraped player: FotMob's date first, and Transfermarkt's when
+        FotMob has none. Dates that have already passed are dropped.
+        Run after get_all_players_stats().
+        Output: data/raw/players_contracts.csv with columns player_id (FotMob ID), contract_end,
+        contract_source, joined, last_contract_extension (empty for most players) and
+        market_value_date (when Transfermarkt last set the value)
+    """
+    players = pd.DataFrame([(r['player_id'], r['contract_end']) for r in _read_stats_records() if 'stats' in r],
+                           columns=['player_id', 'fotmob']).drop_duplicates('player_id', keep='last')
+
+    mapped_df = pd.read_csv(os.path.join('data', 'raw', 'mapped_players.csv'))
+    mapped_df = mapped_df[mapped_df['tm_player_id'].notna() & mapped_df['status'].isin(['matched', 'nickname'])]
+    tm_ids = mapped_df.drop_duplicates('fotmob_player_id').set_index('fotmob_player_id')['tm_player_id']
+    tm_columns = ['contract_expiration_date', 'joined', 'last_contract_extension', 'market_value_date']
+    df_tm = pd.read_csv(os.path.join(TRANSFERMARKT_DIR, 'players.csv'), usecols=['player_id'] + tm_columns)
+    df_tm = df_tm.drop_duplicates('player_id').set_index('player_id').reindex(players['player_id'].map(tm_ids))
+
+    def future_dates(values):
+        dates = pd.to_datetime(pd.Series(list(values), index=players.index), errors='coerce', utc=True).dt.tz_localize(None).dt.normalize()
+        return dates.where(dates >= pd.Timestamp.today().normalize())
+
+    fotmob = future_dates(players['fotmob'])
+    transfermarkt = future_dates(df_tm['contract_expiration_date'])
+    out_df = pd.DataFrame({
+        'player_id': players['player_id'],
+        'contract_end': fotmob.fillna(transfermarkt),
+        'contract_source': None,
+        'joined': df_tm['joined'].to_numpy(),
+        'last_contract_extension': df_tm['last_contract_extension'].to_numpy(),
+        'market_value_date': df_tm['market_value_date'].to_numpy(),
+    })
+    out_df.loc[transfermarkt.notna(), 'contract_source'] = 'transfermarkt'
+    out_df.loc[fotmob.notna(), 'contract_source'] = 'fotmob'
+
+    out_file_path = os.path.join('data', 'raw', 'players_contracts.csv')
+    out_df.to_csv(out_file_path, index=False)
+    print(f"Saved {out_df['contract_end'].notna().sum()}/{len(out_df)} contract dates to {out_file_path}")
+    return out_df
 
 
 # Team possession comes from each league's public stats page (https://www.fotmob.com/leagues/<id>/stats),
@@ -1400,6 +1489,8 @@ def run():
     # join_value_and_info()
     # print("Getting all players statistics...")
     # get_all_players_stats()
+    # print("Getting all players' contract dates...")
+    # get_all_players_contracts()
     print("Getting all teams' average possession...")
     get_all_team_possession()
 

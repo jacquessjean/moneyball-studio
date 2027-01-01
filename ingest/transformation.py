@@ -41,7 +41,8 @@ DB_CONFIG = {
 }
 
 PLAYER_INFO_PATH = "data/raw/fotmob_players_full_info.csv"
-PLAYER_STATS_PATH = "data/raw/fotmob_players_stats.csv"
+PLAYER_STATS_PATH = "data/raw/fotmob_players_all_stats.csv"
+PLAYER_CONTRACTS_PATH = "data/raw/players_contracts.csv"
 COUNTRIES_PATH = "data/raw/total/countries_data.csv"
 LEAGUES_PATH = "data/raw/total/fotmob_leagues.csv"
 CLUBS_PATH = "data/raw/total/fotmob_clubs.csv"
@@ -63,6 +64,7 @@ FEATURE_COLS = [
     'defcon_per_90', 'tackles_per_90', 'interceptions_per_90', 
     'blocks_per_90', 'fouls_committed_per_90', 'recoveries_per_90', 
     'poss_won_final_3rd_per_90', 'succ_dribbles_def_per_90', 'clearances_per_90',
+    'line_breaking_passes_per_90',
 
     # 'npxg', 'shots', 'sot', 
     # 'headed_shots', 'xa', 'succ_pass', 
@@ -77,6 +79,44 @@ FEATURE_COLS = [
     # 'poss_won_final_3rd', 'succ_dribbles_def', 'clearances'
 ]
 
+# Stats left out of the similarity vector (still cleaned, ranked and displayed)
+SIMILARITY_EXCLUDED = {
+    'defcon_per_90',   # sum of tackles, interceptions, blocks and clearances
+    'touches_per_90',  # 0.91 correlated with successful passes
+}
+SIMILARITY_COLS = [c for c in FEATURE_COLS if c not in SIMILARITY_EXCLUDED]
+
+# Shown in the app and ranked, but not used for similarity
+DISPLAY_COLS = [
+    'goals_per_90', 'xg_per_90', 'xgot_per_90',
+    'penalty_goals_per_90', 'penalties_won_per_90', 'assists_per_90',
+    'clean_sheets_per_90', 'goals_conceded_on_pitch_per_90', 'xg_against_on_pitch_per_90',
+    'yellow_cards_per_90', 'red_cards_per_90', 'penalties_conceded_per_90',
+]
+
+# This season's teams and the league each one plays in
+TEAM_LEAGUES_PATH = "data/raw/fotmob_team_possession.csv"
+
+# Leagues left out because FotMob does not provide every stat for them. Remove a league from
+# this list to bring it back (and drop the missing stat from FEATURE_COLS).
+EXCLUDED_LEAGUES = {
+    # No npxG, xA or xGOT
+    51,    # Finland, Veikkausliiga
+    122,   # Czech Republic, 1. Liga
+    189,   # Romania, Liga I
+    246,   # Ecuador, LigaPro
+    252,   # Croatia, HNL
+    # No line-breaking passes
+    274,   # Colombia, Primera A
+    519,   # Egypt, Premier League
+    537,   # South Africa, Premier Soccer League
+    9080,  # South Korea, K League 1
+}
+
+# Only available for the Premier League
+PHYSICAL_COLS = ['top_speed', 'distance_covered_per_90', 'running_distance_per_90',
+                 'sprint_distance_per_90', 'sprints_per_90']
+
 def merge_player_data():
     if not os.path.exists(PLAYER_INFO_PATH):
         raise FileNotFoundError(f"Player info file not found at {PLAYER_INFO_PATH}. Please run the ingestion script first.")
@@ -85,14 +125,25 @@ def merge_player_data():
 
     df_info = safe_read_csv(PLAYER_INFO_PATH)
     df_info = df_info.rename(columns={'fotmob_id': 'player_id'})
-    df_stats = safe_read_csv(PLAYER_STATS_PATH)
+    df_stats = safe_read_csv(PLAYER_STATS_PATH).drop(columns=PHYSICAL_COLS + ['contract_end'])
+    df_contracts = safe_read_csv(PLAYER_CONTRACTS_PATH)
 
     # Merge dataframes on player_id
-    df_merged = pd.merge(df_info, df_stats, on='player_id', how='inner')
-    return df_merged
+    df_merged = pd.merge(df_info, df_stats, on='player_id', how='inner', suffixes=('_info', ''))
+    df_merged = pd.merge(df_merged, df_contracts, on='player_id', how='left')
+
+    # The stats page has the latest team; it is empty or 0 for players without a club
+    page_team = df_merged['team_id'].where(df_merged['team_id'] > 0)
+    df_merged['team_id'] = page_team.fillna(df_merged['team_id_info']).astype(int)
+    return df_merged.drop(columns='team_id_info')
+
+def keep_covered_leagues(df):
+    """Keep players whose stats come from a collected league that has every stat."""
+    collected = set(safe_read_csv(LEAGUES_PATH)['league_id']) - EXCLUDED_LEAGUES
+    return df[df['league_id'].isin(collected)]
 
 def load_and_clean_data():
-    df = merge_player_data()
+    df = keep_covered_leagues(merge_player_data())
     df = df[df['minutes_played'] >= 900]
     df = df[df['name'].notnull()]
     # df[FEATURE_COLS] = df[FEATURE_COLS].fillna(0)
@@ -135,6 +186,11 @@ def load_and_clean_data():
 
     df[volume_cols] = df[volume_cols].fillna(0)
 
+    # FotMob omits these when the total is 0. A missing xGOT with shots on target is really unknown.
+    unknown_xgot = df['xgot_per_90'].isna() & (df['sot_per_90'] > 0)
+    df[DISPLAY_COLS] = df[DISPLAY_COLS].fillna(0)
+    df.loc[unknown_xgot, 'xgot_per_90'] = np.nan
+
     for col in rate_cols:
         df[col] = df.groupby(df['main_role'].str.split(',').str[0])[col].transform(lambda x: x.fillna(x.median()))
 
@@ -145,34 +201,7 @@ def get_percentiles():
     df = load_and_clean_data()
 
     minutes = df['minutes_played'] / 90
-    total = {
-        'npxg': df['npxg_per_90'] * minutes,
-        'shots': df['shots_per_90'] * minutes,
-        'sot': df['sot_per_90'] * minutes,
-        'headed_shots': df['headed_shots_per_90'] * minutes,
-        'xa': df['xa_per_90'] * minutes,
-        'succ_pass': df['succ_pass_per_90'] * minutes,
-        'acc_long_balls': df['acc_long_balls_per_90'] * minutes,
-        'chances_created': df['chances_created_per_90'] * minutes,
-        'big_chances_created': df['big_chances_created_per_90'] * minutes,
-        'succ_crosses': df['succ_crosses_per_90'] * minutes,
-        'succ_dribbles': df['succ_dribbles_per_90'] * minutes,
-        'duels_won': df['duels_won_per_90'] * minutes,
-        'aerials_won': df['aerials_won_per_90'] * minutes,
-        'touches': df['touches_per_90'] * minutes,
-        'touches_opp_box': df['touches_opp_box_per_90'] * minutes,
-        'dispossessed': df['dispossessed_per_90'] * minutes,
-        'fouls_won': df['fouls_won_per_90'] * minutes,
-        'defcon': df['defcon_per_90'] * minutes,
-        'tackles': df['tackles_per_90'] * minutes,
-        'interceptions': df['interceptions_per_90'] * minutes,
-        'blocks': df['blocks_per_90'] * minutes,
-        'fouls_committed': df['fouls_committed_per_90'] * minutes,
-        'recoveries': df['recoveries_per_90'] * minutes,
-        'poss_won_final_3rd': df['poss_won_final_3rd_per_90'] * minutes,
-        'succ_dribbles_def': df['succ_dribbles_def_per_90'] * minutes,
-        'clearances': df['clearances_per_90'] * minutes,
-    }
+    total = {stat: df[f'{stat}_per_90'] * minutes for stat in TOTAL_STATS}
 
     # Explode main_role so each player gets one row per role
     roles_series = df['main_role'].str.split(',')
@@ -188,11 +217,11 @@ def get_percentiles():
 
     # Compute per-90 percentile columns
     per90_stats = PER90_STATS
-    inverted_stats = {'dispossessed_per_90', 'fouls_committed_per_90', 'succ_dribbles_def_per_90'}
+    inverted_stats = {f'{stat}_per_90' for stat in LOWER_IS_BETTER}
 
     total_stats = list(total.keys())
     assert total_stats == TOTAL_STATS, "total stats must match TOTAL_STATS (used to map percentiles to DB columns)"
-    inverted_total = {'dispossessed', 'fouls_committed', 'succ_dribbles_def'}
+    inverted_total = LOWER_IS_BETTER
 
     pct_cols = {}
     for stat in per90_stats:
@@ -224,7 +253,7 @@ def scale_features():
 
     # Scale using Z-score normalization (mean=0, std=1)
     scaler = StandardScaler()
-    scaled_features = scaler.fit_transform(df[FEATURE_COLS])
+    scaled_features = scaler.fit_transform(df[SIMILARITY_COLS])
 
     # # ======================================================================================================================================
     # # TODO: Clustering to generate role tags
@@ -356,21 +385,23 @@ def insert_clubs(cur, league_id_map: dict[int, int]) -> dict[int, int]:
     if not os.path.exists(CLUBS_PATH):
         raise FileNotFoundError(f"Clubs data file not found at {CLUBS_PATH}. Please ensure it exists.")
         
-    df = safe_read_csv(CLUBS_PATH).fillna('')
-    fotmob_map = {int(row['team_id']): row['team_name'] for _, row in df.iterrows()}
+    # The clubs file is from last season: this season's teams add promoted clubs and correct the leagues
+    cols = ['league_id', 'team_id', 'team_name']
+    df = pd.concat([safe_read_csv(TEAM_LEAGUES_PATH)[cols], safe_read_csv(CLUBS_PATH)[cols]])
+    df = df.dropna(subset=['team_id', 'team_name']).drop_duplicates('team_id')
+    df['team_id'] = df['team_id'].astype(int)
     rows = [(row['team_name'], league_id_map.get(row['league_id'], None), CLUB_IMAGE_URL + f"{row['team_id']}.png") for _, row in df.iterrows()]
-    execute_values(
+    inserted_rows = execute_values(
         cur,
         """
             INSERT INTO clubs (name, league_id, logo_url) 
             VALUES %s
-            ON CONFLICT DO NOTHING
+            RETURNING id
         """,
-        rows
+        rows,
+        fetch=True
     )
-    cur.execute("SELECT id, name FROM clubs")
-    db_map = {name: id for id, name in cur.fetchall()}
-    out_map = {k: db_map[v] for k, v in fotmob_map.items() if v in db_map} # fotmob_id -> db_id
+    out_map = {team_id: db_id for team_id, (db_id,) in zip(df['team_id'], inserted_rows)} # fotmob_id -> db_id
     return out_map
 
 
@@ -391,6 +422,11 @@ PER90_STATS = [
     'defcon_per_90', 'tackles_per_90', 'interceptions_per_90',
     'blocks_per_90', 'fouls_committed_per_90', 'recoveries_per_90',
     'poss_won_final_3rd_per_90', 'succ_dribbles_def_per_90', 'clearances_per_90',
+    'goals_per_90', 'xg_per_90', 'xgot_per_90',
+    'penalty_goals_per_90', 'penalties_won_per_90', 'assists_per_90',
+    'line_breaking_passes_per_90', 'clean_sheets_per_90', 'goals_conceded_on_pitch_per_90',
+    'xg_against_on_pitch_per_90', 'yellow_cards_per_90', 'red_cards_per_90',
+    'penalties_conceded_per_90',
 ]
 TOTAL_STATS = [
     'npxg', 'shots', 'sot', 'headed_shots', 'xa', 'succ_pass', 'acc_long_balls',
@@ -398,7 +434,16 @@ TOTAL_STATS = [
     'duels_won', 'aerials_won', 'touches', 'touches_opp_box', 'dispossessed',
     'fouls_won', 'defcon', 'tackles', 'interceptions', 'blocks', 'fouls_committed',
     'recoveries', 'poss_won_final_3rd', 'succ_dribbles_def', 'clearances',
+    'goals', 'xg', 'xgot',
+    'penalty_goals', 'penalties_won', 'assists',
+    'line_breaking_passes', 'clean_sheets', 'goals_conceded_on_pitch',
+    'xg_against_on_pitch', 'yellow_cards', 'red_cards',
+    'penalties_conceded',
 ]
+LOWER_IS_BETTER = {
+    'dispossessed', 'fouls_committed', 'succ_dribbles_def', 'goals_conceded_on_pitch',
+    'xg_against_on_pitch', 'yellow_cards', 'red_cards', 'penalties_conceded',
+}
 PCT_PER90_COLS = [
     'npxg_per_90_percentile', 'shots_per_90_percentile', 'shots_on_target_per_90_percentile',
     'headed_shots_per_90_percentile', 'xa_per_90_percentile',
@@ -416,6 +461,13 @@ PCT_PER90_COLS = [
     'fouls_committed_per_90_percentile', 'recoveries_per_90_percentile',
     'possession_won_final_third_per_90_percentile', 'dribbled_past_per_90_percentile',
     'clearances_per_90_percentile',
+    'goals_per_90_percentile', 'xg_per_90_percentile',
+    'xgot_per_90_percentile', 'penalty_goals_per_90_percentile',
+    'penalties_won_per_90_percentile', 'assists_per_90_percentile',
+    'line_breaking_passes_per_90_percentile', 'clean_sheets_per_90_percentile',
+    'goals_conceded_on_pitch_per_90_percentile', 'xg_against_on_pitch_per_90_percentile',
+    'yellow_cards_per_90_percentile', 'red_cards_per_90_percentile',
+    'penalties_conceded_per_90_percentile',
 ]
 PCT_TOTAL_COLS = [
     'npxg_percentile', 'shots_percentile', 'shots_on_target_percentile',
@@ -431,6 +483,11 @@ PCT_TOTAL_COLS = [
     'fouls_committed_percentile', 'recoveries_percentile',
     'possession_won_final_third_percentile', 'dribbled_past_percentile',
     'clearances_percentile',
+    'goals_percentile', 'xg_percentile', 'xgot_percentile',
+    'penalty_goals_percentile', 'penalties_won_percentile', 'assists_percentile',
+    'line_breaking_passes_percentile', 'clean_sheets_percentile', 'goals_conceded_on_pitch_percentile',
+    'xg_against_on_pitch_percentile', 'yellow_cards_percentile', 'red_cards_percentile',
+    'penalties_conceded_percentile',
 ]
 ALL_PCT_COLS = PCT_PER90_COLS + PCT_TOTAL_COLS
 assert len(PER90_STATS) == len(PCT_PER90_COLS) and len(TOTAL_STATS) == len(PCT_TOTAL_COLS)
@@ -456,11 +513,18 @@ def insert_players(cur, df: pd.DataFrame, club_id_map: dict[str, int], country_i
         'defcon_per90', 'tackles_per90', 'interceptions_per90',
         'blocks_per90', 'fouls_committed_per90', 'recoveries_per90',
         'possession_won_final_third_per90', 'dribbled_past_per90', 'clearances_per90',
+        'goals_per90', 'xg_per90', 'xgot_per90',
+        'penalty_goals_per90', 'penalties_won_per90', 'assists_per90',
+        'line_breaking_passes_per90', 'clean_sheets_per90', 'goals_conceded_on_pitch_per90',
+        'xg_against_on_pitch_per90', 'yellow_cards_per90', 'red_cards_per90',
+        'penalties_conceded_per90',
     ]
     assert len(RAW_STATS) == len(RAW_DB_NAMES)
+    PROFILE_COLS = ['matches', 'starts', 'rating', 'contract_end', 'joined', 'last_contract_extension', 'market_value_date']
     INSERT_COLS = (
         ['name', 'date_of_birth', 'main_position', 'preferred_foot', 'height_cm',
          'club_id', 'country_id', 'photo_url', 'current_market_value_eur', 'alternate_positions']
+        + PROFILE_COLS
         + RAW_DB_NAMES
         + ALL_PCT_COLS
         + ['umap_x', 'umap_y', 'stats_vector']
@@ -506,6 +570,7 @@ def insert_players(cur, df: pd.DataFrame, club_id_map: dict[str, int], country_i
 
         r = row.to_dict()
         vals = [name, dob, main_position, foot, height, club_id, country_id, photo_url, value, alt_positions or None]
+        vals += [None if pd.isna(r[c]) else r[c] for c in PROFILE_COLS]
         for s in RAW_STATS:
             v = r.get(s)
             vals.append(None if v is None or (isinstance(v, float) and np.isnan(v)) else float(v))

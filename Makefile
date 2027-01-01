@@ -28,7 +28,7 @@ up:
 
 ## CSV data changed (schema unchanged): truncate tables and reload
 reload:
-	$(DB_EXEC) -c "TRUNCATE players, player_season_stats, clubs, leagues, countries, player_alternate_positions RESTART IDENTITY CASCADE;"
+	$(DB_EXEC) -c "TRUNCATE players, clubs, leagues, countries, player_alternate_positions RESTART IDENTITY CASCADE;"
 	$(MAKE) ingest
 
 ## Frontend code changed: rebuild + restart frontend only

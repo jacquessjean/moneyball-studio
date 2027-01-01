@@ -21,3 +21,6 @@ data/raw/transfermarkt/
 data/raw/total/*_SOME_USELESS.csv
 data/raw/total/fotmob_leagues_temp.csv
 1.png
+
+# Raw player pages (rebuilt by ingest/scrape.py)
+data/raw/fotmob_players_all_stats.jsonl

@@ -34,6 +34,19 @@ const PCT_FIELDS = [
   'fouls_committed_percentile', 'recoveries_percentile',
   'possession_won_final_third_percentile', 'dribbled_past_percentile',
   'clearances_percentile',
+  'goals_per_90_percentile', 'xg_per_90_percentile',
+  'xgot_per_90_percentile', 'penalty_goals_per_90_percentile',
+  'penalties_won_per_90_percentile', 'assists_per_90_percentile',
+  'line_breaking_passes_per_90_percentile', 'clean_sheets_per_90_percentile',
+  'goals_conceded_on_pitch_per_90_percentile', 'xg_against_on_pitch_per_90_percentile',
+  'yellow_cards_per_90_percentile', 'red_cards_per_90_percentile',
+  'penalties_conceded_per_90_percentile', 'goals_percentile',
+  'xg_percentile', 'xgot_percentile',
+  'penalty_goals_percentile', 'penalties_won_percentile',
+  'assists_percentile', 'line_breaking_passes_percentile',
+  'clean_sheets_percentile', 'goals_conceded_on_pitch_percentile',
+  'xg_against_on_pitch_percentile', 'yellow_cards_percentile',
+  'red_cards_percentile', 'penalties_conceded_percentile',
 ] as const
 
 /** Role name of the player's primary role. */

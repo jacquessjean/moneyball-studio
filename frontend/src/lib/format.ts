@@ -19,6 +19,12 @@ export function formatMarketValueFull(eur: number | null | undefined): string {
   return `€${eur.toLocaleString('en-US')}`
 }
 
+/** "2028-06-30" -> "Jun 2028". */
+export function formatMonth(date: string | null | undefined): string {
+  if (!date) return '—'
+  return new Date(`${date}T00:00:00Z`).toLocaleDateString('en-GB', { month: 'short', year: 'numeric', timeZone: 'UTC' })
+}
+
 /** Format a stat value to a sensible precision. */
 export function formatStat(value: number | null | undefined, isPercent: boolean): string {
   if (value === null || value === undefined) return '—'

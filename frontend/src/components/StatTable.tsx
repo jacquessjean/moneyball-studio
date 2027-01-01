@@ -74,7 +74,7 @@ export function StatTable({ stats }: StatTableProps) {
                 const meta = METRICS.find((m) => m.key === key)!
                 const raw = (stats?.[key] as number | null) ?? null
                 const pctKey = view === 'per90' ? percentileKey(key) : totalPercentileKey(key)
-                const pct = (stats?.[pctKey] as number) ?? 0
+                const pct = (stats?.[pctKey] as number | null) ?? null
                 const displayValue = view === 'total' && !meta.isPercent
                   ? formatTotal(toTotal(raw, minutes))
                   : formatStat(raw, meta.isPercent)
@@ -106,10 +106,10 @@ export function StatTable({ stats }: StatTableProps) {
                       </AnimatePresence>
                     </div>
                     <div className="flex-1 min-w-0">
-                      <StatBar value={pct} />
+                      <StatBar value={pct ?? 0} />
                     </div>
                     <div className="hidden sm:block w-16 text-right">
-                      <span className="text-xs font-bold text-chalk-dim tnum">Top {topPercent(pct)}%</span>
+                      <span className="text-xs font-bold text-chalk-dim tnum">{pct === null ? '—' : `Top ${topPercent(pct)}%`}</span>
                     </div>
                   </motion.div>
                 )

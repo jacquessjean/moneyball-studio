@@ -47,7 +47,23 @@ PLAYER_STAT_COLUMNS = (
     "dribbled_past_per90", "dribbled_past_per_90_percentile", "dribbled_past_percentile",
     "fouls_committed_per90", "fouls_committed_per_90_percentile", "fouls_committed_percentile",
     "defcon_per90", "defcon_per_90_percentile", "defcon_percentile",
+    "goals_per90", "goals_per_90_percentile", "goals_percentile",
+    "xg_per90", "xg_per_90_percentile", "xg_percentile",
+    "xgot_per90", "xgot_per_90_percentile", "xgot_percentile",
+    "penalty_goals_per90", "penalty_goals_per_90_percentile", "penalty_goals_percentile",
+    "penalties_won_per90", "penalties_won_per_90_percentile", "penalties_won_percentile",
+    "assists_per90", "assists_per_90_percentile", "assists_percentile",
+    "line_breaking_passes_per90", "line_breaking_passes_per_90_percentile", "line_breaking_passes_percentile",
+    "clean_sheets_per90", "clean_sheets_per_90_percentile", "clean_sheets_percentile",
+    "goals_conceded_on_pitch_per90", "goals_conceded_on_pitch_per_90_percentile", "goals_conceded_on_pitch_percentile",
+    "xg_against_on_pitch_per90", "xg_against_on_pitch_per_90_percentile", "xg_against_on_pitch_percentile",
+    "yellow_cards_per90", "yellow_cards_per_90_percentile", "yellow_cards_percentile",
+    "red_cards_per90", "red_cards_per_90_percentile", "red_cards_percentile",
+    "penalties_conceded_per90", "penalties_conceded_per_90_percentile", "penalties_conceded_percentile",
 )
+
+# Dates shown on the player page only
+PLAYER_DATE_COLUMNS = ("contract_end", "joined", "last_contract_extension", "market_value_date")
 
 
 def _stat_select(alias: str) -> str:
@@ -93,6 +109,10 @@ def _build_player(row, include_detail: bool = False):
             date_of_birth=str(row["date_of_birth"]) if row.get("date_of_birth") else None,
             preferred_foot=row.get("preferred_foot"),
             height_cm=row.get("height_cm"),
+            matches=row["matches"],
+            starts=row["starts"],
+            rating=row["rating"],
+            **{c: str(row[c]) if row[c] else None for c in PLAYER_DATE_COLUMNS},
         )
     return player_data
 
@@ -172,6 +192,7 @@ async def get_player(
             p.id, p.name, p.main_position, p.photo_url,
             DATE_PART('year', AGE(p.date_of_birth)) AS age,
             p.date_of_birth, p.preferred_foot, p.height_cm, p.current_market_value_eur,
+            p.matches, p.starts, p.rating, {", ".join(f"p.{c}" for c in PLAYER_DATE_COLUMNS)},
             COALESCE(p.alternate_positions, ARRAY[]::text[]) AS alternate_positions,
             COALESCE(ar.roles, '[]'::jsonb) AS alternate_roles,
             p.country_id, co.name AS country_name, co.flag_url AS country_flag_url,

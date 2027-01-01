@@ -78,7 +78,7 @@ export function BrowsePage() {
 
   return (
     <PageTransition>
-      <Hero />
+      <Hero playerCount={players?.length} leagueCount={facets.leagues.length} />
 
       <div className="max-w-[1400px] mx-auto px-5 sm:px-8">
         {/* Search */}
@@ -128,7 +128,7 @@ export function BrowsePage() {
   )
 }
 
-function Hero() {
+function Hero({ playerCount, leagueCount }: { playerCount?: number; leagueCount: number }) {
   return (
     <section className="relative overflow-hidden border-b border-ink-700">
       <div className="absolute inset-0 -z-10">
@@ -144,14 +144,14 @@ function Hero() {
         >
           <div className="inline-flex items-center gap-2 rounded-full surface px-3 py-1 mb-5 text-xs font-bold uppercase tracking-widest text-chalk-dim">
             <span className="h-1.5 w-1.5 rounded-full bg-signal-500 animate-pulse" />
-            Top 5 European Leagues · 2024/25
+            {leagueCount > 0 ? `${leagueCount} leagues · This season` : 'This season'}
           </div>
           <h1 className="font-display font-extrabold text-4xl sm:text-6xl leading-[0.95] tracking-tight text-balance">
             Scout smarter with
             <span className="block text-signal-500">performance data.</span>
           </h1>
           <p className="mt-5 text-lg text-chalk-dim max-w-xl text-balance">
-            Search 1,700+ players, break down per-90 metrics against positional peers, and surface statistical
+            Search {playerCount ? `${playerCount.toLocaleString('en-US')} players` : 'players'}, break down per-90 metrics against positional peers, and surface statistical
             lookalikes powered by vector similarity.
           </p>
         </motion.div>

@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import { usePlayer } from '@/hooks/usePlayers'
-import { METRICS, METRIC_GROUPS, ROLE_METRICS, type Role } from '@/lib/metrics'
+import { METRICS, METRIC_GROUPS, RADAR_GROUPS, RADAR_KEYS, ROLE_METRICS, type Role } from '@/lib/metrics'
 import { radarFor } from '@/lib/percentiles'
 import { resolvePlayerPercentiles, availableRoles } from '@/lib/resolve-player'
 import type { MetricKey } from '@/api/types'
@@ -13,7 +13,7 @@ import { PositionPitch } from '@/components/PositionPitch'
 import { StatTable } from '@/components/StatTable'
 import { RadarChart } from '@/components/RadarChart'
 import { ErrorState, Spinner } from '@/components/states'
-import { formatMarketValue, categoryColor, topPercent, CATEGORY_COLORS } from '@/lib/format'
+import { formatMarketValue, formatMonth, categoryColor, topPercent, CATEGORY_COLORS } from '@/lib/format'
 
 export function PlayerPage() {
   const { id } = useParams()
@@ -41,7 +41,7 @@ export function PlayerPage() {
     if (playerRole && ROLE_METRICS[playerRole]) {
       views.push({ key: playerRole, label: playerRole, keys: ROLE_METRICS[playerRole] })
     }
-    METRIC_GROUPS.forEach((g) => {
+    RADAR_GROUPS.forEach((g) => {
       const short = g.title === 'Possession & Progression' ? 'Possession'
         : g.title === 'Defending & Physical' ? 'Defending'
         : g.title
@@ -86,7 +86,7 @@ export function PlayerPage() {
   }, [resolved, activeRadarKeys])
 
   // All stats percentile points for standout traits
-  const radarPoints = useMemo(() => radarFor(resolved ?? null), [resolved])
+  const radarPoints = useMemo(() => radarFor(resolved ?? null, RADAR_KEYS), [resolved])
 
   if (isLoading) return <div className="max-w-[1400px] mx-auto px-5 sm:px-8 py-20"><Spinner label="Loading profile…" /></div>
   if (isError || !player)
@@ -171,8 +171,29 @@ export function PlayerPage() {
               </div>
 
               {/* Stat ribbon */}
-              <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-3">
-                <RibbonStat label="Market value" value={formatMarketValue(player.current_market_value_eur)} accent={accent} />
+              <div className="mt-6 grid grid-cols-2 xl:grid-cols-4 gap-3">
+                <RibbonStat
+                  label="Market value"
+                  value={formatMarketValue(player.current_market_value_eur)}
+                  accent={accent}
+                  note={player.market_value_date ? `Updated ${formatMonth(player.market_value_date)}` : undefined}
+                />
+                <RibbonStat
+                  label="Contract until"
+                  value={formatMonth(player.contract_end)}
+                  accent={accent}
+                  note={[
+                    player.joined && `Joined ${formatMonth(player.joined)}`,
+                    player.last_contract_extension && `Extended ${formatMonth(player.last_contract_extension)}`,
+                  ].filter(Boolean).join(' · ') || undefined}
+                />
+                <RibbonStat
+                  label="Matches"
+                  value={player.matches?.toString() ?? '—'}
+                  accent={accent}
+                  note={player.starts != null ? `${player.starts} starts` : undefined}
+                />
+                <RibbonStat label="FotMob rating" value={player.rating?.toFixed(2) ?? '—'} accent={accent} note="Season average" />
               </div>
             </div>
 
@@ -318,7 +339,7 @@ function Meta({ label }: { label: string }) {
   )
 }
 
-function RibbonStat({ label, value, accent, hint }: { label: string; value: string; accent: string; hint?: string }) {
+function RibbonStat({ label, value, accent, hint, note }: { label: string; value: string; accent: string; hint?: string; note?: string }) {
   return (
     <div className="rounded-xl surface px-3.5 py-3" title={hint}>
       <div className="flex items-center gap-1 text-[11px] uppercase tracking-wider text-chalk-faint mb-0.5">
@@ -328,6 +349,7 @@ function RibbonStat({ label, value, accent, hint }: { label: string; value: stri
       <div className="font-display font-bold text-lg text-chalk tnum" style={{ color: accent }}>
         {value}
       </div>
+      {note && <div className="text-[11px] text-chalk-faint mt-0.5">{note}</div>}
     </div>
   )
 }

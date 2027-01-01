@@ -1,6 +1,6 @@
 # Moneyball Studio
 
-A football scouting platform for the top 5 European leagues (2024/25). Search 1,700+ players, break down per-90 performance metrics against positional peers, and surface statistical lookalikes powered by pgvector cosine similarity.
+A football scouting platform covering 30 leagues (2026/27, or 2026 for calendar-year leagues). Search 4,300+ players, break down per-90 performance metrics against positional peers, and surface statistical lookalikes powered by pgvector cosine similarity.
 
 ## Features
 

@@ -57,6 +57,19 @@ export interface AlternateRole {
   possession_won_final_third_per_90_percentile: number | null
   dribbled_past_per_90_percentile: number | null
   clearances_per_90_percentile: number | null
+  goals_per_90_percentile: number | null
+  xg_per_90_percentile: number | null
+  xgot_per_90_percentile: number | null
+  penalty_goals_per_90_percentile: number | null
+  penalties_won_per_90_percentile: number | null
+  assists_per_90_percentile: number | null
+  line_breaking_passes_per_90_percentile: number | null
+  clean_sheets_per_90_percentile: number | null
+  goals_conceded_on_pitch_per_90_percentile: number | null
+  xg_against_on_pitch_per_90_percentile: number | null
+  yellow_cards_per_90_percentile: number | null
+  red_cards_per_90_percentile: number | null
+  penalties_conceded_per_90_percentile: number | null
   npxg_percentile: number | null
   shots_percentile: number | null
   shots_on_target_percentile: number | null
@@ -83,6 +96,19 @@ export interface AlternateRole {
   possession_won_final_third_percentile: number | null
   dribbled_past_percentile: number | null
   clearances_percentile: number | null
+  goals_percentile: number | null
+  xg_percentile: number | null
+  xgot_percentile: number | null
+  penalty_goals_percentile: number | null
+  penalties_won_percentile: number | null
+  assists_percentile: number | null
+  line_breaking_passes_percentile: number | null
+  clean_sheets_percentile: number | null
+  goals_conceded_on_pitch_percentile: number | null
+  xg_against_on_pitch_percentile: number | null
+  yellow_cards_percentile: number | null
+  red_cards_percentile: number | null
+  penalties_conceded_percentile: number | null
 }
 
 export interface PlayerSummary {
@@ -132,6 +158,19 @@ export interface PlayerSummary {
   possession_won_final_third_per90: number | null
   dribbled_past_per90: number | null
   clearances_per90: number | null
+  goals_per90: number | null
+  xg_per90: number | null
+  xgot_per90: number | null
+  penalty_goals_per90: number | null
+  penalties_won_per90: number | null
+  assists_per90: number | null
+  line_breaking_passes_per90: number | null
+  clean_sheets_per90: number | null
+  goals_conceded_on_pitch_per90: number | null
+  xg_against_on_pitch_per90: number | null
+  yellow_cards_per90: number | null
+  red_cards_per90: number | null
+  penalties_conceded_per90: number | null
   // Primary role per-90 percentiles
   npxg_per_90_percentile: number | null
   shots_per_90_percentile: number | null
@@ -165,6 +204,19 @@ export interface PlayerSummary {
   possession_won_final_third_per_90_percentile: number | null
   dribbled_past_per_90_percentile: number | null
   clearances_per_90_percentile: number | null
+  goals_per_90_percentile: number | null
+  xg_per_90_percentile: number | null
+  xgot_per_90_percentile: number | null
+  penalty_goals_per_90_percentile: number | null
+  penalties_won_per_90_percentile: number | null
+  assists_per_90_percentile: number | null
+  line_breaking_passes_per_90_percentile: number | null
+  clean_sheets_per_90_percentile: number | null
+  goals_conceded_on_pitch_per_90_percentile: number | null
+  xg_against_on_pitch_per_90_percentile: number | null
+  yellow_cards_per_90_percentile: number | null
+  red_cards_per_90_percentile: number | null
+  penalties_conceded_per_90_percentile: number | null
   // Primary role total percentiles
   npxg_percentile: number | null
   shots_percentile: number | null
@@ -192,6 +244,19 @@ export interface PlayerSummary {
   possession_won_final_third_percentile: number | null
   dribbled_past_percentile: number | null
   clearances_percentile: number | null
+  goals_percentile: number | null
+  xg_percentile: number | null
+  xgot_percentile: number | null
+  penalty_goals_percentile: number | null
+  penalties_won_percentile: number | null
+  assists_percentile: number | null
+  line_breaking_passes_percentile: number | null
+  clean_sheets_percentile: number | null
+  goals_conceded_on_pitch_percentile: number | null
+  xg_against_on_pitch_percentile: number | null
+  yellow_cards_percentile: number | null
+  red_cards_percentile: number | null
+  penalties_conceded_percentile: number | null
   umap_x: number | null
   umap_y: number | null
 }
@@ -200,6 +265,13 @@ export interface PlayerDetail extends PlayerSummary {
   date_of_birth: string | null
   preferred_foot: string | null
   height_cm: number | null
+  matches: number | null
+  starts: number | null
+  rating: number | null
+  contract_end: string | null
+  joined: string | null
+  last_contract_extension: string | null
+  market_value_date: string | null
 }
 
 export interface SimilarPlayer {
@@ -224,6 +296,11 @@ const STAT_KEYS = [
   'clearances_per90', 'recoveries_per90',
   'possession_won_final_third_per90', 'dribbled_past_per90',
   'fouls_committed_per90', 'defcon_per90',
+  'goals_per90', 'xg_per90', 'xgot_per90',
+  'penalty_goals_per90', 'penalties_won_per90', 'assists_per90',
+  'line_breaking_passes_per90', 'clean_sheets_per90', 'goals_conceded_on_pitch_per90',
+  'xg_against_on_pitch_per90', 'yellow_cards_per90', 'red_cards_per90',
+  'penalties_conceded_per90',
 ] as const
 
 export type MetricKey = typeof STAT_KEYS[number]

@@ -45,7 +45,7 @@ function Footer() {
           <span className="text-signal-500 font-display font-bold">STUDIO</span>
         </div>
         <p>
-          Performance data · Top 5 European leagues · 2024/2025 season ·{' '}
+          Performance data · This season ·{' '}
           <span className="text-chalk-dim">Similarity via pgvector cosine modelling</span>
         </p>
       </div>

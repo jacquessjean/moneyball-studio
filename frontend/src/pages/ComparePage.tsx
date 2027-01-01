@@ -10,7 +10,7 @@ import { SmartImage } from '@/components/SmartImage'
 import { PositionPill } from '@/components/primitives'
 import { RadarChart } from '@/components/RadarChart'
 import { ErrorState, Spinner } from '@/components/states'
-import { METRIC_GROUPS, METRICS, ROLE_METRICS, type Role } from '@/lib/metrics'
+import { METRIC_GROUPS, METRICS, RADAR_GROUPS, ROLE_METRICS, type Role } from '@/lib/metrics'
 import { formatStat, topPercent, categoryColor, CATEGORY_COLORS } from '@/lib/format'
 
 const COLOR_A = 'var(--color-signal-400)'
@@ -61,7 +61,7 @@ export function ComparePage() {
     if (playerARole && ROLE_METRICS[playerARole]) {
       views.push({ key: playerARole, label: playerARole, keys: ROLE_METRICS[playerARole] })
     }
-    METRIC_GROUPS.forEach((g) => {
+    RADAR_GROUPS.forEach((g) => {
       const short = g.title === 'Possession & Progression' ? 'Possession'
         : g.title === 'Defending & Physical' ? 'Defending'
         : g.title
